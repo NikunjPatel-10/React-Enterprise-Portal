@@ -1,0 +1,72 @@
+.radio-button {
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    user-select: none;
+    max-width: fit-content;
+    gap:8px
+  }
+  
+  .radio-button:hover {
+    background-color: #f8f9fa;
+  }
+  
+  .radio-input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .radio-circle {
+    position: relative;
+    width: 21px;
+    height: 21px;
+    max-width: 24px;
+    max-height: 24px;
+    border-radius: 50%;
+    border: 2px solid #7859ED;
+    display: inline-block;
+    transition: all 0.2s ease;
+  }
+  
+  .radio-button.hover .radio-circle {
+    border-color: #7859ED;
+    box-shadow: 0 0 0 2px rgba(120, 89, 237, 0.1);
+  }
+  
+  .radio-button.selected .radio-circle:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 13.33px;
+    height: 13.33px;
+    border-radius: 50%;
+    background-color: #7859ED;
+    transition: all 0.2s ease;
+  }
+  
+  .radio-label {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-color);
+    line-height: 24px;
+  }
+  
+  .radio-button.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  .radio-button.disabled .radio-circle {
+    border-color: #cccccc;
+  }
+  
+  .radio-button.disabled.selected .radio-circle:after {
+    background-color: #cccccc;
+  }

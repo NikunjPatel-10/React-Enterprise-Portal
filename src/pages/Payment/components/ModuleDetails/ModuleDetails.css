@@ -1,0 +1,212 @@
+.modules-detail-popup-container {
+    background: var(--offWhite);
+    border: 2px solid var(--white);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    padding:16px 0;
+    padding-bottom: 0
+}
+
+
+.modules-detail-section {
+    position: relative;
+    z-index: 30;
+    padding: 16px 24px;
+    display: flex;
+    flex-direction: column;
+    /* gap: 8px; */
+}
+
+.modules-detail-flex {
+ display: flex;
+ overflow-x: auto;
+    gap: 16px;
+    padding: 8px 0;
+}
+
+.modules-detail-popup-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 24px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.modules-detail-header-title{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.modules-detail-edit-button {
+    background: transparent;
+    align-self: flex-end;
+    color: var(--primary-color);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.modules-detail-column-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-lighter);
+
+}
+
+.modules-detail-module-card {
+    min-width: 300px;
+    background: var(--white);
+    border-radius: 12px;
+    padding:  16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.modules-detail-module-title-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.modules-detail-module-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.modules-detail-module-price {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--text-lighter);
+}
+
+.modules-detail-submodule-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.modules-detail-submodule-tag {
+    background: var(--tag-bg);
+    color: var(--tag-text);
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.modules-detail-popup-footer {
+    position: sticky;
+    z-index: 30;
+    bottom: 0;
+    background: white;
+    padding: 16px 24px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.modules-detail-continue-button {
+    background-color: #6a5acd;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Scrollbar styles */
+.modules-detail-flex::-webkit-scrollbar {
+height: 4px;
+background-color: rgba(236, 236, 236, 0.886);
+}
+
+/* Add styles for newly added and removed module cards */
+.modules-detail-module-card-new {
+  border: 2px solid #4CAF50; /* Green border for new modules */
+  position: relative;
+}
+
+.modules-detail-module-card-new::before {
+  content: "NEW";
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background-color: #4CAF50;
+  color: white;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.modules-detail-module-card-removed {
+  border: 2px solid #F44336; /* Red border for removed modules */
+  position: relative;
+  opacity: 0.7;
+}
+
+.modules-detail-module-card-removed::before {
+  content: "REMOVED";
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background-color: #F44336;
+  color: white;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/* Additional styles for the changes summary section in PaymentDetail */
+.additional-info {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.additional-info h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.change-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.change-item:last-child {
+  border-bottom: none;
+}
+
+.message-text {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+
+.module-horizontal-divider { 
+  height:2px;
+  width: 100%;
+  padding: 0 16px;
+  margin: 0 auto;
+  background-color: var(--divider);
+}

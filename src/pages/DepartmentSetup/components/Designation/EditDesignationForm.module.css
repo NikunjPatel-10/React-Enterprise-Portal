@@ -1,0 +1,217 @@
+/* Container for the entire form */
+.editDesignationFormContainer {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 24px;
+  margin-top: 32px;
+}
+
+/* Sidebar navigation */
+.editDesignationFormSidebar {
+  position: sticky;
+  top: 20px;
+  width: 344px;
+  min-width: 344px;
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  max-height: calc(100vh - 40px);
+  overflow: hidden;
+}
+
+/* Sidebar item */
+.editDesignationFormSidebarItem {
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  height: 64px;
+  min-height: 64px;
+  box-sizing: border-box;
+}
+
+.editDesignationFormSidebarItem:hover {
+  background-color: #e9ecef;
+}
+
+.editDesignationFormSidebarItem.active {
+  position: relative;
+  z-index: 10;
+  background-color: white;
+  border-bottom: 3px solid var(--primary-color);
+  color: var(--text-color);
+}
+
+/* Sidebar divider */
+.editDesignationFormSidebarDivider {
+  position: relative;
+  z-index: 1;
+  display: block;
+  height: 1px;
+  width: 100%;
+  margin: -1px 16px;
+  background-color: var(--divider);
+}
+
+/* Form content area */
+.editDesignationFormContent {
+  flex: 1;
+}
+
+/* Section anchor for scrolling */
+.editDesignationFormSectionAnchor {
+  scroll-margin-top: 20px;
+}
+
+/* Form section styling */
+.editDesignationFormSection {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  margin-bottom: 30px;
+  padding: 24px;
+  gap: 24px;
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 8px;
+}
+
+.editDesignationFormSection h3 {
+  font-size: 18px;
+  color: var(--text-color);
+  margin: 0;
+}
+
+/* Section header */
+.sectionHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Fields container */
+.fieldsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Field row for grid layout */
+.fieldRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.fieldRowSingle {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+/* Field column */
+.fieldColumn {
+  grid-column: span 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Form navigation buttons */
+.editDesignationFormNavigation {
+  display: flex;
+  justify-content: flex-end;
+  margin: 30px;
+  gap: 16px;
+}
+
+/* Loader container */
+.loaderContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Field label styling */
+.editDesignationFormFieldLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: var(--text-color);
+}
+
+/* Required indicator */
+.editDesignationFormRequiredIndicator {
+  color: #e53935;
+  margin-left: 3px;
+}
+
+/* Field error message */
+.editDesignationFormFieldError {
+  font-size: 12px;
+  color: #e53935;
+  margin-top: 3px;
+}
+
+/* Input, select, and textarea styling */
+.editDesignationFormInput,
+.editDesignationFormSelect,
+.editDesignationFormTextArea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.editDesignationFormInput:focus,
+.editDesignationFormSelect:focus,
+.editDesignationFormTextArea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.editDesignationFormInput.error,
+.editDesignationFormSelect.error,
+.editDesignationFormTextArea.error {
+  border-color: #e53935;
+}
+
+/* Textarea specific styling */
+.editDesignationFormTextArea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Form error message */
+.editDesignationFormError {
+  background-color: #ffebee;
+  color: #e53935;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .editDesignationFormContainer {
+    flex-direction: column;
+  }
+
+  .editDesignationFormSidebar {
+    position: static;
+    width: 100%;
+    max-height: none;
+  }
+
+  .fieldRow {
+    grid-template-columns: 1fr;
+  }
+}

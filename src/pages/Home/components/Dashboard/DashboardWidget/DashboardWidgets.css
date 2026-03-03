@@ -1,0 +1,95 @@
+
+.dashboard-widgets {
+  display: grid;
+  padding: 24px;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+
+.action {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.widget-content {
+  padding: 15px;
+}
+
+
+.dashboard-widget-charts{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 920px;
+  box-sizing: border-box;
+}
+
+/* ======================================================
+   REDUCED CARD STYLES ONLY INSIDE DASHBOARD WIDGET
+   ====================================================== */
+
+   .dashboard-widgets .recent-activity-container .activities-item-container {
+    gap: 6px;
+    padding: 4px 2px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-item {
+    padding: 8px 16px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-content {
+    gap: 16px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-header {
+    font-size: 13px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-user {
+    font-size: 15px;      /* reduced from 18px */
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-action {
+    font-size: 12px;      /* reduced from 14px */
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-tag {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-description {
+    padding: 12px;
+    font-size: 14px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-view {
+    font-size: 13px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-date {
+    font-size: 12px;
+  }
+  
+  .dashboard-widgets .recent-activity-container .activities-id {
+    font-size: 13px;
+  }
+  
+
+
+
+@media (max-width: 1024px) {
+  .dashboard-widgets {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-widgets {
+    grid-template-columns: 1fr;
+  }
+}

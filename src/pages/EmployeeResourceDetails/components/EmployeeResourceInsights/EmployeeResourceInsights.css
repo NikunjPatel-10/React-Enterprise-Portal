@@ -1,0 +1,69 @@
+.insights-metric{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    border-radius: 8px;
+    padding: 16px 24px;
+    box-sizing: border-box;
+    border: 1px solid var(--white);
+    background-color: var(--offWhite);
+}
+
+.customer-insights-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+
+.insights-metrics-custom {
+    display: flex;
+    align-items: center;
+    background: #f9fbfd;
+    border-radius: 10px;
+    padding: 26px 32px;
+    gap: 32px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  
+  .metric-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+  }
+  
+  .metric-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+  
+  .customer-insight-metric-icon {
+    width: 40px;
+    height: 40px;
+    position: relative;
+    top:0px;
+  }
+  
+  .metric-label {
+    color: var(--text-lighter);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  
+  .metric-value {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--text-color);
+  }
+  
+  .vertical-divider {
+    width: 1px;
+    height: 40px;
+    background-color: #e4eaf1;
+  }
+  

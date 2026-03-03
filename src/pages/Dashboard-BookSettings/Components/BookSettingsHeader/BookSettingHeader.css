@@ -1,0 +1,25 @@
+.book-setting-header-wrapper {
+    padding-top: 14px;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.book-setting-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--offWhite);
+    border: 1px solid var(--white);
+    border-radius: 8px;
+    padding: 24px 0px;
+    width: 100%;
+    margin: 20px auto
+}
+
+.button-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-right: 20px;
+}

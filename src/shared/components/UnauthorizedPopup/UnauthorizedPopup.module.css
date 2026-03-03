@@ -1,0 +1,65 @@
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 12px;
+  padding: 32px 40px;
+  width: 500px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.elipsis {
+  position: absolute;
+  top: -22%;
+  left: -37%;
+  border-radius: 50%;
+  transform: rotate(-23deg);
+  width: 615px;
+  height: 250px;
+  filter: blur(100px);
+  z-index: 20;
+}
+
+.elipsisFailed {
+  background-color:  #ffe8e8;
+}
+
+.content {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.image img {
+  width: 100px;
+  height: auto;
+}
+
+.text {
+  flex: 1;
+}
+
+.heading {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.description {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 20px;
+}
+.buttonContainer {
+  position: relative;
+  display: flex;
+  justify-content: end;
+  margin-top: 20px;
+  z-index: 30;
+}

@@ -1,0 +1,12 @@
+.show-more-wrapper {
+    display: flex;
+    align-items: 'center';
+    cursor: pointer;
+    color: var(--primary-color);
+    margin-top: 8px,
+}
+
+.reset-wrapper{
+    display: flex;
+    justify-content: space-between;
+}

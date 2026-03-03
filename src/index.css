@@ -1,0 +1,183 @@
+:root {
+
+    --root-bg: #EDF9FF;
+    --fixed-max-width: 1392px;
+    --pagination-bg: rgba(255, 255, 255, 0.3);
+    --popup-form-bg: rgba(255, 255, 255, 0.8);
+    --vip-color: #E88D4C;
+    --uploader-bg : #F6F4FF;
+  --green:#00952A;
+
+
+    --primary-color: #7859ED;
+    --primary-light: #C4B2FB;
+    --primary-lighter: #EDE7FE;
+        --color-pressed: #593EAF;
+    --secondary-color: #f0f0f0;
+    --secondary-light: #F6F4FF;
+    --text-color: #484848;
+    --text-light: #666;
+    --text-lighter: #999999;
+    --border-color: rgba(230, 230, 230, 1);
+    --success-color: #2D643D;
+    --success-light: #e8f5e9;
+    --warning-color: #ff9800;
+    --danger-color: #F25656;
+    --danger-color-dark: #8C3636;
+    --danger-color-light: #FFE8E8;
+    --white: #ffffff;
+     --offWhite: rgba(255, 255, 255, 0.6); 
+    --offWhite2: rgba(255, 255, 255, 0.3);  
+    
+    --lightWhite: rgba(0, 0, 0, 0.01);
+    --shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    --divider: #E6E6E6;
+    --table-header-color: #D9EDFB;
+    --text-green: #2D643D;
+    --light-blue: #C8E8FD;
+    --dark-blue: #214C68;
+    --tag-text: #627E93;
+    --tag-bg: #EDF8FE;
+    --menu-panel-bg: rgb(246 247 255);
+    --subMenu-panel-bg:rgb(244 244 255/83%);
+
+
+
+
+  /* Status */
+
+    --completed-color: #E2F8E8;
+    --completed-text-color: #2D643D;
+    --in-progress-color: #F8F1DA;
+    --in-progress-text-color: #64572D;
+    --cancelled-color: #FFE8E8;
+    --cancelled-text-color: #8C3636;
+    --looking-for-more-color: #EDF8FE;
+    --looking-for-more-text-color: #3881AF;
+    --waiting-text-color: #64572D;
+    --waiting-color:#F8F1DA;
+    --green-text:  #00952A;
+
+
+
+
+/* Stepper */
+
+--default-stepper: #EDF8FE;
+--default-stepper-line: #E6E6E6;
+--default-stepper-text: #999999;
+--active-stepper: #AEDDFB;
+--active-stepper-text: #2B6488;
+--completed-stepper: #BBF7CD;
+--completed-stepper-text: #2D643D;
+
+
+
+    /* Input Field */
+
+    --label-color: #878787; 
+    --placeholder-color: #B3B3B3;
+    --disabled-color:#B3B3B3;; 
+    --input-color: #484848;
+
+
+
+/* Table */
+
+--table-header-text: #919090;
+--table-header-bg: rgba(189, 225, 248, 0.3);
+
+
+/* Metric card Icons shadows */
+
+--group-icon-shadow: rgba(114, 197, 249, 0.27);
+--customer-icon-shadow: rgba(230, 111, 247, 0.27);
+--file-icon-shadow: rgba(247, 191, 79, 0.27);
+--bars-icon-shadow: rgba(44, 209, 224, 0.27);
+
+
+
+
+
+
+/* Activity History */
+
+--tag-bg: #EAF3F7 ;
+--activity-date-label-bg: #b7d8ec7c;
+--tag-text-color: #627E93;
+
+--scrollbar-track-color: #f1f1f1; /* Default track color */
+  --scrollbar-width: 6px; /* Default scrollbar width */
+
+--pending-invoice-alert-bg : #FFF5E6;
+--pending-invoice-alert-border: #FCA625;
+ --pending-invoice-alert-text :  #D17E02;
+
+}
+
+
+
+
+.wrapper {
+    min-height: 100vh;
+    height: 100%;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.ellipsis{
+    position: absolute;
+    width: 1448.10px;
+    height: 1018.10px;
+    top: 713.81px;
+    left: -0.44px;
+    transform: rotate(-29.52deg);
+    transform-origin: top left;
+    background: rgba(214, 197, 242, 0.349);
+    filter: blur(284px);
+ }
+ body.safari .ellipsis{
+  backdrop-filter: blur(284px);
+ }
+ .empty-layer{
+    width: 100%;
+    height:100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+  }
+
+  .react-flow__controls-button:last-child {
+    display: none;
+    /* visibility: hidden; */
+  }
+  .react-flow__panel.bottom {
+    bottom: 73% !important;
+  }
+
+  .react-flow__panel >  a{
+ display: none;
+  }
+
+
+/* WebKit-based browsers (Chrome, Safari, Edge) */
+*::-webkit-scrollbar {
+  width: var(--scrollbar-width);
+  height: var(--scrollbar-width); /* For horizontal scrollbars */
+}
+
+
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track-color);
+  border-radius: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--primary-color);
+  border-radius: 10px;
+  /* border: 1px solid var(--scrollbar-track-color); Optional: Adds padding around thumb */
+}

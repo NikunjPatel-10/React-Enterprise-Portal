@@ -1,0 +1,131 @@
+.phone-input-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+ 
+    gap:4px;
+    box-sizing: border-box;
+  }
+  
+  .phone-input-label {
+    position: relative;
+    height: 20px;
+    font-size: 12px;
+    color: var(--label-color);
+  }
+  
+  .required {
+    color: red;
+  }
+  
+  .phone-input-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: white;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    height: 40px;
+    box-sizing: border-box;
+    border-bottom: none;
+  }
+
+  .label-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:15px;
+    height: 15px;
+    cursor: pointer;
+}
+
+  
+  .phone-input-container.hovered {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .phone-input-container.focused {
+    border-bottom: 2px solid var(--primary-color);
+  }
+  
+  .phone-input-container.error {
+    border-bottom: 2px solid var(--danger-color);
+  }
+  
+  .country-code-selector {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    user-select: none;
+    margin-right: 12px;
+    position: relative;
+    font-weight: 500;
+    color: var(--text-color);
+  }
+  
+  .dropdown-arrow {
+    height: 24px;
+    width: 24px;
+  }
+  
+  .country-code-dropdown {
+    position: absolute;
+    top: 150%;
+    left: -35%;
+    width: 60px;
+    max-height: 150px;
+    overflow-y: scroll;
+    margin-top: 4px;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 6px 0;
+    z-index: 999;
+  }
+  
+ul {
+        padding: 0;
+        margin: 0;
+    }
+
+  .country-code-dropdown li {
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .country-code-dropdown li:hover {
+    background-color: #f0f0ff;
+  }
+  
+  .phone-input-field {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-weight: 400;
+    line-height: 20px;
+    font-size: 16px;
+    padding: 6px 12px;
+    color: var(--input-color);
+    background-color: transparent;
+    height: 40px;
+    box-sizing: border-box;
+  }
+  .phone-input-field::placeholder{
+    color: var(--placeholder-color);
+    font-size: 16px;
+  }
+  
+  .phone-input-error {
+    color: var(--danger-color) !important;
+    font-size: 12px !important;
+    margin-top: 0 !important;
+    font-weight: 500 !important;
+  }
+  
+
+  input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}

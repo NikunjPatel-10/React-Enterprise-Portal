@@ -1,0 +1,17 @@
+.branch-select-dropdown{
+display: flex;
+justify-content: center;
+align-items: center;
+gap:2px
+}
+
+.customerList-dashboard-table-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:8px  24px;
+
+  }
+  .important-checkbox{
+    min-width: 150px;
+  }

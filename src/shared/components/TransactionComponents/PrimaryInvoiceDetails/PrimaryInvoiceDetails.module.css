@@ -1,0 +1,134 @@
+.error {
+  color: var(--danger-color) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-top: 0 !important;
+}
+
+.userProfileFormSection {
+  margin-bottom: 12px;
+  padding: 8px 24px;
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 8px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 0px;
+  text-wrap: nowrap;
+}
+
+
+/* Pending Invoice Orders Alert */
+.newPendingInvoiceOrdersContainer {
+  margin-bottom: 12px;
+  width: 100%;
+  background-color: var(--pending-invoice-alert-bg);
+  border-radius: 12px;
+  border: 2px solid var(--pending-invoice-alert-border);
+}
+
+.pendingAlert {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+}
+
+.pendingAlert > p {
+  color: var(--text-color);
+  line-height: 170%;
+  font-weight: 600;
+}
+
+.checkPendingOrderButton {
+  color: var(--pending-invoice-alert-text);
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Primary Invoice Details Layout */
+.newPrimaryDetails {
+  gap: 12px;
+  align-items: start;
+  justify-items: start;
+  row-gap: 1px;
+}
+
+.newPrimaryDetails > div {
+  width: 100%;
+  width: -webkit-fill-available;
+}
+
+.primaryInvoiceFieldsContainer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.primaryInvoiceFieldWrapper {
+  width: 100%;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+/* Sticky Banner */
+.stickyInvoiceBanner {
+  position: fixed;
+  top: 110px;
+  left: 0;
+  max-width: 1920px;
+  width: 100%;
+  margin: 0 auto;
+  height: 60px;
+  box-sizing: border-box;
+  background-color: var(--primary-lighter);
+  border: 1px solid white;
+  padding: 10px 20px;
+  z-index: 1500;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease-in-out;
+  animation: slideDown 0.3s ease-in-out forwards;
+}
+
+.bannerContent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: var(--text-color);
+}
+
+.bannerLabel {
+  color: var(--text-lighter);
+  font-weight: 500;
+}
+
+.bannerSeparator {
+  color: #ccc;
+  margin: 0 8px;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(-15px);
+  }
+}

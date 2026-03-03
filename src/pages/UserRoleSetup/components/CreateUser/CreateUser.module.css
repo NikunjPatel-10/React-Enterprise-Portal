@@ -1,0 +1,377 @@
+/* Container for the entire page */
+.appContainer{
+  padding-top: 24px;
+}
+
+.pageContainer {
+ max-width: 1920px;
+  margin: 0 auto;
+  padding: 24px;
+ padding-top: 0px!important;
+  height: 100vh; /* Full viewport height */
+  overflow: hidden; /* Prevent page scrolling */
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Fixed header wrapper */
+.screenHeaderWrapper {
+  width: 100%;
+  z-index: 11; /* Ensure header is above sidebar and content */
+  flex-shrink: 0;/* Ensure header is above sidebar and content */
+}
+
+/* Container for the entire form */
+.verticalFormContainer {
+  display: flex;
+  gap: 10px;
+  height: 100%; /* Take full height of parent */
+  flex: 1; /* Take remaining space */
+  overflow: hidden; /* Prevent container scrolling */
+  z-index: 10;
+}
+
+.formContainerEdit {
+padding: 0; /* Required for edit mode */
+  margin-top: 20px; 
+}
+
+/* Sidebar navigation */
+.verticalSidebar {
+  overflow-x: hidden;
+   width: 344px;
+  min-width: 344px;
+  flex-shrink: 0; /* Prevent sidebar from shrinking */
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  height: fit-content; /* Take full height of parent */
+  overflow-y: auto;
+}
+
+.formSidebarEdit {
+ max-height: calc(100vh - 200px); 
+}
+
+/* Sidebar item */
+.verticalSidebarItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  height: 64px;
+  min-height: 64px;
+  box-sizing: border-box;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.verticalSidebarItem:last-child {
+  border-bottom: none;
+}
+
+.verticalSidebarItem:hover {
+  background-color: #e9ecef;
+}
+
+.verticalSidebarItem.active {
+  position: relative;
+  background-color: white;
+  border-bottom: 3px solid var(--primary-color);
+  color: var(--text-color);
+}
+
+/* Form content area */
+.verticalFormContent {
+flex: 1;
+  /* padding-bottom: 40px; Bottom spacing */
+  overflow-y: auto; /* Enable scrolling for content */
+  height: calc(100vh - 188px);
+  padding-right: 0;
+}
+
+.verticalFormContent > form {
+margin-bottom: 95px;
+}
+
+
+.verticalFormContentEdit{
+  height: calc(100vh - 315px);
+}
+
+.hideScrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+
+/* Form section styling */
+.userProfileFormSection {
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 16px 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sectionHeader h3 {
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--text-color);
+  line-height: 100%;
+}
+
+/* Fields container */
+.fieldsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Field row for grid layout */
+.fieldRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.fieldRowSingle {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+/* Field column */
+.fieldColumn {
+  grid-column: span 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Form navigation buttons */
+.formNavigation {
+   display: flex;
+    justify-content: end;
+    gap: 16px;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    background-color: var(--offWhite);
+    border: 2px solid var(--white);
+    padding: 12px 16px 12px 16px;
+    z-index: 1900;
+    height: 72px;
+    box-sizing: border-box;;
+}
+/* Field label styling */
+.fieldLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: var(--text-color);
+}
+
+.fieldLabel.required:after {
+  content: "*";
+  color: #e53935;
+  margin-left: 4px;
+}
+
+/* Field error message */
+.fieldError {
+  font-size: 12px;
+  color: #e53935;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+/* RoleGroupComponent Styles */
+/* .roleGroupSection {
+  padding: 16px 0;
+} */
+
+.searchContainer {
+  margin-bottom: 16px;
+}
+
+.selectedItems {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.selectedItem {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 16px;
+  background-color: #e6f0fa;
+}
+
+.chipContent {
+  display: flex;
+  align-items: center;
+  margin-right: 8px;
+}
+
+.roleLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e40af;
+  white-space: normal;
+  word-break: break-word;
+  line-height: 1.2;
+  max-width: 200px;
+}
+
+.removeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.removeButton img {
+  width: 16px;
+  height: 16px;
+}
+
+.columns {
+  display: flex;
+  gap: 16px;
+}
+
+.column {
+  flex: 1;
+  max-height: 250px;
+  height: 250px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding-left: 12px;
+  background: #fff;
+}
+
+.columnTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-color);
+  padding: 8px 0;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  padding: 16px 6px;
+  font-size: 13.5px;
+  color: var(--text-color);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.2s;
+}
+
+.list li:hover {
+  background: #f5f5f5;
+}
+
+.list li.selected {
+  background: #e6f0fa;
+  color: #1e40af;
+  font-weight: 500;
+}
+
+.list li img {
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+}
+
+.addButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.addButton img {
+  width: 16px;
+  height: 16px;
+}
+
+
+@media (max-width: 1024px) {
+.verticalFormContainer {
+    flex-direction: column;
+  }
+
+.verticalFormContent{
+  max-height: calc(100vh - 44vh);
+}
+
+  .verticalFormContentEdit{
+    max-height: calc(100vh - 64vh);
+  }
+
+  .verticalSidebar {
+    position: static;
+    width: 100%;
+    max-height: none;
+  }
+
+  .verticalFormContent {
+    margin-left: 0;
+  }
+
+  .fieldRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+  .fieldRow {
+    grid-template-columns: 1fr;
+  }
+
+  .columns {
+    flex-direction: column;
+  }
+
+  .column {
+    max-height: none;
+    margin-bottom: 16px;
+  }
+
+@media  screen and  (min-width: 1920px) {
+
+  .verticalFormContent{
+    height: calc(100vh - 15vh);
+  }
+  .verticalFormContentEdit{
+  height: calc(100vh - 24vh);
+}
+
+}

@@ -1,0 +1,237 @@
+.resource-enrichment-profile-card {
+    display: flex;
+    flex-direction: column;
+    width: 452px;
+    box-sizing: border-box;
+    padding:16px  24px;
+    background: var(--offWhite);
+    border: 1px solid var(--white);
+    border-radius: 2px;
+    /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); */
+    gap: 16px;
+}
+
+.resource-enrichment-profile-header {
+    display: flex;
+    align-items: start;
+    gap: 12px;
+}
+
+.resource-enrichment-profile-image {
+    width: 84px;
+    height: 84px;
+    border-radius: 8%;
+    /*background-color: var(--text-lighter);*/
+    /*object-fit: cover;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--white, #FFFFFF);
+}
+
+.resource-enrichment-profile-info {
+    margin-top: 5px;
+    /*display: flex;*/
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    /* gap: 12px */
+}
+
+.resource-enrichment-profile-name-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+.resource-enrichment-profile-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin: 0;
+    display: inline;
+}
+
+.resource-enrichment-profile-vip-badge {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background: var(--vip-color);
+    color: var(--white);
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.resource-enrichment-profile-id {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-lighter);
+    margin-top: 5px;
+    /*padding-bottom: 12px;*/
+}
+
+.resource-enrichment-profile-status-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+.resource-enrichment-profile-contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px
+}
+
+.resource-enrichment-profile-contact-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-color);
+
+
+}
+
+.resource-enrichment-profile-icon {
+    display: flex;
+    align-items: center;
+
+}
+
+
+.resource-enrichment-profile-link-button {
+    color: var(--primary-color);
+    font-size: 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.resource-enrichment-profile-action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    /* margin-bottom: 16px; */
+}
+
+
+.resource-enrichment-profile-icon-clock {
+    font-size: 14px;
+}
+
+.resource-enrichment-profile-add-tags {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+}
+
+.resource-enrichment-profile-add-tags-text {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color:var(--text-color)
+}
+
+.resource-enrichment-profile-add-tag-button {
+    font-size: 18px;
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+
+.resource-enrichment-profile-icon-clock {
+    width: 32px;
+    height: 32;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* TAGS CSS */
+
+.resource-enrichment-profile-tags-expand-box {
+    background-color: var(--lightWhite);
+    border-radius: 12px;
+    /* padding: 16px; */
+    margin-top: 8px;
+}
+
+.selected-tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.tag-chip {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-weight: 500;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.tag-chip.selected {
+    background-color: var(--tag-bg);
+    color: var(--tag-text-color);
+
+}
+
+.tag-chip.selected-value {
+    background-color: var(--primary-lighter);
+    color: var(--primary-color);
+
+}
+
+.custom-tag-toggle-container {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.custom-tag-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.custom-tag-toggle-btn {
+    display: flex;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: var(--primary-color);
+}
+
+.custom-tag-toggle-btn.remove {
+    color: #e53e3e;
+}
+
+.tag-limit-note {
+    font-size: 11px;
+    color: #9ca3af;
+    margin-top: 8px;
+}

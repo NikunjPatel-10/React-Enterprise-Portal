@@ -1,0 +1,32 @@
+.profile-sidebar {
+  width: 330px;
+  background: var(--offWhite);
+  border: 1px solid var(--white);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+}
+
+.profile-sidebar-option {
+  cursor: pointer;
+  color: var(--text-color);
+  padding: 20px 20px;
+  font-size: 0.95rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.profile-sidebar-option:last-child {
+  border-bottom: none;
+}
+
+.profile-sidebar-option:hover {
+  background-color: var(--white);
+ border-bottom: 3px solid var(--primary-color);
+}
+
+.profile-sidebar-option-active,.profile-sidebar-option-active:last-child  {
+  background-color: var(--white);
+ border-bottom: 3px solid var(--primary-color) !important;
+  font-weight: 600;
+}

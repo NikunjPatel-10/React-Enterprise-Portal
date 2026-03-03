@@ -1,0 +1,64 @@
+.address-card {
+    width: 1038px;
+    height: 85px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    box-sizing: border-box;
+   
+  }
+  
+  .address-left {
+    display: flex;
+    align-items: center;
+  }
+  
+  .home-icon {
+    padding: 8px;
+    margin-right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .address-text {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .address-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-color)
+  }
+  
+  .address-details {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-lighter);
+    margin-top: 4px;
+  }
+  
+  .divider {
+    width: 1px;
+    height: 14px;
+    background-color: #d1d1d1;
+    align-self: center;
+  }
+  
+  .address-actions {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+  }
+  

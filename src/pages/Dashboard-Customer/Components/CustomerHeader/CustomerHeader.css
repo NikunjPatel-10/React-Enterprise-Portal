@@ -1,0 +1,26 @@
+.customer-header-wrapper {
+    padding-bottom: 16px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.customer-header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--offWhite);
+    border: 1px solid var(--white);
+    border-radius: 8px;
+    padding: 16px 0px;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.customer-header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-right: 16px;
+}

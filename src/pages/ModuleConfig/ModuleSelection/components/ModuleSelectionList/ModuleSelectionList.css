@@ -1,0 +1,12 @@
+.module-title{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.module-list-container{
+    background-color: var(--offWhite);
+    border: 2px solid var(--white);
+    border-radius: 8px;
+    padding: 16px 24px;
+}

@@ -1,0 +1,17 @@
+
+
+
+.insights-wrapper{
+    padding: 0 24px;
+}
+
+.insights-table {
+
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 16px 24px;
+    box-sizing: border-box;
+    border: 1px solid var(--white);
+    background-color: var(--offWhite);
+}

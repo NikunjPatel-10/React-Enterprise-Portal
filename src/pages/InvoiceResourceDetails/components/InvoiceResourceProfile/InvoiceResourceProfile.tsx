@@ -1,0 +1,459 @@
+import React, {useEffect, useState} from "react";
+import "./InvoiceResourceProfile.css";
+import Button from "../../../../shared/components/Buttons/Button.tsx";
+import StatusTag from "../../../../shared/components/StatusTag/StatusTag.tsx";
+import {
+    AddCircular2,
+    ClockIcon,
+    InfoCircle,
+    Mail,
+    Phone, RefreshCircle,
+    RemoveCircular,
+} from "../../../../shared/utilities/assets/shared.assets.ts";
+import AutoSuggestSearchBar from "../../../../shared/components/Inputs/AutoSuggestInput/AutoSuggestInput.tsx";
+import Tooltip from "../../../../shared/components/Tooltip/Tooltip.tsx";
+import {getInitials, getNameColor, statusOptions} from "../../../../core/utilities/constants/core.constant.ts";
+import PopoverMenu from "../../../../shared/components/Popover/Popover.tsx";
+import styles
+    from "../../../../shared/components/Table/components/CustomerTable/CustomerTableRow/CustomerTableRow.module.css";
+import {getStatusLabel} from "../../../Branch-Form/utilities/services/branch-form.service.ts";
+import axiosInstance, {endpoints} from "../../../../utils/axios.ts";
+import {
+    getTagByResourceListApi,
+    getTagListApi,
+    mapTagApi,
+    saveTagApi,
+    unmapTagApi
+} from "../../utilities/services/tag.service.ts";
+import { PopupFormModal } from "../../../../shared/components/Popups/Popups.ts";
+import {EntityState, WorkflowStatus, WorkflowStatusText} from "../../../../core/utilities/enums/core.enum.ts";
+import { COLORS } from "../../../../core/utilities/constants/colors.tsx";
+
+
+interface CustomerProfileProps {
+    profileImage: string;
+    name: string;
+    resourceEnrichmentId: string;
+    isVip?: boolean;
+    status: {
+        label: string;
+        description: string;
+    };
+    phone: string;
+    email: string;
+    onUpdateStatus: () => void;
+    onViewProfile: () => void;
+    onShareProfile: () => void;
+    onNotesDocs: () => void;
+    onAddTags: () => void;
+    onRefreshApi: () => void;
+    approvedId: any;
+}
+
+ const submitColorMap = {
+  [WorkflowStatus.APPROVED]: COLORS.APPROVE_COLOR,
+  [WorkflowStatus.LOOKING_FOR_MORE]: COLORS.LOOKING_FOR_MORE_COLOR,
+  [WorkflowStatus.CANCELLED]: COLORS.CANCEL_COLOR,
+  [WorkflowStatus.REJECTED]: COLORS.REJECT_COLOR,
+}; 
+
+const titleMap = {
+  [WorkflowStatus.APPROVED]: WorkflowStatusText.APPROVE,
+  [WorkflowStatus.LOOKING_FOR_MORE]: WorkflowStatusText.LOOKING_FOR_MORE,
+  [WorkflowStatus.CANCELLED]: WorkflowStatusText.CANCEL,
+  [WorkflowStatus.REJECTED]: WorkflowStatusText.REJECT,
+};
+  const submitTextMap = {
+  [WorkflowStatus.APPROVED]: WorkflowStatusText.APPROVE,
+  [WorkflowStatus.LOOKING_FOR_MORE]: WorkflowStatusText.LOOKING_FOR_MORE,
+  [WorkflowStatus.CANCELLED]: WorkflowStatusText.CANCEL,
+  [WorkflowStatus.REJECTED]: WorkflowStatusText.REJECT,
+};
+
+const InvoiceResourceProfile: React.FC<CustomerProfileProps> = ({
+                                                                       onShareProfile,
+                                                                       name,
+                                                                       resourceEnrichmentId,
+                                                                       isVip = false,
+                                                                       status,
+                                                                       onRefreshApi,
+                                                                       phone,
+                                                                       email,
+                                                                       onUpdateStatus,
+                                                                       onViewProfile,
+                                                                       onNotesDocs,
+                                                                    approvedId,
+                                                                   }) => {
+    const [showTagSearch, setShowTagSearch] = useState(true);
+    const [searchTerm, setSearchTerm] = useState("");
+    const [selectedTags, setSelectedTags] = useState<string[]>([]);
+    const [customTags, setCustomTags] = useState<string[]>([]);
+    const [allSuggestions, setAllSuggestions] = useState<string[]>([]);
+    const [resourceTags, setResourceTags] = useState<string[]>([]);
+    const [isApiFailureOpen, setIsApiFailureOpen] = React.useState(false);
+  const [responseData,setResponseData] = useState<any>(null);
+
+    const handleSelectTag = (tag: string) => {
+        setShowTagSearch(false);
+        mapTagsApi(tag);
+        setSearchTerm("");
+    };
+
+    const handleCreateNew = (newTag: string) => {
+        saveTagsApi(newTag);
+        setSearchTerm("");
+    };
+
+    const toggleTag = (tag: string) => {
+        unmapTagsApi(tag);
+    };
+    const getFilteredStatusOptions = () => {
+        if (status.label === WorkflowStatus.PENDING_FOR_APPROVAL) {
+            return statusOptions.filter((option) =>
+                [WorkflowStatus.APPROVE, WorkflowStatus.LOOKING_FOR_MORE, WorkflowStatus.REJECT].includes(option.value)
+            );
+        } else if (
+            status.label === WorkflowStatus.DRAFT ||
+            status.label === WorkflowStatus.LOOKING_FOR_MORE
+        ) {
+            return statusOptions.filter((option) =>
+                [WorkflowStatus.CANCEL].includes(option.value)
+            );
+        }
+        return statusOptions;
+    };
+
+
+    const [modalType, setModalType] = useState(null);
+    const [isModalOpen, setIsModalOpen] = useState(false);
+ const fetchData = async () => {
+
+        await getbyResourceApi();
+        await getTagList();
+    };
+
+    
+    useEffect(() => {
+        fetchData();
+    }, []);
+    const handleModalOpen = (type: any) => {
+        console.log(type);
+        setModalType(type);
+        setIsModalOpen(true);
+    };
+
+
+    const handleModalFormSubmit = (e: any) => {
+        console.log(status.label);
+        console.log(modalType);
+        console.log(e);
+
+        if (
+            (modalType ===  WorkflowStatus.LOOKING_FOR_MORE ||
+                modalType === WorkflowStatus.REJECT) &&
+            e !== ""
+        ) {
+            changeStatusApi(approvedId, modalType, e);
+        } else {
+            changeStatusApi(approvedId, modalType, e);
+        }
+    };
+    const handleModalCancel = () => {
+        setIsModalOpen(false);
+        setModalType(null);
+    };
+
+    const changeStatusApi = async (draftId: any, status: any, e: any) => {
+        try {
+            const response = await axiosInstance.post<any>(
+                endpoints.dashboardBranch.dashboardBranchStatusChange,
+                {
+                    status: status,
+                    draftId: draftId,
+                    comment: e,
+                }
+            );
+            const res = response.data;
+            if (res.rcode === 200) {
+                setIsModalOpen(false);
+                setModalType(null);
+                if (onRefreshApi) {
+                    onRefreshApi({});
+                }
+            }
+            if (res.rcode !== 200) {
+                setResponseData(res)
+                setIsApiFailureOpen(true);
+            }
+        } catch (error) {
+            console.log(error);
+        }
+    };
+
+
+    const saveTagsApi = async (newTag: any) => {
+        try {
+            const response = await saveTagApi({
+                'tagId': newTag,
+            });
+            const res = response.data;
+            if (res.rcode === 200) {
+                mapTagsApi(newTag);
+            } else {
+                setResponseData(res)
+                setIsApiFailureOpen(true);
+            }
+        } catch (error) {
+            console.error("Error fetching ownership data:", error);
+        }
+    };
+
+    const mapTagsApi = async (newTag: any) => {
+        try {
+            const response = await mapTagApi({
+                'tagId': newTag,
+                'resourceId': approvedId,
+                'resourceType': EntityState.PRODUCT_APPROVED,
+            });
+            const res = response.data;
+            if (res.rcode === 200) {
+                fetchData();
+                // handleSelectTag(newTag);
+            } else {
+                setResponseData(res)
+                setIsApiFailureOpen(true);
+            }
+        } catch (error) {
+            console.error("Error fetching ownership data:", error);
+        }
+    };
+
+
+    const unmapTagsApi = async (newTag: any) => {
+        try {
+            const response = await unmapTagApi({
+                'tagId': newTag,
+                'resourceId': approvedId,
+                'resourceType': EntityState.PRODUCT_APPROVED,
+            });
+            const res = response.data;
+            if (res.rcode === 200) {
+                fetchData();
+            } else {
+                setResponseData(res)
+                setIsApiFailureOpen(true);
+            }
+        } catch (error) {
+            console.error("Error fetching ownership data:", error);
+        }
+    };
+
+   
+
+    const getTagList = async () => {
+        setAllSuggestions([]);
+        try {
+            const response = await getTagListApi();
+            const res = response.data;
+            if (res.rcode === 200) {
+                const allTags = res.rdata.map((item: any) => item.tagId);
+                // Filter out tags that are already associated with the resource
+                const filteredTags = allTags.filter((tag: string) => !resourceTags.includes(tag));
+                setAllSuggestions(filteredTags);
+            } else {
+                setResponseData(res)
+                setIsApiFailureOpen(true);
+            }
+        } catch (error) {
+            console.error("Error fetching ownership data:", error);
+        }
+    };
+
+    const getbyResourceApi = async () => {
+        try {
+            const response = await getTagByResourceListApi({
+                'resourceId': approvedId,
+                'resourceType': EntityState.PRODUCT_APPROVED,
+            });
+            const res = response.data;
+            if (res.rcode === 200) {
+                const resourceTagIds = res.rdata.map((item: any) => item.tagId);
+                setResourceTags(resourceTagIds);
+                setSelectedTags(resourceTagIds);
+                setCustomTags(resourceTagIds);
+            } else {
+                setResponseData(res)
+                setIsApiFailureOpen(true);
+            }
+        } catch (error) {
+            console.error("Error fetching ownership data:", error);
+        }
+    };
+
+    return (
+        <div className="resource-enrichment-profile-card">
+            <div className="resource-enrichment-profile-header">
+                <div className="resource-enrichment-profile-image" style={{ backgroundColor: getNameColor( 'Abhishek Kumar') }}>{getInitials('Abhishek Kumar')}</div>
+                <div className="resource-enrichment-profile-info">
+                    <h2 className="resource-enrichment-profile-name">Abhishek Kumar</h2>
+                    <p className="resource-enrichment-profile-id">{resourceEnrichmentId}</p>
+                    <div className="resource-enrichment-profile-status-row">
+                        <StatusTag status={getStatusLabel("APPROVED") ?? "-"}>
+                            {status.description && (
+                                <Tooltip content={status.description} position="top">
+                                    <img src={InfoCircle} alt="Info"/>
+                                </Tooltip>
+                            )}
+                        </StatusTag>
+                        {status.label !== "APPROVED" &&
+                            status.label !== "CANCELLED" &&
+                            status.label !== "REJECTED" && (
+                                <PopoverMenu
+                                    position="left"
+                                    index={0}
+                                    trigger={
+                                        <Button variant="tertiary" onClick={onUpdateStatus}>
+                                            <img
+                                                src={RefreshCircle}
+                                                alt="More"
+                                                className={styles.tableMenuIcon}
+                                            />
+                                        </Button>
+                                    }
+                                    onOpenChange={(isOpen: boolean, id: number) => {
+                                    }}
+                                >
+                                    {getFilteredStatusOptions().map((data: any) => (
+                                        <div
+                                            onClick={(e) => {
+                                                // e.stopPropagation();
+                                                handleModalOpen(data.value);
+                                                console.log(data.value);
+                                            }}
+                                        >
+                                            <div style={{justifyContent: "center"}}>{data.label}</div>
+                                        </div>
+                                    ))}
+                                </PopoverMenu>
+                            )}
+                    </div>
+                </div>
+            </div>
+
+            <div className="resource-enrichment-profile-contact-info">
+              {phone &&  <div className="resource-enrichment-profile-contact-row">
+          <span className="resource-enrichment-profile-icon">
+            <img src={Phone} alt="Mail Icon"/>
+          </span>
+                    <span className="resource-enrichment-profile-phone">{phone}</span>
+                </div>}
+               {email && <div className="resource-enrichment-profile-contact-row">
+          <span className="resource-enrichment-profile-icon">
+            <img src={Mail} alt="Mail Icon"/>
+          </span>
+                    <span className="resource-enrichment-profile-email">{email}</span>
+                </div>}
+            </div>
+
+            <div className="resource-enrichment-profile-link-row">
+                <button
+                    className="resource-enrichment-profile-link-button"
+                    onClick={onViewProfile}
+                >
+                    View Profile Details
+                </button>
+            </div>
+
+            <div className="resource-enrichment-profile-action-buttons">
+                <Button variant="secondary" onClick={onShareProfile}>
+                    Share Profile
+                </Button>
+                <Button
+                    variant="secondary"
+                    onClick={onNotesDocs}
+                >
+                    Notes & Documents
+                </Button>
+                <span className="resource-enrichment-profile-icon-clock">
+          <img src={ClockIcon} alt="Clock Icon"/>
+        </span>
+            </div>
+
+            <div className="resource-enrichment-profile-tags-section">
+                <div className="resource-enrichment-profile-add-tags">
+                    <p className="resource-enrichment-profile-add-tags-text">Add Tags</p>
+                    <button
+                        className={`resource-enrichment-profile-add-tag-button ${
+                            showTagSearch ? "active" : ""
+                        }`}
+                        onClick={() => setShowTagSearch((prev) => !prev)}
+                    >
+                        <img
+                            src={showTagSearch ? RemoveCircular : AddCircular2}
+                            alt={showTagSearch ? "Remove tag" : "Add tag"}
+                        />
+                    </button>
+                </div>
+
+                {showTagSearch && (
+                    <div className="resource-enrichment-profile-tags-expand-box">
+
+
+                        <AutoSuggestSearchBar
+                            searchValue={searchTerm}
+                            onChange={setSearchTerm}
+                            onSelectSuggestion={handleSelectTag}
+                            onCreateNew={handleCreateNew}
+                            suggestions={allSuggestions.filter(
+                                (s) => !selectedTags.includes(s)
+                            )}
+                            placeholder="Search or create tag..."
+                            minCharsForSuggestions={1}
+                        />
+
+                        {/* Created custom tags */}
+                        <div className="custom-tag-toggle-container">
+                            {customTags.map((tag) => (
+                                <div key={tag} className="custom-tag-toggle">
+                  <span
+                      className={`tag-chip selected-value`}
+                  >
+                    {tag}
+                      <button
+                          className={`custom-tag-toggle-btn remove`}
+                          onClick={() => toggleTag(tag)}
+                      >
+                      <img
+                          src={RemoveCircular}
+                          alt={"Remove tag"}
+                          className="tag-toggle-icon"
+                      />
+                    </button>
+                  </span>
+                                </div>
+                            ))}
+                        </div>
+                        <p className="tag-limit-note">You can add up to 5 tags</p>
+                    </div>
+                )}
+            </div>
+
+            <PopupFormModal
+               title={titleMap[modalType]}
+                isActive={isModalOpen}
+                onCancel={() => {
+                    handleModalCancel();
+                }}
+                onSubmit={handleModalFormSubmit}
+                submitText={submitTextMap[modalType]}
+                cancelText={WorkflowStatusText.BACK}
+                submitColor={submitColorMap[modalType]}
+                cancelColor={COLORS.CANCEL_BUTTON_COLOR}
+                maxLength={200}
+            />
+            
+        </div>
+    );
+};
+
+export default InvoiceResourceProfile;

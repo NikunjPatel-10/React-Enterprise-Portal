@@ -1,0 +1,128 @@
+.select-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+   
+    /* max-width: 330px; */
+    position: relative;
+  }
+  
+  .select-input-label {
+    height: 20px;
+    font-size: 14px;
+    color: var(--label-color);
+    font-weight: 400;
+  }
+  
+  .select-required {
+    color: var(--danger-color);
+  }
+  
+  .select-input-container {
+    display: flex;
+    align-items: center;
+    background-color: var(--white);
+    /* border-bottom: 1px solid #e5e7eb; */
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    height: 40px;
+    box-sizing: border-box;
+  }
+  
+  .select-input-container.select-focused {
+    border-bottom: 2px solid var(--primary-color);
+  }
+  
+  .select-input-container.select-error {
+    border-bottom: 2px solid var(--danger-color);
+  }
+  
+  .select-input-value {
+    flex: 1;
+    color: var(--input-color);
+    font-size: 16px;
+    font-weight: 400;
+  }
+  .placeholder-text {
+    color: var(--placeholder-color);
+    font-weight: 450;
+    font-size: 16px;
+  }
+  
+  .select-dropdown-icon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .select-dropdown {
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 4px;
+    margin-top: 0px !important;
+    z-index: 1000;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+  
+  .select-option {
+    padding: 10px 12px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .select-option:hover {
+    background-color: #f3f3f3;
+  }
+  
+  .select-option.selected {
+    font-weight: 600;
+    background-color: #f0edff;
+    color: var(--primary-color);
+    font-size: 16px;
+  }
+  
+  .select-checkmark {
+    font-size: 14px;
+  }
+  
+  .select-input-error {
+    color: var(--danger-color);
+    font-size: 12px;
+    font-weight: 400;
+  }
+  
+
+  .disabled-option {
+  opacity: 0.6;
+  cursor: not-allowed!important;
+  /* background-color: #f5f5f5; */
+}
+
+.disabled-option:hover {
+  background-color: #f5f5f5 !important;
+}
+
+/* default (down) */
+.select-dropdown.dropdown-down {
+  top: 100%;
+  margin-top: 4px;
+}
+
+/* open upwards */
+.select-dropdown.dropdown-up {
+  bottom: 100%;
+  margin-bottom: 4px;
+  top: auto; /* override */
+}
+

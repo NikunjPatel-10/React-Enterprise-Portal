@@ -1,0 +1,240 @@
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .popup-content {
+    background-color: #fffffff3;
+    border-radius: 8px;
+    padding: 24px;
+    width: 70%;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .popup-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #333;
+    text-align: start;
+  }
+  
+  .form-layout-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  
+  .steps-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .step-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 16px;
+    background-color: rgba(249, 249, 249, 0.2);
+    transition: all 0.2s ease;
+  }
+  
+  .step-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .step-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  
+  .step-title-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .step-number {
+    font-weight: 600;
+    color: #555;
+  }
+  
+  .step-title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  
+  .step-description {
+    margin-top: 4px;
+    margin-bottom: 12px;
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  .step-actions {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .icon-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+  }
+  
+  .icon-button:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+  
+  .edit-icon, .delete-icon {
+    font-size: 16px;
+  }
+  
+  .step-sections {
+    margin-top: 12px;
+  }
+  
+  .add-step-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+  }
+  
+  .add-new-step-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: 1px dashed #ccc;
+    border-radius: 6px;
+    padding: 12px 16px;
+    cursor: pointer;
+    color: #555;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    text-wrap: nowrap;
+  }
+
+  .add-new-step-button:disabled{
+    cursor: not-allowed;
+  }
+  
+  .add--new-step-button:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+    border-color: #999;
+  }
+  
+  .add--new-step-button img {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .new-step-container, .step-edit-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 16px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .step-edit-form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .new-step-container h3, .step-edit-form h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  
+  .new-step-actions, .step-edit-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+  }
+  
+  .select-step-label {
+    font-weight: 500;
+    margin-bottom: 4px;
+    display: block;
+  }
+  
+  .popup-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  
+  .no-steps-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 0;
+  }
+  
+  /* Style for displaying selected sections */
+  .selected-section {
+    background-color: #f0f7ff;
+    color: #0066cc;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-right: 4px;
+    margin-bottom: 4px;
+    font-size: 0.85rem;
+  }
+  
+  .selected-section-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  
+  /* Responsiveness */
+  @media (max-width: 768px) {
+    .popup-content {
+      width: 95%;
+      padding: 16px;
+    }
+    
+    .step-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    
+    .step-actions {
+      align-self: flex-end;
+    }
+  }
+  .loaderContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }

@@ -1,0 +1,146 @@
+.customer-note-container {
+    width: 600px;
+    padding: 32px;
+    background: var(--popup-form-bg);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    position: absolute;
+    top: 30%;
+    left: 30%;
+  }
+
+
+
+   
+  .customer-note-ellipsis{
+    position: absolute;
+    top: 28%;
+    left: -45%;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+    width: 615px;
+    height: 250px;
+    background-color: rgba(200, 232, 253, 1);
+    /* background-color: black; */
+    filter: blur(100px);
+    opacity: 0.4;
+    z-index: 20;
+  }
+
+
+  
+  .customer-note-ellipsis.footer{
+    position: absolute;
+    top: 60%;
+    left: 40%;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+    width: 615px;
+    height: 250px;
+    background-color: rgba(200, 232, 253, 1);
+    /* background-color: black; */
+    filter: blur(100px);
+    opacity: 0.4;
+    z-index: 20;
+  }
+  
+  .custom-note-popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  
+  .popup-header h2 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  
+  .close-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .note-text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 24px;
+    max-height: 100px;
+    min-height: 50px;
+    overflow-y: auto; /* Enable scrolling vertically */
+    overflow-x: hidden; /* Prevent horizontal scrollbar */
+    white-space: pre-line; /* Keeps line breaks */
+    z-index: 30;
+    position: relative;
+    padding-right: 4px; /* Optional: avoid hiding text behind scrollbar */
+  }
+  
+  .note-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .user-info > div{
+
+  }
+  
+  .user-info .note-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+  }
+  
+  .name {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--text-color);
+  }
+  
+  .timestamp {
+    font-size: 12px;
+    line-height: 100%;
+    color: var(--text-lighter);
+  }
+  
+  .note-actions {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .note-actions .icon {
+    cursor: pointer;
+    color: var(--icon-color, #999);
+  }
+  
+  .doc-info {
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.doc-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.doc-label {
+  font-weight: 600;
+  min-width: 120px;
+  color: var(--text-darker);
+}
+
+.doc-value {
+  flex: 1;
+  color: var(--text-lighter);
+  word-break: break-word;
+}

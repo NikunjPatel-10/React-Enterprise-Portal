@@ -1,0 +1,711 @@
+.shared-select-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.ui-container-box {
+    position: relative;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 6px 10px;
+    background: white;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    transition: border-color 0.2s;
+    cursor: text;
+}
+
+.ui-container-box.focused {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 1px #3b82f6;
+}
+
+/* Pills Variant */
+.variant-pills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 100%;
+}
+
+.user-pill {
+    display: flex;
+    align-items: center;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 16px;
+    padding: 2px 8px;
+    font-size: 12px;
+    gap: 6px;
+    color: #1e40af;
+}
+
+.pill-avatar {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    color: white;
+    font-size: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pill-remove {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-size: 14px;
+    color: #1e40af;
+    padding: 0;
+    line-height: 1;
+}
+
+/* Avatar Stack Variant */
+.variant-avatar-list {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.avatar-stack {
+    display: flex;
+    flex-direction: row;
+}
+
+.stacked-avatar {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-right: -10px;
+    color: white;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stack-label {
+    font-size: 16px;
+    color: var(--placeholder-color);
+    /*margin-left: 15px;*/
+}
+
+/* Dropdown */
+.select-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    margin-top: 4px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.select-search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    min-width: 60px;
+}
+
+
+.shared-select-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.ui-container-box {
+    position: relative;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 6px 10px;
+    background: white;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    cursor: text;
+}
+
+.ui-container-box.focused {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 1px #3b82f6;
+}
+
+/* Pills Variant */
+.variant-pills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 100%;
+}
+
+.user-pill {
+    display: flex;
+    align-items: center;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 16px;
+    padding: 2px 8px;
+    font-size: 12px;
+    gap: 6px;
+}
+
+.pill-avatar {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    color: white;
+    font-size: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pill-remove {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-size: 16px;
+    color: #1e40af;
+    line-height: 1;
+}
+
+/* Avatar Stack Variant */
+.variant-avatar-list {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.avatar-stack {
+    display: flex;
+    flex-direction: row;
+}
+
+.stacked-avatar {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-right: -10px;
+    color: white;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Dropdown */
+.select-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    margin-top: 4px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.user-option-item {
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.user-option-item:hover {
+    background-color: #f9fafb;
+}
+
+.user-option-item.active {
+    background-color: #f0f7ff;
+}
+
+.no-checkbox-row {
+    padding: 8px 12px;
+    width: 100%;
+}
+
+.select-search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    min-width: 50px;
+}
+
+.simple-name-option {
+    padding: 4px 8px;
+    font-size: 14px;
+    color: #374151;
+    display: flex;
+    align-items: center;
+    height: 32px;
+}
+
+/* Ensure rich container doesn't break when used as a label */
+.popover-user-label-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.shared-select-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.ui-container-box {
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 4px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.ui-container-box.focused {
+    border-color: blue;
+}
+
+.select-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    border: 1px solid #ddd;
+    z-index: 10;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-option-item {
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.user-option-item:hover {
+    background: #f0f0f0;
+}
+
+.variant-pills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.user-pill {
+    background: #eee;
+    padding: 2px 6px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+}
+
+.pill-remove {
+    cursor: pointer;
+    color: red;
+}
+
+.no-checkbox-row {
+    width: 100%;
+}
+
+.variant-standard-container {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.select-search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+}
+.common-select-main-box{
+    position: relative;
+    top: 0;
+}
+
+
+.common-select-wrapper {
+    /*position: relative;*/
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.common-select-item-container {
+    display: flex;
+    gap: 1.23rem;
+    align-items: center;
+}
+
+.common-select-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-color);
+    line-height: 20px;
+    text-transform: capitalize;
+}
+
+
+.common-select-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    /*margin-top: 4px;*/
+
+    /* Critical for Infinite Scroll */
+    max-height: 250px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+    /* Ensure it stays above sidebar elements */
+    z-index: 9999;
+}
+
+.select-spinner {
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.common-select-option {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.common-select-option.is-selected {
+    background-color: #f3f4f6;
+}
+
+.common-select-option {
+    padding: 8px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.common-select-option:hover {
+    background-color: #f3f4f6; /* Subtle hover gray */
+}
+
+.common-select-option.selected {
+    background-color: #eff6ff;
+}
+
+.no-results {
+    padding: 12px;
+    text-align: center;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: #f9fafb;
+}
+
+/*new*/
+.text-input-label {
+    position: relative;
+    font-size: 14px;
+    line-height: 100%;
+    display: flex;
+    height: 14px;
+    align-items: center;
+    justify-items: center;
+    color: var(--text-lighter);
+    font-weight: 500;
+}
+
+.variant-container {
+    position: relative;
+    padding: 6px 12px;
+    background-color: var(--white);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 40px;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+    z-index: 1;
+    min-width: 330px;
+    height: 40px;
+    gap: 16px;
+
+}
+
+.variant-container:focus-within {
+    border-bottom: 2px solid var(--primary-color) !important;
+}
+
+
+.select-checkbox-container {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    gap: 16px;
+    width: 100%; /* Changed to 100% to fill the dropdown width */
+}
+
+.select-checkbox-input {
+    position: absolute;
+    opacity: 0;
+    width: 0 !important;
+    height: 0 !important;
+    pointer-events: none;
+}
+
+.select-checkbox-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Modern centering */
+    width: 20px;
+    min-width: 20px;
+    height: 20px;
+    min-height: 20px;
+    border-radius: 6px;
+    border: 1.5px solid var(--primary-color, #3b82f6);
+    background-color: transparent;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+/* Background change when checked */
+.select-checkbox-container.is-selected .select-checkbox-box {
+    background-color: var(--primary-color, #3b82f6);
+}
+
+.active-color {
+    color: var(--primary-color, #3b82f6);
+    font-weight: bold;
+}
+
+
+.select-checkbox-box .select-check-icon {
+    width: 12px;
+    height: 12px;
+    display: none;
+    /*object-fit: contain;*/
+    /* If your icon is dark, this makes it white on the blue background */
+    filter: brightness(0) invert(1);
+}
+
+/* Show icon when checked */
+.select-checkbox-container.is-selected .select-check-icon {
+    display: block;
+}
+
+.select-checkbox-label {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 400;
+    color: #484848;
+    line-height: normal;
+    display: flex;
+    align-items: center;
+}
+
+.select-checkmark {
+    color: var(--primary-color, #3b82f6);
+}
+
+
+.select-checkbox-container.is-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+{
+    font-weight: 600
+;
+    font-size: 14px
+;
+}
+
+.common-select-subtitle {
+    font-size: 12px;
+    color: #666;
+}
+
+
+/* Optional hover state */
+.select-checkbox-container.is-hover:not(.is-selected) .select-checkbox-box {
+    border-color: var(--primary-color);
+    background-color: rgba(59, 130, 246, 0.05);
+}
+
+.option-row-layout {
+    width: 100%;
+}
+
+
+/*branch options*/
+.branch-options-container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+}
+
+.branch-header {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-color);
+    line-height: 20px;
+    text-transform: capitalize;
+}
+
+.branch-location, .branch-tax-info {
+    font-size: 12px;
+    color: #666;
+}
+
+.branch-tax-info {
+    display: flex;
+    gap: 16px;
+}
+
+.branch-code-badge {
+    color: #666;
+    font-weight: 400;
+}
+
+.branch-option-wrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.check-icon {
+    color: var(--primary-color);
+}
+
+.branch-content-right {
+    text-align: end;
+}
+
+.option-variant.hidden {
+    visibility: hidden;
+}
+
+.option-variant.visible {
+    visibility: visible;
+}
+
+
+/*branch list */
+.branch-list-container {
+    /*background: transparent;*/
+    background: var(--white);
+    border-radius: 4px 4px 0 0;
+    transition: 0.2s ease;
+}
+
+.branch-list-container:hover {
+    background: var(--white);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.branch-list-container input {
+    background: none;
+}
+
+.clear-branch-list-btn {
+    opacity: 0;
+    transform: scale(0.8);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.clear-branch-list-btn.show {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+}
+
+/* The wrapper allows the child to calculate width correctly in flexbox */
+.ddl-text-wrapper {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* The actual truncation class */
+.ddl-truncate-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    width: 100%;
+}
+
+/* Ensures rows inside details don't overflow the parent */
+.ddl-flex-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+/*error part*/
+.common-select-wrapper .error {
+    border-bottom: 2px solid var(--danger-color);
+}
+
+.select-empty-state{
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--placeholder-color);
+}
+
+.standard-container{
+    display: flex;
+    min-width: 330px;
+    height: 40px;
+    align-items: center;
+    gap: 16px;
+}
+.common-select-label{
+
+}

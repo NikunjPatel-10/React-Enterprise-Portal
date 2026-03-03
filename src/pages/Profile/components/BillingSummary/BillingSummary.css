@@ -1,0 +1,90 @@
+.billing-summary-wrapper {
+    height: 100%;
+    box-sizing: border-box;
+    width: 70% ;
+  background-color: var(--offWhite);
+  border: 1px solid var(--white);
+
+  color: var(--white);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.billing-summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap:16px;
+  padding: 12px 20px;
+
+}
+
+.billing-summary-title {
+  font-size: 18px;
+  font-weight: 600;
+    color: var(--text-color);
+}
+
+.billing-summary-status {
+  padding: 8px 24px;
+  background-color: var(--white);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: 2px solid var(--green);
+}
+
+.billing-summary-grid {
+    width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  position: relative;
+  margin-top: 0.5rem;
+  padding: 0 20px;
+}
+
+.billing-summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.billing-summary-label {
+  color: var(--text-color);
+  font-size: 0.85rem;
+}
+
+.billing-summary-value {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.billing-summary-divider {
+  height: 40px;
+  width: 1px;
+  background-color: var(--divider);
+}
+
+.billing-summary-renew {
+  margin-left: auto;
+}
+
+.billing-summary-note {
+    height: 42px;
+    padding: 8px 20px;
+  font-size: 0.9rem;
+  background-color:var(--secondary-light);
+   display: flex;
+   align-items: center;
+   justify-content: start;
+   font-weight: 500;
+  border-radius: 0 0 6px 6px;
+   color: var(--primary-color);
+   gap:4px
+}

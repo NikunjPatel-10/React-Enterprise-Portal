@@ -1,0 +1,98 @@
+.user-block-popup-container {
+  width: 483px;
+    height: 202px;
+    box-sizing: border-box;
+    background: var(--popup-form-bg);
+    border-radius: 8px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+}
+
+.popup-elipsis{
+  position: absolute;
+  top: -1%;
+  left: -40%;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+  width: 615px;
+  height: 250px;
+  background-color:#FFE8E8 ;
+  /* background-color: black; */
+  filter: blur(100px);
+  opacity: 0.4;
+  z-index: 20;
+}
+
+
+
+.popup-elipsis.footer{
+  position: absolute;
+  top: 60%;
+  left: 40%;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+  width: 615px;
+  height: 250px;
+  background-color:#FFE8E8 ;
+  /* background-color: black; */
+  filter: blur(100px);
+  opacity: 0.4;
+  z-index: 20;
+}
+
+.user-block-popup-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 30;
+}
+
+.user-block-popup-close img {
+  width: 24px;
+  height: 24px;
+}
+
+.user-block-popup-background-blur {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: transparent; /* Removed background and blur for transparency */
+  border-radius: 8px;
+  z-index: -1;
+}
+
+.user-block-popup-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.user-block-popup-text {
+  margin-bottom: 24px;
+}
+
+.user-block-popup-message {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.user-block-popup-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  z-index: 30;
+}

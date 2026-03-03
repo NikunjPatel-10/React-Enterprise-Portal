@@ -1,0 +1,43 @@
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+   padding: 40px 20px;
+  text-align: center;
+  color: var(--text-color);
+  /* height: 230px; */
+}
+
+.empty-icon {
+  height: 72px;
+  margin-bottom: 12px;
+}
+
+.empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 8px 0;
+  color: var(--text-color);
+}
+
+.empty-description {
+  font-size: 14px;
+  color: var(--text-lighter);
+  margin-bottom: 16px;
+  max-width: 480px;
+}
+
+.empty-button {
+  background: #000;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.empty-button:hover {
+  background: #333;
+}

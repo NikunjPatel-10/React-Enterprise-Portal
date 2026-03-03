@@ -1,0 +1,80 @@
+.customer-grid {
+   max-height: calc(100vh  - 326px);
+   overflow-y: auto;
+   overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+padding: 0 24px;
+box-sizing: border-box;
+  }
+  
+  .customer-row {
+    display: flex; 
+    justify-content: center; 
+    border-bottom: 1px solid var(--divider);
+    width: 100%;
+    gap:24px;
+    position: relative;
+  }
+  
+  .customer-card-wrapper {
+    flex: 1;
+/* max-width: 432px; */
+
+
+    padding: 12px 0px;
+    /* padding-left: 12px; */
+  }
+  
+  .card-divider {
+    width: 1px;
+    min-width: 1px;
+    background-color: #e0e0e0;
+    margin: 16px 0;
+  }
+  
+
+
+  /* .row-divider {
+    height: 1px;
+    min-height: 1px;
+    width: 100%;
+    background-color: #e0e0e0;
+    margin: 0 16px;
+  } */
+  
+  /* Responsive behavior */
+  @media (max-width: 1024px) {
+    .customer-row {
+      flex-wrap: wrap;
+    }
+    
+    .customer-card-wrapper {
+      flex: 0 0 50%;
+      max-width: 50%;
+    }
+  
+    .card-divider {
+      display: none;
+    }
+  
+    .customer-card-wrapper:nth-child(odd) {
+      border-right: 1px solid #e0e0e0;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .customer-card-wrapper {
+      flex: 0 0 100%;
+      max-width: 100%;
+      border-right: none !important;
+      border-bottom: 1px solid #e0e0e0;
+    }
+  
+    .customer-card-wrapper:last-child {
+      border-bottom: none;
+    }
+  }
+
+ 

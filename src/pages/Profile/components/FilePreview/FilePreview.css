@@ -1,0 +1,19 @@
+/* FilePreview.css */
+.file-preview-wrapper {
+    display: flex;
+    align-items: center;
+  }
+.suggestional-text{
+color: var(--text-color);
+font-size: 14px;
+}
+  
+  .file-url-links {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .file-preview-placeholder {
+    color: #aaa;
+  }
+  

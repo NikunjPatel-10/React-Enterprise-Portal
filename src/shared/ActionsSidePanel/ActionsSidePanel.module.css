@@ -1,0 +1,72 @@
+
+
+.wrapper {
+  position: fixed;
+right: 0px;
+  top: 50%;;
+  transform: translateY(-50%);
+background-color: var(--uploader-bg);
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px  0px 0px 8px ; 
+  gap: 16px;
+  padding: 12px 4px ;
+  z-index: 999;
+   box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+   /* border:1px solid var(--border-color); */
+}
+
+.actionBtn {
+  border: none;
+  border-radius: 12px;
+padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.actionBtn:hover {
+background-color: var(--primary-lighter);
+
+  transform: translateY(-4px);
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+
+/* Tooltip container inside each button */
+.btnWrapper {
+  position: relative;
+}
+
+/* Tooltip label */
+.actionPanelToolTip {
+  position: absolute;
+  right: 100%; /* push to LEFT side of the button */
+  top: 48%;
+  transform: translateY(-50%) translateX(-14px);
+  background-color: var(--text-color);
+  color: var(--white);
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+box-shadow: 0 3px 12px rgba(0,0,0,0.3);;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* Show on hover */
+.actionBtn:hover + .actionPanelToolTip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(-8px);
+}

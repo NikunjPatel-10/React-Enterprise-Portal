@@ -1,0 +1,86 @@
+.module-header {
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+    background: transparent;
+    border-radius: 12px;
+    /* padding: 0 16px; */
+  }
+  
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:16px;
+  }
+  
+  .collapse-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    gap: 8px;
+  }
+  
+  .collapse-button > p{
+font-size: 16px;
+font-weight: 600;
+color: var(--primary-color);
+line-height: 24px;
+  }
+
+  .collapse-button > img {
+    width: 24px;
+    height: 24px;
+
+  }
+
+  .chip-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding: 0;
+  }
+  
+  .chip {
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 0.7px;
+    background-color: var(--secondary-light);
+    color: var(--primary-color);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+  }
+  
+  .chip:hover {
+    background-color: var(--primary-light);
+    color: var(--white);
+  }
+  
+  .chip.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+  }
+  
+  .info-alert {
+    background-color: var( --in-progress-color);
+    color: var( --in-progress-text-color);
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 14px;
+    line-height: 121%;
+  }
+
+.final-billing-msg {
+  background-color: #F3FEEB;
+  color: #191D29;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 14px;
+  line-height: 121%;
+}
+  

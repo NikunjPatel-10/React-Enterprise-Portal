@@ -1,0 +1,221 @@
+/* Reset default margins and ensure full viewport height */
+.login-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  /* background-color: var(--background-color, #f5f5f5); Fallback background */
+}
+
+/* Main container with flex for form and image */
+.login-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Form wrapper takes 50% on larger screens, full width on smaller screens */
+.login-form-wrapper {
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0; /* Prevent overflow on small screens */
+}
+
+/* Form section centered within wrapper */
+.login-form-section {
+  position: relative;
+ display: flex;
+  flex-direction: column;
+  align-items: start;
+  height: 100%;
+  align-items: start;
+  gap: 1rem;
+  width: 100%;
+  max-width: 330px; /* Slightly larger max-width for form consistency */
+  padding: 0 24px;
+  
+}
+
+/* Form section typography */
+.login-form-section h2 {
+  font-size: clamp(28px, 3.5vw, 40px); /* Slightly smaller for mobile */
+  font-weight: 700;
+  color: var(--text-color, #333);
+  margin: 0;
+}
+.login-form-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* center the rest of the form vertically */
+  width: 100%;
+   gap: 16px;
+}
+
+
+.login-form-content p {
+  font-size: clamp(14px, 1.5vw, 16px);
+  font-weight: 400;
+  color: var(--text-lighter, #666);
+  line-height: 1.5;
+  text-align: start;
+}
+
+/* Form styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 350px;
+}
+
+/* Forgot password and button container */
+.login-forgot-password-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+/* Login link styling */
+.login-link {
+  font-size: clamp(13px, 1.5vw, 15px);
+  text-align: center;
+}
+
+.login-link a {
+  color: var(--primary-color, #007bff);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Error message container */
+.login-error-message-container {
+  background-color: var(--danger-color-light, #ffe6e6);
+  padding: 0.75rem;
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 4px;
+}
+
+/* Graphic section takes 50% on larger screens, hidden on small screens */
+.graphic-section-login {
+  flex: 1 1 50%;
+  height: 97vh;
+  margin:auto;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Ensure image scales correctly */
+.login-dashboard-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cover without distortion */
+  object-position: center;
+}
+
+/* Logo styling */
+.clapcle-logo {
+  height: clamp(24px, 3vw, 32px);
+  width: clamp(60px, 8vw, 80px);
+  /* padding: clamp(6px, 1vw, 12px) 0; */
+}
+
+
+/* Forgot password link */
+.login-forgot-password-link {
+  font-size: clamp(13px, 1.5vw, 15px);
+}
+
+.login-forgot-password-link a {
+  color: var(--primary-color, #007bff);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-forgot-password-link a:hover {
+  text-decoration: underline;
+}
+
+/* Error message text */
+.attempts-exhausted {
+  font-size: clamp(12px, 1.5vw, 14px);
+  color: var(--danger-color, #d32f2f);
+}
+
+/* Popup/modal styling */
+.popup,
+.modal {
+  z-index: 9999;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column; /* Stack form and image vertically */
+  }
+
+  .login-form-wrapper {
+    flex: 1 1 100%;
+    padding: 1rem;
+  }
+
+  .graphic-section-login {
+    flex: 1 1 100%;
+    height: 40vh; /* Reduce height on mobile */
+    display: none; /* Optionally hide image on small screens */
+  }
+
+  .login-form-section {
+    max-width: 100%; /* Full width on mobile */
+    padding: 1rem;
+  }
+
+  .login-form {
+    max-width: 100%;
+  }
+
+  .login-error-message-container {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-form-section h2 {
+    font-size: clamp(24px, 3vw, 28px);
+  }
+
+  .login-form-section p {
+    font-size: clamp(12px, 1.5vw, 14px);
+  }
+
+  .clapcle-logo {
+    height: clamp(20px, 3vw, 28px);
+    width: clamp(50px, 8vw, 70px);
+  }
+}
+
+
+
+.clapcle-logo {
+  margin-top: 60px; /* push content down naturally */
+}
+

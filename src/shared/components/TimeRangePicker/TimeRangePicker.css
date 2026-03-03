@@ -1,0 +1,84 @@
+.time-range-picker {
+  /* background: white; */
+  /* padding: 16px; */
+  border-radius: 8px;
+}
+
+.time-range-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.time-picker-container {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.working-time {
+  font-size: 12px;
+    /* height: 20px; */
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    color: var(--label-color);
+    font-weight: 500;
+}
+
+.time-divider {
+  font-size: 1.5rem; /* Adjust size of the hyphen */
+  font-weight: bold; /* Make it stand out */
+  color: #333; /* Adjust color for visibility */
+  margin: 0 10px; /* Space around the hyphen */
+  align-self: flex-end; /* Align with the time inputs */
+}
+
+.time-set {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #333;
+}
+
+.time-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+/* Wrapper for custom icon */
+.custom-select-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.custom-select-wrapper select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding: 8px 32px 8px 10px;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.custom-select-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  width: 12px;
+  height: 12px;
+  transform: translateY(-50%);
+  background-image: url('../../assets/arrow-down.png');
+  background-repeat: no-repeat;
+  pointer-events: none;
+}

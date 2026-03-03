@@ -1,0 +1,123 @@
+.dynamic-form-success-popup-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 12px;
+  padding: 32px 40px;
+  width: 500px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.dynamic-form-success-popup-elipsis {
+  position: absolute;
+  top: -22%;
+  left: -37%;
+  border-radius: 50%;
+  transform: rotate(-23deg);
+  width: 615px;
+  height: 250px;
+  filter: blur(100px);
+  z-index: 20;
+}
+
+.dynamic-form-success-popup-elipsis-success {
+  background-color: #e8ffef; /* greenish tone for success */
+}
+
+.dynamic-form-success-popup-content {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dynamic-form-success-popup-image img {
+  width: 100px;
+  height: auto;
+}
+
+.dynamic-form-success-popup-text {
+  flex: 1;
+}
+
+.dynamic-form-success-popup-heading {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.dynamic-form-success-popup-desc {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 20px;
+}
+
+.dynamic-form-success-popup-button {
+  background-color: #7a5af8;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.dynamic-form-success-popup-button-container {
+  position: relative;
+  display: flex;
+  justify-content: end;
+  margin-top: 20px;
+  z-index: 30;
+}
+
+.dynamic-form-success-popup-tracker-info {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+  font-style: italic;
+  color: #555;
+  font-size: 0.9rem;
+  gap: 5px; /* space between trackerId and subTrackerId */
+}
+
+.dynamic-form-success-popup-tracker-id {
+  color: #878787;
+}
+
+.dynamic-form-success-popup-tracker-id-data {
+  color: #484848;
+}
+
+.dynamic-form-success-popup-copy-icon {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  margin-bottom: -30px;
+}
+
+.dynamic-form-success-popup-copy-icon img {
+  width: 22px;
+  height: 22px;
+  fill: #7a5af8;
+}
+
+.dynamic-form-success-popup-copied-msg {
+  margin-left: 6px;
+  font-size: 12px;
+  color: green;
+}
+
+.dynamic-form-success-popup-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 40;
+}

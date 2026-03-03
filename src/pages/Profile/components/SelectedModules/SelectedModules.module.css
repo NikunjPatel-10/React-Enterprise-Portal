@@ -1,0 +1,134 @@
+.selected-modules-popup-container {
+    background: var(--offWhite);
+    border: 2px solid var(--white);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.selected-modules-section {
+    position: relative;
+    z-index: 30;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.selected-modules-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    padding: 8px 0;
+}
+
+.selected-modules-popup-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.selected-modules-header-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 8px;
+}
+
+.selected-modules-edit-button {
+    background: transparent;
+    align-self: flex-end;
+    color: var(--primary-color);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.selected-modules-column-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-lighter);
+    margin-bottom: 8px;
+}
+
+.selected-modules-module-card {
+    min-width: 300px;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 20px 16px 30px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.selected-modules-module-title-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.selected-modules-module-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.selected-modules-module-price {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--text-lighter);
+}
+
+.selected-modules-submodule-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.selected-modules-submodule-tag {
+    background: var(--tag-bg);
+    color: var(--tag-text);
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.selected-modules-popup-footer {
+    position: sticky;
+    z-index: 30;
+    bottom: 0;
+    background: white;
+    padding: 16px 24px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.selected-modules-continue-button {
+    background-color: #6a5acd;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Scrollbar styles */
+.selected-modules-flex::-webkit-scrollbar {
+    height: 4px;
+    background-color: rgba(236, 236, 236, 0.886);
+}

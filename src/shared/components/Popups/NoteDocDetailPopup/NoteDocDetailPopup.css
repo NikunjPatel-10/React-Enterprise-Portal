@@ -1,0 +1,103 @@
+.note-doc-popup-container {
+  width: 600px;
+  padding: 32px;
+  background: var(--popup-form-bg);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  position: absolute;
+  top: 30%;
+  left: 30%;
+}
+
+.note-doc-popup-ellipsis {
+  position: absolute;
+  top: 28%;
+  left: -45%;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+  width: 615px;
+  height: 250px;
+  background-color: rgba(200, 232, 253, 1);
+  filter: blur(100px);
+  opacity: 0.4;
+  z-index: 20;
+}
+
+.note-doc-popup-ellipsis.footer {
+  position: absolute;
+  top: 60%;
+  left: 40%;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+  width: 615px;
+  height: 250px;
+  background-color: rgba(200, 232, 253, 1);
+  filter: blur(100px);
+  opacity: 0.4;
+  z-index: 20;
+}
+
+.note-doc-popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.note-doc-popup-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.note-doc-popup-close {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.note-doc-popup-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+.note-doc-popup-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-doc-popup-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.note-doc-popup-user-info .note-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.note-doc-popup-user-name {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-color);
+}
+
+.note-doc-popup-user-timestamp {
+  font-size: 12px;
+  line-height: 100%;
+  color: var(--text-lighter);
+}
+
+.note-doc-popup-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.note-doc-popup-actions .icon {
+  cursor: pointer;
+  color: var(--icon-color, #999);
+}

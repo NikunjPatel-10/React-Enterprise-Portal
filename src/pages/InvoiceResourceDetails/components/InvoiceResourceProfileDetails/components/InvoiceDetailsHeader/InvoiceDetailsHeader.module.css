@@ -1,0 +1,73 @@
+.profileDetailsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--offWhite);
+  border: 1px solid var(--white);
+  border-radius: 8px;
+  padding: 24px 0px;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.profileDetailsHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0px 24px;
+}
+
+.profileDetailsHeaderAvatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: personally;
+}
+
+.profileDetailsHeaderInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.profileDetailsHeaderName {
+  display: flex;
+  align-items: center;
+
+  gap:24px;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+.profileDetailsCustomerName{
+  font-size: 20px !important;;
+  color: var(--text-color);
+}
+
+.profileDetailsHeaderId {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-lighter);
+}
+
+.profileDetailsHeaderGst {
+  font-size: 14px;
+  color: var(--text-lighter);
+}
+
+.profileDetailsHeaderGst span {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.profileDetailsHeaderRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 0px 24px;
+}

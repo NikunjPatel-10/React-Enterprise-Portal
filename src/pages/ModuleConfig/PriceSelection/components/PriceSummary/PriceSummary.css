@@ -1,0 +1,209 @@
+.pricing-summary {
+    background: var(--offWhite);
+    border: 2px solid var(--white);
+    border-radius: 12px;
+    padding: 16px 24px;
+   
+    margin: 0 auto;
+    /* margin-bottom: 16px; */
+}
+
+.summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summary-header h3 {
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--text-color);
+    margin-bottom:16px;
+}
+
+.compare-price {
+    color: var(--primary-color);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.count-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #eaf4ff;
+    padding: 16px;
+    border-radius: 8px;
+    margin: 16px 0;
+}
+
+
+
+.pricing-count-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 14px;
+    align-items: center;
+    height: 50px;
+    box-sizing: border-box;
+    color: var(--text-color);
+    border-radius: 8px;
+}
+.pricing-count-row.per-user{
+    background-color: var(--offWhite);
+}
+
+.count-row > span {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.counter {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    max-width: 150px;
+}
+
+.counter button {
+    background: #f0f0f5;
+    border: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.counter span {
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 10px 25px;
+    background-color: var(--white);
+    border-radius: 8px;
+    width: 64px;
+    box-sizing: border-box;
+    color: var(--text-color);
+}
+
+.summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+}
+
+.summary-details div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    padding: 5px 0;
+}
+
+.summary-details .total {
+    font-weight: bold;
+    font-size: 16px;
+    border-top: 1px solid #ccc;
+    padding-top: 8px;
+} 
+.summary-details .total .bill-label{
+    font-weight:600;
+    color: var(--text-color);
+    font-size: 20px
+}
+
+.summary-details .total .bill-value { 
+    font-size: 20px;
+     font-weight:600;
+}
+
+.final-summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 16px;
+    background: #eaf4ff;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+
+.final-summary-details div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    padding: 5px 0;
+}
+
+.final-summary-details .total {
+    font-weight: bold;
+    font-size: 16px;
+    border-top: 1px solid #ccc;
+    padding-top: 8px;
+}
+
+
+.bill-label {
+    color: var(--text-lighter);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.bill-value {
+    color: var(--text-color);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.view-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 4px;
+}
+  
+
+.additional-branch-accordion {
+  border-radius: 8px;
+  background-color: var(--offWhite);
+}
+
+.additional-branch-accordion-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-color);
+  align-items: center;
+}
+
+.additional-branch-accordion-icon {
+  font-size: 18px;
+}
+
+.additional-branch-accordion-content {
+padding: 0 16px 12px;
+  background: var(--offWhite);
+  max-height: 0; /* Start with height 0 */
+  overflow: hidden; /* Hide overflow during transition */
+  transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+.additional-branch-accordion-content.expanded {
+  max-height: fit-content; /* Sufficient height to accommodate content; adjust as needed */
+  padding: 12px 16px; /* Restore padding when expanded */
+}
+
+.branch-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 2px;
+  font-size: 15px;
+  color: var(--text-color);
+}

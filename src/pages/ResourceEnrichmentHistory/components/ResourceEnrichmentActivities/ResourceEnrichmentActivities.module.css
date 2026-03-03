@@ -1,0 +1,310 @@
+/* ================================
+   Resource Enrichment Wrapper
+================================= */
+.resourceEnrichmentWrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 24px;
+  margin: auto;
+  width: 70%;
+  border-radius: 8px;
+  box-sizing: border-box;
+  border: 1px solid var(--white);
+  background-color: var(--offWhite);
+  overflow-x: hidden;
+  gap: 16px;
+}
+
+/* ================================
+   Header & Filters
+================================= */
+.resourceEnrichmentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resourceEnrichmentFilters {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.resourceEnrichmentFiltersDivider {
+  width: 1px;
+  min-width: 1px;
+  height: 32px;
+  background-color: var(--divider);
+}
+
+/* ================================
+   Dropdown (used in SelectPopover)
+================================= */
+.dropdown {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.dropdown:hover {
+  background-color: var(--white);
+}
+
+.dropdownArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================================
+   User Popover Menu Styles
+================================= */
+.popoverUserOptionRow {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.popoverUserOptionRow:hover {
+  background-color: var(--offWhite);
+}
+
+.popoverUserLabelContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.popoverUserAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.popoverUserDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.popoverUserName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.popoverUserRole {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-lighter);
+}
+
+/* ================================
+   Activities Section
+================================= */
+.resourceEnrichmentContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.resourceEnrichmentSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resourceEnrichmentDateLabel {
+  font-weight: 600;
+  color: var(--text-color);
+  font-size: 14px;
+  /* background-color: var(--activity-date-label-bg); */
+  background-color: #e6f3ff; 
+
+  padding: 8px 12px;
+  border-left: 2px solid #89CEFA;
+}
+
+/* ================================
+   Activity Item (list entries)
+================================= */
+.activitiesContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.activitiesItemContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  padding: 10px 3px;
+}
+
+.activitiesItem {
+  padding: 16px;
+  width: 100%;
+  display: flex;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+}
+
+.activitiesItem:hover {
+  background-color: var(--white);
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.activitiesItemIcon>span {
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.activitiesContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.activitiesHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.activitiesUser {
+  font-weight: 600;
+  font-size: 18px;
+  color: #484848;
+  margin-right: 6px;
+}
+
+.activitiesAction {
+  font-size: 12px;
+  color: var(--text-lighter);
+  margin-right: 6px;
+}
+
+.activitiesTag {
+  background-color: var(--tag-bg);
+  color: var(--tag-text-color);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 12.5px;
+  border-radius: 6px;
+}
+
+.activitiesDocument {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.activitiesDocumentName {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 4px;
+  color: var(--text-color);
+}
+
+.activitiesDocumentDescription {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-lighter);
+}
+
+.activitiesDescription {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: #f1f1f18f;
+  color: var(--text-color);
+  padding: 13px 12px;
+}
+
+.activitiesView {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.documentIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activitiesFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.activitiesFooterUser {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--primary-color);
+}
+
+.activitiesId {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-lighter);
+  margin-left: 6px;
+}
+
+.activitiesMeta {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: var(--text-lighter);
+  justify-content: space-between;
+}
+
+.activitiesGst {
+  margin-right: auto;
+  font-weight: 600;
+}
+
+.activitiesIcons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 10px;
+}
+
+.activitiesDate {
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.rightSectionWrapper {
+  display: flex;
+  gap: 35px
+}
+
+.activityTypeWrapper{
+  width: 350px;
+}

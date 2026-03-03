@@ -1,0 +1,52 @@
+.roleNode {
+  width: 250px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  position: relative;
+}
+
+.nodeBadge {
+  position: absolute;
+  top: -12px;
+  left: 16px;
+  background: #7859ED;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.nodeDetailButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+
+
+.nodeMain {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nodeTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.nodeCode {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.nodeSubtitle {
+  font-size: 12px;
+  color: #6b7280;
+}

@@ -1,0 +1,45 @@
+.selected-activity-type-wrapper {
+display: flex;
+gap: 4px;
+margin-bottom: 8px;
+width: 100%;      
+max-width: 270px;   
+overflow-x: auto;  
+white-space: nowrap;
+padding-bottom: 4px;
+
+}
+
+.no-results {
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+    padding: 8px 0;
+  }
+  
+
+.activity-type-list-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: none;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  
+  .activity-type-list-wrapper.expanded {
+    max-height: 200px; /* 👈 Fixed scrollable height */
+    overflow-y: auto;
+    padding-right: 4px; /* Prevent scrollbar overlap */
+  }
+  
+  /* Optional: smooth scrollbar appearance */
+  .activity-type-list-wrapper.expanded::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .activity-type-list-wrapper.expanded::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+  }
+  

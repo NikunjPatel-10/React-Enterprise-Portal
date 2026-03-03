@@ -1,0 +1,12 @@
+.activities-wrapper{
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+
+.activity-history-container{
+    display: flex;
+    flex-direction: row;
+    gap:24px
+}

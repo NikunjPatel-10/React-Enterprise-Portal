@@ -1,0 +1,17 @@
+export const SignupValidationMessages = {
+  CompanyName_Required: 'A company name is required to proceed.',
+  CompanyName_MinLength: 'Company name must be at least 3 characters.',
+  CompanyName_MaxLength: 'Company name cannot exceed 100 characters.',
+  CompanyName_Duplicate: 'This company name is already registered. Please use a different company name.',
+  CompanyName_Invalid: 'Please enter a valid company name.',
+  ContactName_Required: 'A contact name is required to proceed.',
+  ContactName_MinLength: 'Contact name must be at least 3 characters.',
+  ContactName_MaxLength: 'Contact name cannot exceed 50 characters.',
+  ContactName_Invalid: 'Please enter a valid contact name.',
+  Email_Required: 'An email address is required to proceed.',
+  Email_Invalid: 'Please enter a valid email address.',
+  Email_Duplicate: 'This email address is already registered. Please use a different email address.',
+  MobileNumber_Required: 'A mobile number is required to proceed.',
+  MobileNumber_Invalid: 'Mobile number must be exactly 10 digits.',
+  InvalidMobile: 'Please enter a valid mobile number.',
+};

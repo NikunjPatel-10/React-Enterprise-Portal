@@ -1,0 +1,35 @@
+.main-wrapper {
+    position: relative;
+  }
+  .outlet {
+    max-width: 1920px;
+    margin: 0 auto;
+    position: relative;
+    /* min-height: 100vh; */
+    /* overflow: hidden; */
+  }
+
+
+
+  .navbar-wrapper{
+    display: flex;
+    justify-content: center;
+    padding: 16px 0 94px 24px;
+    }
+
+  .sidebar-overlay {
+    position: absolute;
+    top: 78px; /* height of your navbar */
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 78px); /* take height below navbar */
+    background: #C4E7FF;
+background: linear-gradient(325deg, rgba(196, 231, 255, 1) 0%, rgba(255, 255, 255, 0.1) 25%, rgba(255, 255, 255, 0.1) 75%, rgba(196, 231, 255, 1) 100%);
+    backdrop-filter: blur(10px); /* Applies blur effect */
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 50;
+    overflow: hidden;
+  }
+
+
+

@@ -1,0 +1,233 @@
+.customer-card {
+    max-height: 270px;
+    box-sizing: border-box;
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 12px 12px;
+    transition: background-color 0.3s ease;
+   
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.customer-card.hovered, .customer-card:hover {
+    background-color: var(--white);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 32px;
+    box-sizing: border-box;
+}
+
+.checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.id {
+    font-size: 12px;
+    color: #888;
+    margin-left: 8px;
+    flex-grow: 1;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+
+}
+
+.menu-icon {
+    font-size: 20px;
+    color: #888;
+    cursor: pointer;
+}
+
+.name-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    height: 50px;
+    box-sizing: border-box;
+}
+
+.avatar {
+    font-size: 14px;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    color: var(--white, #FFFFFF);
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+
+}
+
+.userId {
+    font-size: 12px;
+    color: var(--label-color);
+}
+
+.title {
+    font-weight: 500;
+    font-size: 18px;
+    color: var(--text-color);
+}
+
+.address {
+    font-weight: 400;
+    font-size: 12px;
+    color: var(--text-color);
+
+    display: -webkit-box;       /* Needed for line clamp */
+    -webkit-box-orient: vertical; /* Needed for line clamp */
+    -webkit-line-clamp: 2;      /* Limit to 2 lines */
+    overflow: hidden;            /* Hide overflowing text */
+    text-overflow: ellipsis;     /* Show "..." at the end */
+    word-break: break-word;      /* Break long words if needed */
+}
+
+
+.badge {
+    font-size: 11px;
+    background: #ffe8a3;
+    color: #7a5900;
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+.location-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.location {
+    font-size: 14px;
+    color: var(--label-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 46px;
+}
+
+.location > span {
+    width: 0.5px;
+    height: 14px;
+    background-color: var(--label-color);
+    font-weight: 500;
+}
+
+.contactInfo-line {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.contacts {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    height: 50px;
+    box-sizing: border-box;
+}
+
+.gst {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+.bottom-left {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--label-color);
+}
+
+
+.bottom-right {
+    display: flex;
+    font-size: 14px;
+    flex-direction: column;
+    align-items: end;
+    color: var(--label-color);
+    gap: 8px;
+}
+
+
+.bottom-right > span {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+
+/* Action buttons hidden by default */
+.customer-card .action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+
+/* Show them on hover */
+.customer-card.hovered .action-buttons, .customer-card:hover .action-buttons {
+    opacity: 1;
+    visibility: visible;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 16px;
+    width: 120px;
+    height: 32px;
+    box-sizing: border-box;
+}
+
+
+.status {
+    font-size: 12px;
+    font-weight: 500;
+    color: #666;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background-color: var(--waiting-color)
+}
+
+
+.important-icon {
+    cursor: pointer;
+}

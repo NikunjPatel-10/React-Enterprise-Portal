@@ -1,0 +1,215 @@
+/* ---------------------------
+   POPUP CONTAINER (MATCH SHARE ENTRY)
+---------------------------- */
+
+.tags-popup-container {
+  width: 440px;
+  height: 400px;
+  box-sizing: border-box;
+  background: var(--popup-form-bg);
+  border-radius: 8px;
+  padding: 0 20px 24px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  z-index: 999;
+}
+
+/* ---------------------------
+   GLOW ELLIPSIS BG (MATCH SHARE ENTRY)
+---------------------------- */
+
+.tags-popup-ellipsis {
+  position: absolute;
+  top: -23%;
+  left: -50%;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+  height: 300px;
+  width: 500px;
+
+  background-color: rgba(200, 232, 253, 1);
+  filter: blur(100px);
+  opacity: 0.4;
+  z-index: 10;
+}
+
+/* Optional bottom ellipsis (commented out)
+.tags-popup-ellipsis.footer { ... } 
+*/
+
+/* ---------------------------
+   HEADER
+---------------------------- */
+
+.tags-popup-header {
+  position: relative;
+  z-index: 30;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 0 14px 0;
+}
+
+.tags-popup-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-color);
+}
+
+.tags-close-button img {
+  width: 24px;
+  cursor: pointer;
+  z-index: 30;
+}
+
+/* ---------------------------
+   CONTENT SCROLL AREA
+---------------------------- */
+
+.tags-popup-content {
+  position: relative;
+  z-index: 30;
+
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* ---------------------------
+   SECTIONS HEADERS
+---------------------------- */
+
+.tags-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 8px;
+  margin-top: 18px;
+}
+
+/* ---------------------------
+   TAGS LIST (MATCH OLD TAG STYLES)
+---------------------------- */
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* EXACT MATCHING TAG CHIP STYLING YOU PROVIDED */
+
+.tag-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 6px 12px;
+  border-radius: 4px;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.tag-chip.mapped {
+  background-color: var(--primary-lighter);
+  color: var(--primary-color);
+}
+
+.tag-chip.suggestion {
+  background-color: var(--lightWhite);
+  color: var(--text-color);
+  border: 1px solid #eee;
+}
+
+/* Remove button exactly as your old style */
+
+.tag-action-btn.remove {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.tag-action-btn.remove img {
+  width: 14px;
+  height: 14px;
+}
+
+/* Add button on suggestions */
+
+.tag-action-btn.add {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--primary-color);
+}
+
+/* ---------------------------
+   COUNTER + CLEAR ALL
+---------------------------- */
+
+.tags-meta-row {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  color: #999;
+  font-size: 12px;
+}
+
+.clear-all-btn {
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: #e53e3e;
+  cursor: pointer;
+}
+
+/* ---------------------------
+   ERRORS & LOADING
+---------------------------- */
+
+.tags-error {
+  color: #e53e3e;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.tags-loading {
+  color: #666;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+/* ---------------------------
+   OPTIONAL FOOTER (MATCH SHARE ENTRY FOOTER)
+---------------------------- */
+
+.tags-popup-footer {
+  position: relative;
+  z-index: 30;
+
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+

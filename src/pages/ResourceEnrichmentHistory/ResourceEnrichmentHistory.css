@@ -1,0 +1,6 @@
+.resource-enrichment-history-wrapper{
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    gap: 16px;
+}

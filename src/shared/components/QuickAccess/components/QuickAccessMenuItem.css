@@ -1,0 +1,82 @@
+.quickAccessMenuItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    user-select: none;
+    max-width: auto;
+  height: 64px;
+  box-sizing: border-box;
+    gap:6px;
+    /* border:1px solid gray */
+  }
+  
+  .quickAccessMenuItem-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .quickAccessMenuItem-icon {
+ margin-bottom: 10px;
+  }
+  
+  .quickAccessMenuItem-text {
+    display: flex;
+    flex-direction: column;
+    gap:8px
+  }
+  
+  .quickAccessMenuItem-title {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--text-color);
+  }
+  
+  .quickAccessMenuItem-description {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 100%;
+    color: var(--text-lighter);
+    /* margin-top: 8px; */
+  }
+  
+
+  .quickAccessMenuItem.default {
+    background-color: transparent;
+
+  }
+  
+  .quickAccessMenuItem.hover{
+    background-color: var(--white);
+
+    border-bottom: 4px solid var(--primary-color);
+   
+  }
+
+.quickAccessMenuItem.parent-active{
+  border-bottom: 4px solid var(--primary-color);
+}
+
+  
+  .quickAccessMenuItem.active {
+    background-color: var(--primary-color);
+  }
+  
+  .quickAccessMenuItem.active .quickAccessMenuItem-title,
+  .quickAccessMenuItem.active .quickAccessMenuItem-description {
+    color: var(--white);
+  }
+  
+  .quickAccessMenuItem.active .quickAccessMenuItem-icon {
+    opacity: 1;
+  }
+  
+  .quickAccessMenuItem.active .quickAccessMenuItem-arrow {
+    opacity: 1;
+    color: var(--white);
+  }
+  

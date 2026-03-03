@@ -1,0 +1,261 @@
+.additional-plus-minus-table-section {
+  border-radius: 8px;
+  background-color: transparent;
+  position: relative;
+  /* max-height: none; */
+  min-height: 0;
+  /* Ensure overlay is positioned relative to additional-plus-minus-table-section */
+}
+
+.table-container {
+  position: static;
+  /* Allow overlay to cover the table */
+}
+
+.table-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.8);
+  /* Semi-transparent white background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  /* Ensure overlay is above table */
+}
+
+
+/* Existing styles remain unchanged */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table thead {
+
+  height: 54px;
+  width: 100%;
+  background-color: var(--table-header-color);
+  z-index: 100;
+}
+
+thead tr {
+  width: 100%;
+}
+
+.data-table tr:not(:last-child) {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.data-table th,
+.data-table td {
+  padding: 5px 10px;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-lighter);
+  background-color: var(--table-header-color);
+  border: none;
+  min-width: 80px;
+}
+
+.data-table th:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  min-width: 30px;
+}
+
+.data-table th:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+
+
+.data-table tbody tr.hovered {
+  background-color: white !important;
+  scale: 0.99;
+  position: relative;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+  z-index: 99;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  border-bottom: none !important;
+}
+
+.menu-option {
+  position: absolute;
+  right: 0px;
+  top: 0;
+  display: none;
+  gap: 12px;
+  background-color: white;
+  padding: 0px 16px;
+  border-radius: 4px;
+  box-shadow: -5px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.data-table tbody tr.hovered .menu-option {
+  display: flex;
+  position: absolute;
+  gap: 12px;
+  border-radius: 0px 4px 4px 0px;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+
+.dashboard-table-cell {
+  font-size: 14px;
+  font-weight: 400;
+  height: 53px;
+  position: relative;
+  box-sizing: border-box;
+  color: var(--text-light);
+  transition: font-weight 0.3s ease;
+}
+
+.data-table tbody tr {
+  transition: none;
+}
+
+
+.hovered .dashboard-table-cell {
+  font-weight: 600;
+  transition: font-weight 0.3s ease;
+}
+
+.star-icon {
+  min-width: 40px;
+}
+
+.menu-button {
+  appearance: none;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.unit-list-action-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.updatedAt-sort {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.noData {
+  text-align: center !important;
+  padding-top: 20px;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--text-color);
+}
+
+/* ================= FOOTER SECTION ================= */
+
+.data-table tfoot {
+  background-color:  var(--offWhite);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-color);
+  border-top: 1px solid var(--white);
+  /* position: absolute;
+  bottom: 0;
+  width: 100%; */
+}
+
+.data-table tfoot td {
+  padding: 8px 10px;
+  text-align: left;
+  min-width: 80px;
+  height: 40px;
+}
+
+.footer-cell {
+  color: var(--text-color);
+}
+
+.data-table tfoot td:first-child {
+  border-bottom-left-radius: 8px;
+}
+
+.data-table tfoot td:last-child {
+  border-bottom-right-radius: 8px;
+}
+
+
+.additional-plus-minus-table-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 8px;
+  background-color: transparent;
+  max-height: 300px;
+}
+
+/* Make the table body scrollable */
+.table-container {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 480px; /* you can adjust */
+  position: relative;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* ✅ Fixed Footer aligned to columns */
+.table-footer {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  height: 54px;
+  min-height: 54px;
+  background-color: var(--white);
+  border-top: 1px solid var(--border-color);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-light);
+  z-index: 20;
+  overflow-x: hidden;
+}
+
+/* each cell gets the same width as header column */
+.footer-cell {
+  padding: 8px 10px;
+  text-align: left;
+  color: var(--text-color);
+  font-size: 16px;
+  font-weight:600;
+  /* border-right: 1px solid var(--border-color); */
+  white-space: nowrap;
+  box-sizing: border-box;
+  align-self: center;
+}
+
+.footer-cell:last-child {
+  border-right: none;
+}

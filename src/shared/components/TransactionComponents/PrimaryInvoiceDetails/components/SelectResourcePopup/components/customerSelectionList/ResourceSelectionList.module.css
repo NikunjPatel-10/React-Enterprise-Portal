@@ -1,0 +1,95 @@
+.searchContainer {
+ margin-bottom: 24px;
+}
+
+.customerListWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border:1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px
+}
+.customerList{
+    height: 250px;
+    max-height: 250px;
+    overflow-y: scroll;
+}
+
+
+.customerInfoWrapper{
+display: flex;
+flex-direction: row;
+align-items: start;
+gap:8px
+}
+.customerInfoWrapper > img {
+    border-radius: 999px
+}
+
+.customerInfo{
+    display: flex;
+    flex-direction: column;
+    gap:2px
+}
+
+.customerItem {
+  display: flex;
+  align-items: start;
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: rgba(249, 249, 249, 0.2);
+  cursor: pointer;
+}
+
+
+.customerItem:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.customerItem input {
+  margin-right: 12px;
+}
+.contactInfo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:4px
+}
+
+.customerName {
+  font-weight: 500;
+  color: #555;
+}
+
+.customerDetails {
+  display: flex;
+  flex-wrap: wrap;
+  color: var(--text-color);
+  gap :4px;
+  font-size: 0.9rem;
+  line-height: 25px;
+
+}
+
+.expandButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  margin-left: auto;
+  padding: 4px 8px;
+  color: var(--text-color);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+}
+
+.addCustomerOption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  color: #555;
+}

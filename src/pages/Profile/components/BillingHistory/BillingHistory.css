@@ -1,0 +1,21 @@
+.paymentHistoryListWrapper{
+     position: relative;
+    padding: 16px 8px;
+    background-color: var(--offWhite);
+    border-radius: 8px;
+    box-sizing: border-box;
+    border: 1px solid var(--white);
+
+}
+
+.billing-tabs{
+    display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  padding-top: 10px; 
+}

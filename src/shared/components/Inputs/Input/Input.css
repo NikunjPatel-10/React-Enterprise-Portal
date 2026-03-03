@@ -1,0 +1,156 @@
+
+.text-input-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: white;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    /* padding: 12px; */
+    height: 40px;
+    box-sizing: border-box;
+    border-bottom: none;
+}
+
+
+.text-input-container.focused {
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.text-input-container.error {
+    border-bottom: 2px solid var(--danger-color);
+}
+
+.text-input-container:hover {
+    box-shadow: 0 4px 6px rgba(120, 89, 237, 0.06);
+}
+
+/* .text-input-container.focused .text-input,
+.text-input-container.hovered .text-input, .text-input-container.filled .text-input {
+border-right: 1px solid #d1d5db;
+}
+ */
+.text-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-weight: 400;
+    line-height: 20px;
+    font-size: 16px;
+    padding: 6px 12px;
+    color: var(--input-color);
+    background-color: transparent;
+    height: 40px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+
+.text-input::placeholder {
+    color: var(--placeholder-color);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    vertical-align: middle;
+}
+
+.text-field-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-height: 24px;
+    max-width: 24px;
+    padding: 12px;
+}
+
+.text-input-wrapper {
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+   
+    /* max-width: 330px; */
+    width: 100%;
+    /* height: 54px;         Remove the Comment if there is any issue related to spacing in forms but try to decrease the gaps between the form fields */
+    box-sizing: border-box;
+}
+
+.text-input-label {
+    position: relative;
+    font-size: 14px;
+    line-height: 100%;
+    display: flex;
+    height: 14px;
+    align-items: center;
+    justify-items: center;
+    color: var(--text-lighter);
+    font-weight: 500;
+}
+
+.text-input-label > .tooltip-wrapper { 
+    margin-left: 6px;
+}
+
+
+.label-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:15px;
+    height: 15px;
+    cursor: pointer;
+    margin-left: 4px;
+}
+
+
+.required {
+    color: var(--danger-color);
+}
+
+.text-input-error {
+    color: var(--danger-color) !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    margin-top: 0 !important;
+}
+
+.password-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.password-toggle:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.eye-icon {
+    width: 20px;
+    height: 20px;
+}
+
+
+
+
+
+input[type="date"][data-has-value="false"] {
+    font-size: 16px;
+    color: var(--placeholder-color); 
+    font-weight:400;
+        font-family: FigTree;
+  }
+
+
+
+  input[type="date"][data-has-value="true"] {
+    color: var(--input-color);
+    font-weight:400;
+    font-size: 16px;
+    font-family: FigTree;
+  }
+  

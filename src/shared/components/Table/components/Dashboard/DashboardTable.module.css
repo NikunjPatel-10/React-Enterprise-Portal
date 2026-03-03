@@ -1,0 +1,94 @@
+.tableSection {
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dataTable tr:not(:last-child) {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dataTable th {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-lighter);
+  background-color: var(--table-header-color);
+  border: none;
+  min-width: 80px;
+  padding: 16px 10px;
+  text-align: left;
+}
+
+.dataTable th:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  min-width: 30px;
+}
+
+.dataTable th:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 30px;
+  box-sizing: border-box;
+}
+
+.tab {
+  padding: 0 12px 6px 12px;
+  margin-right: 20px;
+  color: var(--primary-light);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  position: relative;
+  height: 30px;
+  box-sizing: border-box;
+  text-wrap: nowrap;
+}
+
+.tab.active {
+  color: var(--primary-color);
+}
+
+.tabUnderline {
+  position: absolute;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 12px;
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.tabActions {
+  margin-left: auto;
+}
+
+.addButton {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.addButton:hover {
+  background-color: #6a48b0;
+}

@@ -1,0 +1,64 @@
+.status-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4px 6px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px;
+    gap: 8px;
+   
+    width: fit-content;
+    box-sizing: border-box;
+    /*width: 121px;*/
+    min-height: 29px;  }
+  
+  .status-text {
+    line-height: 1;
+    text-wrap: wrap;
+  }
+  
+  .status-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+  }
+  
+  .status-icon img {
+    width: 20px;
+    height: 20px;
+  }
+  
+  /* Status-specific styles */
+         .status-tag.completed,.status-tag.approved,.status-tag.successful,.status-tag.paid ,.status-tag.Active,.status-tag.active {
+    background-color: var(--completed-color);
+    color: var(--completed-text-color);
+  }
+  
+
+  .status-tag.draft {
+    background-color: var(--in-progress-color);
+    color: var(--in-progress-text-color);
+  }
+  
+
+  
+  .status-tag.cancelled,.status-tag.rejected, .status-tag.failed , .status-tag.inactive   {
+    background-color: var(--cancelled-color);
+    color: var(--cancelled-text-color);
+  }
+  .status-tag.looking-for-more{
+    background-color: var(--looking-for-more-color);
+    color: var(--looking-for-more-text-color);
+  }
+
+  .status-tag.pending-for-approval, .pending {
+    background-color: var(--in-progress-color);
+    color: var(--in-progress-text-color);
+  }
+  
+  
+
+  

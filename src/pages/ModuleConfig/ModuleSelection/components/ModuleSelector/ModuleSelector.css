@@ -1,0 +1,164 @@
+.module-container {
+    border-radius: 12px;
+    padding: 12px;
+    background-color: transparent;
+    transition: background-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+}
+
+.module-container.expanded {
+    gap: 20px
+}
+
+.module-container.hovered {
+    background-color: var(--white);
+    box-shadow: 0px 2px 8px rgba(111, 99, 156, 0.11);
+
+}
+
+.main-module {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+
+}
+
+.module-checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.custom-checkbox {
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    border: 2px solid #a78bfa;
+    box-sizing: border-box;
+    border-radius: 6px;
+    display: inline-block;
+    position: relative;
+    background-color: #fff;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.custom-checkbox.checked {
+    background-color: #a78bfa;
+    border-color: #a78bfa;
+}
+
+.custom-checkbox.checked::after {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 3.5px;
+    width: 4px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(50deg);
+}
+
+.custom-checkbox.indeterminate {
+    background-color: #a78bfa;
+    border-color: #a78bfa;
+}
+
+.custom-checkbox.indeterminate::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 10px;
+    width: 12px;
+    height: 2px;
+    background: white;
+}
+
+.module-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.module-info > h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.module-sub {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.module-price {
+    margin-left: auto;
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--text-color);
+    white-space: nowrap;
+}
+
+.view-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+    gap: 8px;
+    color: var(--text-color);
+}
+
+.view-button > p {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.view-divider {
+    width: 1px;
+    height: 24px;
+    background-color: var(--divider);
+}
+
+.submodules-wrapper {
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.submodules-list {
+    padding: 20px 44px 16px 44px;
+    border-top: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.submodule-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.submodule-text {
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--text-color);
+    flex-grow: 1;
+    text-align: left;
+}
+
+.submodule-price {
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--text-color);
+    white-space: nowrap;
+}
+  

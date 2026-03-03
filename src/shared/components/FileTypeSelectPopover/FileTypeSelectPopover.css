@@ -1,0 +1,60 @@
+.file-type-select-popover-wrapper {
+  display: inline-block;
+  position: relative;
+}
+
+.file-type-select-trigger {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.file-type-select-popover-content {
+  background: #fff;
+  border-radius: 5px;
+  padding: 8px;
+  width: 280px;
+  max-height: 270px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.file-type-select-search {
+  padding: 4px 0 8px;
+}
+
+.file-type-select-list {
+  max-height: 250px;
+  overflow-y: auto;
+  padding-left: 15px;
+}
+
+.popover-file-label-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.popover-file-avatar {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.popover-file-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.popover-file-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.divider {
+  display: block;
+  height: 1px;
+  background: #eee;
+  margin: 4px 0;
+}

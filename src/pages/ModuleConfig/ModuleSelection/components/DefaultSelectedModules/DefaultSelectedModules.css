@@ -1,0 +1,67 @@
+.default-modules-container {
+    background-color: var(--offWhite);
+    border: 2px solid var(--white);
+    padding: 16px 20px;
+    border-radius: 8px;
+  }
+  
+  .module-header-title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: var(--text-color);
+  }
+  
+  .module-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px 16px;
+  }
+  
+  @media (min-width: 600px) {
+    .module-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 900px) {
+    .module-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  
+  .module-card {
+    background-color: white;
+    height: 56px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: box-shadow 0.3s ease;
+  }
+
+  
+  .module-card:hover {
+    box-shadow: 0 2px 8px rgba(111, 99, 156, 0.11); /* from earlier hover spec */
+  }
+
+  .module-card > span {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+    line-height: 24px;
+  }
+  
+  .view-button {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  

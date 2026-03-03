@@ -1,0 +1,53 @@
+.inline-popover-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.inline-popover-trigger {
+  display: inline-flex;
+  cursor: pointer;
+}
+
+.inline-popover-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  min-width: 165px;
+  z-index: 50;
+  overflow: hidden;
+  animation: fadeIn 0.15s ease;
+}
+
+.inline-popover-option {
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #e0e0e0;
+  white-space: nowrap;
+}
+
+.inline-popover-option:last-child {
+  border-bottom: none;
+}
+
+.inline-popover-option:hover {
+  background-color: var(--secondary-color);
+}
+
+.inline-popover-option.colored-bg:hover {
+  background-color: var(--primary-lighter);
+  color: var(--primary-color);
+}
+
+.inline-popover-option.active {
+  background-color: var(--primary-color);
+  color: white;
+}

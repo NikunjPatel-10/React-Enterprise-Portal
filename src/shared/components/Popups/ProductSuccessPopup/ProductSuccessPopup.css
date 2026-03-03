@@ -1,0 +1,245 @@
+
+.product-success-popup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--offWhite);
+  border: 1px solid var(--white);
+  border-radius: 8px;
+  max-width: 580px;
+  width: 90%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.product-success-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #6b7280;
+  cursor: pointer;
+  z-index: 30;
+}
+
+.product-success-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  z-index: 30;
+}
+
+.product-contact-label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:4px
+}
+
+.product-success-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+  box-sizing: border-box;
+  gap: 24px;
+}
+
+.product-success-right {
+  height: 100%;
+  padding-top: 6px;
+}
+
+.product-success-title {
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.product-success-message {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.product-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.product-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.product-avatar {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--white, #FFFFFF);
+}
+
+.product-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-color);
+}
+
+.product-code {
+  font-size: 16px;
+  color: #555;
+  margin: 4px 0;
+}
+
+.product-link {
+  font-size: 14px;
+  color: #6c5ce7;
+  text-decoration: none;
+}
+
+.product-link:hover {
+  text-decoration: underline;
+}
+
+.product-contact {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-contacts {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.product-contact-field {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.product-roles {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.product-roles-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.product-roles-content {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.4;
+  margin: 0;
+  padding-left: 8px;
+}
+
+.product-success-action {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  align-items: center;
+  z-index: 30;
+  position: relative;
+}
+
+.product-success-elipsis {
+  position: absolute;
+  top: -8%;
+  left: -25%;
+  border-radius: 50%;
+  transform: rotate(-34deg);
+  width: 615px;
+  height: 280px;
+  background-color: rgba(236, 255, 241, 1);
+  filter: blur(100px);
+  z-index: 20;
+}
+
+.product-extra-info-wrapper{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-extra-info { 
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+}
+.product-field{
+display: flex;
+flex-direction: row;
+gap: 4px;
+align-items: center;
+}
+
+.product-field-label{
+font-size: 14px;
+font-weight: 600;
+color: var(--text-lighter);
+}
+.product-field-value { 
+font-size: 16px;
+font-weight: 600;
+color: var(--text-color);
+}
+
+@media (max-width: 480px) {
+  .product-success-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .product-success-action {
+    justify-content: center;
+  }
+  
+  .product-contacts {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+

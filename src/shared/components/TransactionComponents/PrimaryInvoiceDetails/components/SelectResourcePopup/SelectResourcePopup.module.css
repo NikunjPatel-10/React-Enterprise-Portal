@@ -1,0 +1,173 @@
+.popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popupContent {
+  background-color: #fffffff3;
+  border-radius: 8px;
+  padding: 16px 24px;
+  width: 70%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap:16px;
+}
+
+.popupTitle {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: 0;
+text-transform: capitalize;
+  color: var(--text-color);
+  text-align: start;
+}
+
+.searchContainer {
+ margin-bottom: 24px;
+}
+
+.customerListWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border:1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px
+}
+.customerList{
+    height: 250px;
+    max-height: 250px;
+    overflow-y: scroll;
+}
+
+
+.customerInfoWrapper{
+display: flex;
+flex-direction: row;
+align-items: start;
+gap:8px
+}
+.customerInfoWrapper > img {
+    border-radius: 999px
+}
+
+.customerInfo{
+    display: flex;
+    flex-direction: column;
+    gap:2px
+}
+
+.customerItem {
+  display: flex;
+  align-items: start;
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: rgba(249, 249, 249, 0.2);
+  cursor: pointer;
+}
+
+
+.customerItem:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.customerItem input {
+  margin-right: 12px;
+}
+.contactInfo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:4px
+}
+
+.customerName {
+  font-weight: 500;
+  color: #555;
+}
+
+.customerDetails {
+  display: flex;
+  flex-wrap: wrap;
+  color: var(--text-color);
+  gap :4px;
+  font-size: 0.9rem;
+  line-height: 25px;
+
+}
+
+.expandButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  margin-left: auto;
+  padding: 4px 8px;
+  color: var(--text-color);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+}
+
+.addCustomerOption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  color: #555;
+}
+
+.formContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.verticalHeader {
+  display: flex;
+  align-items: center;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.backButton img {
+  width: 24px;
+  height: 24px;
+}
+.addCustomerButton{
+ color: var(--primary-color);
+}
+.popupActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .popupContent {
+    width: 95%;
+    padding: 16px;
+  }
+}
+
+
+

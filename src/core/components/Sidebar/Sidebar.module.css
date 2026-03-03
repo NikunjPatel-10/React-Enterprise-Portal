@@ -1,0 +1,117 @@
+.sidebarContainer {
+  display: flex;
+  /* height: 100vh; */
+  background-color: transparent;
+  overflow-y: scroll;
+}
+
+
+.sidebarContainer::-webkit-scrollbar {
+  width: 0px;
+
+}
+
+.sidebarWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  width: 100vw;
+  background-color: var(--offWhite);
+  /* border: 2px solid var(--white); */
+  box-sizing: border-box;
+}
+
+.sidebarWrapperCollapsed .sidebarLeft {
+  width: 60px;
+  overflow: hidden;
+}
+
+.sidebarWrapperCollapsed .sidebarRight {
+  display: none;
+}
+
+.sidebarLeft {
+  width: 348px;
+  padding: 12px;
+  transition: width 0.3s ease;
+}
+
+.sidebarRight {
+  width: 348px;
+  padding: 12px;
+  position: relative;
+}
+
+.arrowIndicator {
+  position: absolute;
+  left: -8px;
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-right: 8px solid #4f46e5;
+  transform: translateY(-50%);
+}
+
+.submenuPanel {
+    overflow-y: scroll;
+    max-height: 85vh;
+    min-height: 85vh;
+  position: absolute;
+  top: 0;
+  right: 200px;
+  width: 348px;
+  background-color: var(--offWhite);
+  overflow-y: auto;
+}
+.menuPanel {
+    overflow-y: scroll;
+    max-height: 85vh;
+    min-height: 85vh;
+  position: absolute;
+  top: 0;
+  right: 200px;
+  width: 348px;
+   background-color: var(--offWhite);
+  overflow-y: auto;
+}
+.parentInfo {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--light-blue);
+  background-color: var(--light-blue);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.parentTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: var(--text-color);
+}
+
+.parentDescription {
+  font-size: 14px;
+  color: var(--text-light);
+  margin: 0;
+}
+.errorContainer {
+  padding: 20px;
+  text-align: center;
+  color: #ff4444;
+}
+
+.retryButton {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.retryButton:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,120 @@
+.change-summary-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Moves the element back by half its width and height */
+    width: 800px; /* Or a specific width */
+    height: 600px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+   
+    overflow: hidden;
+  }
+  
+  .change-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .change-summary-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--text-lighter);
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--white, #FFFFFF);
+  }
+  
+  .change-summary-author {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  
+  
+  
+  .change-summary-name {
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--text-color);
+  }
+  
+  .change-summary-id {
+    font-size: 14px;
+    color: var(--text-lighter);
+    margin-top: 2px;
+  }
+  
+  .change-summary-right {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items:center;
+    gap: 2px;
+    text-align: right;
+    height: 84px;
+  }
+  
+  .change-summary-days {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--text-color);
+  }
+  
+  .change-summary-time {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 121%;
+    color: var(--text-lighter);
+  }
+  
+  .change-summary-close {
+    position: absolute;
+    top: 0px;
+    right: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 4px;
+    padding: 4px;
+  }
+  .change-summary-close  > img{
+   width: 24px;
+   height: 24px;
+  }
+  
+  .change-summary-table {
+    padding: 0px 24px;
+    font-size: 14px;
+    border-radius: 8px;
+    height: 500px;
+    overflow-y: auto;
+  
+  }
+  
+  .change-summary-table-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #f4f8fc;
+    padding: 12px 16px;
+    font-weight: 600;
+    color: #374151;
+  }
+  
+  .change-summary-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 12px 16px;
+    border-top: 1px solid #f0f0f0;
+    color: #1f2937;
+  }
+  

@@ -1,0 +1,171 @@
+.default-modules-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 12px;
+}
+
+.default-modules-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.default-modules-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-color);
+  line-height: 32px;
+}
+
+.default-modules-description {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-lighter);
+  line-height: 121%;
+}
+
+.default-module-grid {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0 24px;
+  box-sizing: border-box;
+  gap: 8px;
+}
+
+.module-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  border-bottom: 1px solid var(--divider, #e0e0e0);
+  width: 100%;
+  gap: 24px;
+  position: relative;
+}
+
+.module-row:last-child {
+  border-bottom: none;
+}
+
+.module-card-wrapper {
+  flex: 0 0 31.33%;
+  padding: 12px 0;
+  box-sizing: border-box;
+}
+
+.default-module-card {
+  height: 150px; /* Fixed height to ensure uniformity */
+  box-sizing: border-box;
+  border-radius: 10px;
+  padding:8px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start; /* Align content to the top */
+}
+
+.card-divider {
+  width: 1px;
+  min-width: 1px;
+  background-color: #e0e0e0;
+  margin: 16px 0;
+}
+
+/* Empty card just for spacing on the last row */
+.module-card-wrapper.empty {
+  background: transparent;
+  flex: 0 0 33.33%;
+}
+
+/* Module card content */
+.default-module-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  width: 100%; /* Ensure header spans the card */
+}
+
+.default-module-header h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  color: var(--text-color);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap; /* Prevent text wrapping */
+}
+
+.view-button {
+  font-size: 16px;
+  color: var(--primary-color);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.view-button:hover {
+  text-decoration: underline;
+}
+
+.default-module-submodules {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-content: flex-start; /* Align submodules to the top */
+  min-height: 40px; /* Minimum height to balance cards with fewer submodules */
+  padding-top:12px
+}
+
+.submodule-pill {
+  font-size: 14px;
+  background-color: var(--tag-bg);
+  color: var(--tag-text);
+  padding: 6px 8px;
+  height: 26px;
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+
+/* Responsive layout */
+@media (max-width: 1024px) {
+  .module-row {
+    flex-wrap: wrap;
+  }
+
+  .module-card-wrapper {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .card-divider {
+    display: none;
+  }
+
+  .module-card-wrapper:nth-child(odd) {
+    border-right: 1px solid #e0e0e0;
+  }
+}
+
+@media (max-width: 640px) {
+  .module-row {
+    flex-direction: column;
+    border-bottom: none;
+  }
+
+  .module-card-wrapper {
+    flex: 0 0 100%;
+    max-width: 100%;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .module-card-wrapper:last-child {
+    border-bottom: none;
+  }
+}

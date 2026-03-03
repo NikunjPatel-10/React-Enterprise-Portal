@@ -1,0 +1,65 @@
+
+.additionalPlusMinusSection {
+  margin-bottom: 12px;
+  padding: 8px 24px;
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 8px;
+}
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 0px;
+  text-wrap: nowrap;
+}
+
+
+.additionalPlusMinusFieldWrapper {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+}
+
+
+.addButtonWrapper {
+  align-self: flex-end;
+  margin-top: 24px;
+}
+
+.additionalPlusMinusGridWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  min-height: 300px;
+  max-height: 300px;
+}
+
+.additionalPlusMinusGridLeft {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.additionalPlusMinusGridLeftFieldsWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+}
+
+
+.additionalPlusMinusGridRight {
+  border-left: 1px solid var(--border-color);
+  padding: 0 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.additionalPlusMinusTableWrapper {
+  width: 100%;
+}

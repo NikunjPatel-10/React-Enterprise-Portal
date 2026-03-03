@@ -1,0 +1,15 @@
+.tds-list-wrapper{
+     min-height: calc(100vh - 115px);
+      max-height: calc(100vh - 115px);
+   position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0 8px;
+    margin-top: 24px;
+    margin-bottom: 0;
+    background-color: var(--offWhite);
+    border-radius: 8px;
+    box-sizing: border-box;
+    border: 1px solid var(--white);
+}

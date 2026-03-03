@@ -1,0 +1,221 @@
+.custom-node {
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  width: 340px;
+  min-height: 200px;
+  transition: all 0.3s ease;
+  position: relative;
+  margin: 0 auto;
+  overflow: visible;
+  border: 1px solid #e5e7eb;
+  z-index: 1;
+  border-radius: 16px;
+  transform: translateZ(0);
+}
+
+.custom-node:hover {
+  z-index: 9999;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.node-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: white;
+  color: var(--text-color);
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  z-index: 10;
+}
+
+.node-detail-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+
+}
+
+.node-detail-button>button {
+  color: var(--white);
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.node-Main {
+  padding: 45px 5px 20px 5px;
+  background: var(--primary-color);
+  height: 90px; /* 🔒 fixed height */
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+/* Title */
+.node-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--white);
+  margin: 0;
+
+  max-width: 100%; 
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;          
+}
+
+/* Code */
+.ledgerhead-node-code {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--white);
+  max-width: 75%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;  
+
+}
+
+
+/* Info icon */
+.info-icon {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+  flex-shrink: 0;          /* 🔒 never shrink */
+}
+
+
+
+.node-subtitle {
+  font-size: 17px;
+  color: var(--white);
+  margin-bottom: 7px;
+  font-weight: 400;
+}
+
+.ledger-head-node-contact {
+  padding: 0 12px 20px 12px;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 12px;
+  min-height: 90px;
+  height: 90px;
+  max-height: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.contact-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #a78bfa;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.contact-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 6px;
+  word-break: break-word;
+}
+
+
+.contact-email,
+.contact-phone {
+  display: flex;
+  align-items: flex-start;
+  font-size: 13px;
+  color: #6b7280;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+
+.contact-icon {
+  margin-right: 8px;
+  font-size: 12px;
+  width: 16px;
+  text-align: center;
+}
+
+/* Handle styles */
+.custom-node .react-flow__handle {
+  width: 8px;
+  height: 8px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(120, 89, 237, 0.3);
+}
+
+.custom-node .react-flow__handle-top {
+  top: -4px;
+}
+
+.custom-node .react-flow__handle-bottom {
+  bottom: -4px;
+}
+
+.reporting-to-text {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+/* Blur effect for nodes that don't match search */
+.node-blur {
+  filter: blur(3px);
+  opacity: 0.6;
+  transition: filter 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+}
+
+.node-blur:hover {
+  filter: blur(0);
+  opacity: 1;
+}
+
+/* Highlight effect for nodes that match search */
+.node-highlight {
+  box-shadow: 0 0 15px rgba(120, 89, 237, 0.7);
+  transform: scale(1.02);
+  z-index: 10;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.node-highlight .node-main {
+  background: var(--primary-color);
+}
+
+.node-highlight:hover {
+  box-shadow: 0 0 20px rgba(120, 89, 237, 0.9);
+}

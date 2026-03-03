@@ -1,0 +1,110 @@
+
+.tabs-wrapper {
+  position: relative;
+  width: 100%;
+}
+.tabs {
+    display: flex;
+    align-items: center;
+    position: relative; 
+    /* padding: 0 24px; */
+    height: 30px;
+    box-sizing: border-box;
+    overflow: scroll;
+  }
+
+  .tabs::-webkit-scrollbar {
+    display: none;
+    width: 1px;
+    height: 2px;
+
+  }
+  
+  .tab {
+    padding: 0 12px 6px 12px;
+    margin-right: 20px;
+    color: var(--primary-light);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    position: relative;
+    height: 30px;
+    box-sizing: border-box;
+    text-wrap: nowrap;
+  }
+  
+  .tab.active {
+    color: var(--primary-color);
+  }
+
+  .tab:hover {
+    color: var(--primary-color);
+  }
+  
+  /* Shared underline bar that slides */
+  .tab-underline {
+    position: absolute;
+    bottom: 2px;
+    height: 2px;
+    border-radius: 12px;
+    background-color: var(--primary-color);
+    transition: all 0.3s ease;
+    pointer-events: none;
+  }
+  
+  .tab-actions {
+    margin-left: auto;
+  }
+  
+  .add-button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .add-button:hover {
+    background-color: #6a48b0;
+  }
+  
+
+  
+/* Arrow indicator */
+.scroll-arrow {
+  position: absolute;
+  right: 5px;
+  top: 0px;
+  outline: 2px solid var(--primary-color);
+  border-radius: 9999px;
+  background-color: var(--white);
+  box-shadow: 0 0px 24px rgba(0, 0, 0, 0.3);
+  /* border-radius: 999px; */
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  animation: heartbeat 1.5s infinite;
+  /* animation-direction: alternate; */
+}
+
+
+
+/* ❤️ Heartbeat Animation */
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(0.95);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}

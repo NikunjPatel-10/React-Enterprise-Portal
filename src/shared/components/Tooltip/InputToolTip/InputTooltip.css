@@ -1,0 +1,115 @@
+
+.inputTooltip-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.inputTooltip-box {
+  position: absolute;
+  z-index: 2000;
+  visibility: hidden;
+  opacity: 0;
+  background-color: var(--white);
+  color: var(--text-light);
+  border-radius: 4px;
+  box-sizing: border-box;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+
+  box-shadow: 0 25px 50px -1px rgba(0, 0, 0, 0.1);
+  filter: drop-shadow(0 -1px 1px rgba(0, 0, 0, 0.1));
+
+  transform: translateY(5px);
+  transition: all 0.2s ease;
+}
+
+.inputTooltip-content {
+  position: relative;
+  padding: 8px 16px;
+}
+
+/* Show on hover */
+.inputTooltip-wrapper:hover .inputTooltip-box {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========================
+   inputTooltip Positions
+======================== */
+.inputTooltip-box.top {
+  bottom: 120%;
+  left: 0; /* align to wrapper left edge */
+  transform: none;
+}
+
+.inputTooltip-box.bottom {
+  top: 120%;
+  left: 0; /* align to wrapper left edge */
+  transform: none;
+}
+
+.inputTooltip-box.left {
+  right: 100%;
+}
+
+.inputTooltip-box.right {
+  left: 100%;
+}
+
+/* ========================
+   inputTooltip Arrows
+======================== */
+.inputTooltip-arrow {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  filter: drop-shadow(0 -1px 1px rgba(0, 0, 0, 0.1));
+}
+
+.inputTooltip-arrow.top {
+  bottom: -5px;
+  left: 20px;
+  border-width: 5px 5px 0 5px;
+  border-color: white transparent transparent transparent;
+  filter: none;
+}
+
+.inputTooltip-arrow.bottom {
+  top: -5px;
+  left: 20px;
+  border-width: 0 5px 5px 5px;
+  border-color: transparent transparent white transparent;
+}
+
+.inputTooltip-arrow.left {
+  top: 35%;
+  right: -5px;
+  border-width: 5px 5px 5px 0;
+  border-color: transparent white transparent transparent;
+}
+
+.inputTooltip-arrow.right {
+  top: 35%;
+  left: -5px;
+  border-width: 5px 0 5px 5px;
+  border-color: transparent transparent transparent white;
+}
+
+/* ========================
+   Utility Styles
+======================== */
+.newinputTooltip-list {
+  margin: 0;
+  padding-left: 18px;
+  list-style-type: square;
+}

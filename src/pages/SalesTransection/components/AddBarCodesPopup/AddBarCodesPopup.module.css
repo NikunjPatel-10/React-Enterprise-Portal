@@ -1,0 +1,59 @@
+.popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1900;
+  overflow: hidden;
+}
+
+.popupContent {
+  background-color: #fffffff3;
+  border-radius: 8px;
+  padding: 24px;
+  width: 30%;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.popupTitle {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: 0;
+  padding-bottom: 16px;
+  color: var(--text-color);
+  text-align: start;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+}
+.closeButton > button  {
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.closeButton > button:hover{
+  scale: 1.1;
+  transition: all 0.3s ease-in-out;
+}
+
+.popupActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+@media (max-width: 768px) {
+  .popupContent {
+    width: 95%;
+    padding: 16px;
+  }
+}

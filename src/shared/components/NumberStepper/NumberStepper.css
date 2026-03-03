@@ -1,0 +1,75 @@
+.number-stepper-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 64px;
+  margin-top: 20px;
+}
+
+.stepper-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #2e2e2e;
+}
+
+.stepper-input {
+  width: 24px;
+  text-align: center;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-weight: 600;
+  background: transparent;
+}
+
+
+.required {
+  color: red;
+}
+
+.stepper-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: #f8f9fc;
+  border: 1px solid var(--border-color, #d1d5db);
+  border-radius: 8px;
+  padding: 4px 8px;
+  gap: 12px;
+  height: 40px;
+  box-sizing: border-box;
+}
+
+.stepper-button {
+  background-color: #f1f3f8;
+  border: none;
+  border-radius: 6px;
+  width: 40px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.stepper-button:hover:not(:disabled) {
+  background-color: #e2e8f0;
+}
+
+.stepper-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.stepper-value {
+  font-weight: 600;
+  font-size: 16px;
+  width: 24px;
+  text-align: center;
+}
+
+.stepper-wrapper.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}

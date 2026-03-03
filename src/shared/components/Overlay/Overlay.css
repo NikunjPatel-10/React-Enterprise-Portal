@@ -1,0 +1,38 @@
+.overlay-wrapper {
+  position: fixed;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(
+    325deg,
+    rgba(196, 231, 255, 1) 0%,
+    rgba(255, 255, 255, 0.1) 25%,
+    rgba(255, 255, 255, 0.1) 75%,
+    rgba(196, 231, 255, 1) 100%
+  );
+  backdrop-filter: blur(11px);
+  -webkit-backdrop-filter: blur(11px);
+  z-index: 2000;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+  pointer-events: none;
+}
+
+
+.overlay-wrapper.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.overlay-wrapper.inactive {
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+}
+
+.overlay-content {
+  height: 100%;
+  width: 100%;
+}

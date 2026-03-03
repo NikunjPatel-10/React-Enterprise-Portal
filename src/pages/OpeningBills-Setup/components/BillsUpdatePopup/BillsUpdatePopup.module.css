@@ -1,0 +1,42 @@
+.BillsUpdatePopupContainer{
+    position: relative;
+   z-index: 50;
+    width: calc(100vw - 15vw);
+    height: calc(100vh - 20px);
+    box-sizing: border-box;
+    background: var( --root-bg);
+    border-radius: 8px;
+    padding: 12px 32px;
+    /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow:hidden;
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+}
+.BillsUpdatePopupHeader{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+}
+
+.closeBtn{
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 30;
+    border-radius: 9999px;
+    box-sizing: border-box;
+
+}
+
+
+.BillsTitle{
+    font-size:24px;
+    font-weight: 600;
+    color:var(--text-color)
+}

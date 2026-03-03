@@ -1,0 +1,88 @@
+{
+  "displayMessage": "Customer record fetched.",
+  "pagination": null,
+  "rdata": {
+    "dataJson": {
+      "legalName": "TechTrend Innovations",
+      "gstNumber": "27ABCDE1234F1Z5",
+      "msmeNumber": "Udyam-IN-MH-2022-0001234",
+      "gstRegistrationType": "high_school",
+      "repeatableContactSection": [
+        {
+          "contactPersonFirstName": "Anita",
+          "contactPersonLastName": "Verma",
+          "contactPersonName": "Anita Verma",
+          "phoneNumber": "9876543210",
+          "emailAddress": "anita.verma@techtrend.com",
+          "department": "Marketing"
+         
+        },
+        {
+          "contactPersonFirstName": "Rahul",
+          "contactPersonLastName": "Mehta",
+          "contactPersonName": "Rahul Mehta",
+          "phoneNumber": "9123456789",
+          "emailAddress": "rahul.mehta@techtrend.com",
+          "department": "Operations"
+        
+        },
+        {
+          "contactPersonFirstName": "Anuj",
+          "contactPersonLastName": "aigh",
+          "contactPersonName": "Anuj aigh",
+          "phoneNumber": "9123456777",
+          "emailAddress": "rahul.mehta@techtrend.com",
+          "department": "Sales",
+          "addressId": "a2b3c4d5-6e7f-8a9b-0c1d-2e3f4a5b6c7d"
+        }
+      ],
+      "businessDescription": "Innovative technology solutions for smart cities and IoT devices.",
+      "websiteUrl": "https://www.techtrend.com",
+      "nickName": "TechTrend",
+      "parentGroup": "associates",
+      "businessNature": "Technology",
+      "panNumber": "ABCDE1234F",
+      "profileImage": "e1f2a3b4-5c6d-7e8f-9a0b-1c2d3e4f5a6b",
+      "addressName": "Main Office",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Mumbai",
+      "zipCode": "400001",
+      "registeredAddress": "123 Tech Park, Andheri East, Mumbai, Maharashtra, India",
+      "bankName": "HDFC Bank",
+      "accountNumber": "123456789012",
+      "ifscCode": "HDFC0000123",
+      "micrNumber": "400240015",
+      "tdsApplicable": "yes",
+      "ignoreTdsExemptionLimitForTdsDeduction": "no",
+      "tdsDeducteeType": "1",
+      "deducteeType": "1",
+      "tanNumber": "MUMT12345E",
+      "iecNumber": "1234567890",
+      "creditLimit": "500000",
+      "creditDays": "30",
+      "commissionPercentCommissionPerQuantity": "5.5",
+      "commissionType": "associates",
+      "agentBrokerName": "high_school",
+      "defaultCurrency": "INR",
+      "priceList": "standardPriceList"
+    },
+    "metaData": {
+      "remark": "Editable",
+      "version": 0.3,
+      "uiJsonVersion": 110.00,
+      "status": "DRAFT"
+    },
+    "summary": [
+      { "sectionName": "companyInfoSection", "sequence": 1, "action": "attended" },
+      { "sectionName": "contactInfoSection", "sequence": 2, "action": "attended" },
+      { "sectionName": "primaryAddressSection", "sequence": 3, "action": "attended" },
+      { "sectionName": "bankDetailSection", "sequence": 4, "action": "attended" },
+      { "sectionName": "otherStatutoryDeatilsSection", "sequence": 5, "action": "attended" },
+      { "sectionName": "creditCommissionAndPriceListSection", "sequence": 6, "action": "attended" }
+    ]
+  },
+  "rstatus": "OK",
+  "rcode": 200,
+  "rmsg": "Customer record fetched."
+}

@@ -1,0 +1,421 @@
+/* Modern How It Works Popup Styles */
+
+.container {
+  position: absolute;
+  background: var(--white);
+  width: 900px;
+  height: 700px;
+  max-height: 90vh;
+  border-radius: 16px;
+
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(226, 232, 240, 0.4);
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 36px 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+  position: relative;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.headerTitle {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--text-color);
+
+  letter-spacing: -0.025em;
+}
+
+.headerDescription {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+.closeBtn {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+}
+
+
+.closeBtn:hover img {
+  scale: 1.1;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.accordion {
+  flex: 1;
+  padding: 12px 36px 36px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.accordion::-webkit-scrollbar {
+  display: none;
+}
+
+.accordionItem {
+  margin-bottom: 20px;
+  border: 1px solid rgba(226, 232, 240, 0.5);
+  border-radius: 16px;
+  background: #ffffff;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  position: relative;
+}
+
+.accordionItem::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(99, 102, 241, 0.15) 50%,
+    transparent 100%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.accordionItem:hover {
+  border-color: rgba(99, 102, 241, 0.2);
+  /* box-shadow: 0 20px 40px rgba(99, 102, 241, 0.05),
+    0 8px 16px rgba(0, 0, 0, 0.02); */
+  transform: translateY(-2px);
+}
+
+.accordionItem:hover::before {
+  opacity: 1;
+}
+
+.accordionTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 24px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-light);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  letter-spacing: -0.01em;
+}
+
+.accordionTitle:hover {
+  color: var(--primary-color);
+}
+
+.accordionTitle.active {
+  color: var(--primary-color);
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+.accordionTitle.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 28px;
+  right: 28px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #4f46e5 50%,
+    transparent 100%
+  );
+}
+
+.accordionText {
+  flex: 1;
+  text-align: left;
+}
+
+.accordionToggle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #64748b;
+  margin-left: 16px;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: rgba(248, 250, 252, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+.accordionTitle:hover .accordionToggle {
+  background: rgba(238, 242, 255, 1);
+  border-color: rgba(99, 102, 241, 0.2);
+  color: var(--primary-color);
+  transform: scale(1.1);
+}
+
+.accordionTitle.active .accordionToggle {
+  background: var(--primary-color);
+  border-color: transparent;
+  color: white;
+  transform: rotate(180deg) scale(1.1);
+}
+
+.accordionContent {
+  padding: 0 28px 28px;
+  background: transparent;
+  animation: accordionExpand 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: top;
+}
+
+.stepList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.stepItem {
+  display: flex;
+  gap: 18px;
+  font-size: 1rem;
+  color: #64748b;
+  line-height: 1.7;
+  padding: 16px 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(248, 250, 252, 0.6) 100%
+  );
+  border-radius: 12px;
+  border: 1px solid rgba(226, 232, 240, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  align-items: flex-start;
+}
+
+.stepItem::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--primary-color);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.stepItem:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(238, 242, 255, 0.8) 0%,
+    rgba(245, 243, 255, 0.6) 100%
+  );
+  border-color: rgba(99, 102, 241, 0.2);
+  transform: translateX(4px);
+}
+
+.stepItem:hover::before {
+  opacity: 1;
+}
+
+.stepContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stepImageContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.stepImage {
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(226, 232, 240, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  width: 480px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stepImage:hover {
+  border-color: rgba(99, 102, 241, 0.25);
+  box-shadow: 0 12px 24px rgba(99, 102, 241, 0.06),
+    0 4px 8px rgba(0, 0, 0, 0.02);
+  transform: translateY(-2px);
+}
+
+.stepImageImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stepImage:hover .stepImageImg {
+  transform: scale(1.05);
+}
+
+.stepImageCaption {
+  margin: 0;
+  padding: 12px 16px;
+  font-size: 0.875rem;
+  color: #64748b;
+  background: linear-gradient(
+    135deg,
+    rgba(248, 250, 252, 1) 0%,
+    rgba(255, 255, 255, 0.9) 100%
+  );
+  border: 1px solid rgba(226, 232, 240, 0.3);
+  border-radius: 8px;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+  width: 480px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.stepNumber {
+  font-weight: 700;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  min-width: 28px;
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Animations */
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.96) rotateX(10deg);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotateX(0deg);
+  }
+}
+
+@keyframes accordionExpand {
+  from {
+    opacity: 0;
+    transform: scaleY(0.95);
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+    max-height: 1000px;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .container {
+    width: 95vw;
+    height: 85vh;
+    margin: 0;
+    border-radius: 16px;
+  }
+
+  .header {
+    padding: 24px 24px 20px;
+  }
+
+  .headerTitle {
+    font-size: 1.5rem;
+  }
+
+  .accordion {
+    padding: 8px 24px 24px;
+  }
+
+  .accordionTitle {
+    padding: 20px 24px;
+    font-size: 1rem;
+  }
+
+  .accordionContent {
+    padding: 0 24px 24px;
+  }
+
+  .stepItem {
+    padding: 14px 16px;
+    gap: 14px;
+  }
+
+  .stepImageContainer {
+    margin-top: 8px;
+  }
+
+  .stepImage {
+    width: 100%;
+    max-width: 400px;
+    height: 220px;
+  }
+
+  .stepImageCaption {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .stepImage {
+    width: 100%;
+    max-width: 320px;
+    height: 180px;
+  }
+
+  .stepImageCaption {
+    width: 100%;
+    max-width: 320px;
+  }
+}

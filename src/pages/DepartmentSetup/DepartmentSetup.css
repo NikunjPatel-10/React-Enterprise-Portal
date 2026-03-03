@@ -1,0 +1,191 @@
+.canvas-container {
+    flex: 1;
+    height: calc(100vh - 110px);
+border-radius: 12px;
+    background: white;
+    max-height: 70vh;
+  margin-top: 8px;
+}
+
+.canvas-wrapper {
+max-width: 1920px;
+  margin: 0 auto;
+  overflow: hidden;
+  padding: 24px;
+
+
+}
+.no-data-node{
+  font-size: 24px;
+  color: var(--text-color);
+  font-weight: 600;
+  padding: 24px;
+
+}
+.header {
+display: flex;
+flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+border-radius: 8px;
+gap: 8px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header-title-container {
+  display: flex;
+  align-items: top;
+  gap: 10px;
+}
+.header-title-container .header-subtitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.header-title-container .header-title{
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+
+.header-title-container img{
+  width: 24px;
+  height: 24px;
+  position: relative;
+  top:5px;
+}
+
+
+.header-actions {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+
+}
+.filter-btn{
+  align-self: center;
+}
+
+.search-filter-container{
+  display: flex;
+  align-items: self-start;
+  gap: 10px;
+}
+
+.header-actions-right{
+  display: flex;
+  align-items: self-start;
+  gap: 8px;
+}
+
+.add-node-link{
+
+ color: var(--primary-color);
+   font-size: 14px;
+  width: 100%;
+  justify-content: start;
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  text-wrap: nowrap;
+  text-decoration: none;
+}
+.reorganize-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(10px);
+}
+
+.reorganize-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* .dropdown {
+  position: relative;
+  display: inline-block;
+} */
+
+.add-new-btn {
+  background: #fff;
+  color: #4a90e2;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.popover-menu-content{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  border-radius: 4px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content button {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+}
+
+.dropdown-content button:hover {
+  background-color: #ddd;
+}
+
+.react-flow__node {
+  transition: filter 0.3s ease, border 0.3s ease;
+}
+
+.react-flow__edge-path {
+  transition: filter 0.3s ease;
+}
+
+.react-flow__node.highlighted {
+  border: 3px solid #7859ED;
+  background-color: #f0f0ff; /* Optional: light highlight background */
+}
+
+.react-flow__node.blurred {
+  filter: blur(2px);
+  opacity: 0.6;
+}
+
+.react-flow__edge-path.blurred {
+  filter: blur(2px);
+  opacity: 0.6;
+}
+

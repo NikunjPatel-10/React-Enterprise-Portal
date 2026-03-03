@@ -1,0 +1,94 @@
+.charts-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 31px;
+  padding: 12px 24px;
+  width: 100%;
+  border-radius: 8px;
+  box-sizing: border-box;
+  border: 1px solid var(--white);
+  /* width: 920px; */
+  height: 419px;
+  background-color: var(--offWhite);
+}
+
+.chart-divider {
+  width: 1px;
+  min-width: 1px;
+  height: 371px;
+  background-color: var(--divider);
+  align-self: center;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  gap: 25px 15px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  margin-right: 5px;
+}
+
+.legend-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+/* Bar Chart Styles */
+.bar-chart-container {
+  height: 250px;
+  position: relative;
+}
+
+.donut-container {
+  display: flex;
+  padding: 4px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 282px;
+  box-sizing: border-box;
+}
+
+.leads-container {
+  display: flex;
+  padding: 4px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  width: 527px;
+  box-sizing: border-box;
+}
+
+.chart-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 24px;
+}
+
+.chart-info > h2 {
+  color: var(--text-color);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+
+@media screen and (min-width: 1480px) {
+ .donut-container{
+  width: 100%;
+ }
+}

@@ -1,0 +1,140 @@
+.pricing-container {
+    margin: 0 auto;
+    background-color: var(--offWhite);
+    border: 2px solid var(--white);
+    border-radius: 8px;
+    margin-top: 16px;
+  }
+  
+  .pricing-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .pricing-table {
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 16px 12px;
+
+  }
+  
+  .pricing-features-column {
+    flex: 1;
+  }
+  
+  .pricing-column {
+    flex: 1;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    border-radius: 8px;
+  }
+  
+  .pricing-column:hover {
+    background: #fafafa;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .pricing-column.selected {
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  
+  }
+  
+  
+  .pricing-header {
+    padding: 16px 20px;
+    position: relative;
+  }
+  
+
+  .pricing-column.selected .pricing-header {
+    background: var(--light-blue);
+
+  }
+
+  .pricing-column:hover .pricing-header,
+  .pricing-column.selected .pricing-header {
+    background: var(--light-blue);
+  }
+
+  .recommended-badge {
+
+    background: #EDF9FF;
+    color: var(--dark-blue);
+    font-size: 12px;
+    padding: 6px 8px;
+    border-radius: 4px;
+  }
+  
+  .plan-title {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-lighter);
+    margin-bottom: 10px;
+    height: 26px;
+    box-sizing: border-box;
+  }
+
+.pricing-column:hover .plan-title,.pricing-column.selected .plan-title {
+    color: var(--dark-blue);
+  }
+  
+  .plan-price {
+    font-size: 20px;
+    font-weight: 600;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 5px;
+  }
+
+  .pricing-column:hover .plan-price,
+  .pricing-column.selected .plan-price {
+    color: var(--dark-blue);
+  }
+
+  
+  .plan-subtext {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-color)
+  }
+  
+  .feature-row {
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  .feature-row.header-cell{
+display: flex;
+align-items: center;
+height: 120px;
+box-sizing: border-box;
+  }
+  
+  .feature-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-lighter);
+  }
+  .feature-name.header-cell{
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-color);
+  }
+  
+  .feature-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-color);
+  }

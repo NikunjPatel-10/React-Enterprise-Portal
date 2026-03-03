@@ -1,0 +1,44 @@
+.tableSection {
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dataTable tr:not(:last-child) {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dataTable th {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-lighter);
+  background-color: var(--table-header-color);
+  border: none;
+  min-width: 80px;
+  padding: 16px 10px;
+  text-align: left;
+}
+
+.dataTable th:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  min-width: 30px;
+}
+
+.dataTable th:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  min-width: 150px;
+}
+
+.checkboxColumn {
+  min-width: 50px;
+  padding: 16px 10px;
+  text-align: center;
+  text-wrap: nowrap;
+}

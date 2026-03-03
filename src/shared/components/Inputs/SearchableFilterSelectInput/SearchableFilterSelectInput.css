@@ -1,0 +1,125 @@
+.select-input-wrapper {
+  position: relative;
+  width: 100%;
+  /* Remove z-index from here - it was causing the issue */
+}
+
+.select-input-label {
+  height: 20px;
+      font-size: 14px;
+    color: var(--label-color);
+    font-weight: 400;
+}
+
+.select-required {
+  color: red;
+}
+
+.select-filter-input-container {
+  position: relative;
+  /* padding: 10px 12px; */
+  /* border-radius: 6px; */
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 40px;
+  height: 48px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+  z-index: 1; /* Add this to ensure the container stays above the dropdown when not open */
+}
+.select-input-container.error{
+  border-bottom: 2px solid var(--danger-color);
+}
+
+
+.select-input-container.disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  color: #aaa;
+}
+
+.select-input-value {
+  color: var(--input-color);
+  font-weight: 400;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.searchable-select-dropdown-icon {
+  width: 24px;
+  height: 24px;
+  margin-left: 10px;
+}
+
+.select-dropdown {
+  display: flex;
+    flex-direction: column;
+    /* gap:3px; */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 4px;
+    margin-top: 0px  !important;
+    z-index: 1000;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.select-search-input {
+  width: 100%;
+  font-size: 16px;
+border:none;
+outline: none;
+color: var(--input-color);
+}
+.select-search-input.inactive {
+  cursor: pointer;
+}
+
+.select-search-input.active {
+  background: white;
+  cursor: text;
+}
+
+
+.select-option {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.select-option:hover {
+  background-color: #f0f0f0;
+}
+
+.select-option.selected {
+  background-color: #e0f2ff;
+  font-weight: 600;
+}
+
+.select-input-error {
+  color: var(--danger-color);
+  font-size: 12px;
+}
+
+/* default (down) */
+.select-dropdown.dropdown-down {
+  top: 100%;
+  margin-top: 4px;
+}
+
+/* open upwards */
+.select-dropdown.dropdown-up {
+  bottom: 100%;
+  margin-bottom: 4px;
+  top: auto; /* override */
+}

@@ -1,0 +1,137 @@
+/* Shared section wrapper */
+.userProfileFormSection {
+  margin-bottom: 12px;
+  padding: 8px 24px;
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 8px;
+}
+
+/* Main layout container */
+.newPrimaryDetails {
+  gap: 12px;
+  align-items: start;
+  justify-items: start;
+  row-gap: 1px;
+}
+
+/* Right-side flex container for customer card + addresses */
+.newPrimaryDetailsRight {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: space-between;
+  height: 100%;
+  width: 100%;
+  gap: 8px;
+}
+
+/* Customer card */
+.newCustomerCard {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Avatar image */
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  object-fit: cover;
+}
+
+/* Customer text wrapper */
+.newCustomerText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Name + Change button row */
+.customerNameWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+}
+
+/* Customer name */
+.customerName {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--text-color);
+}
+
+/* Change customer button */
+.changeCustomerBtn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: var(--primary-color);
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+/* Meta info container */
+.customerMeta {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-color);
+  line-height: 1.4;
+}
+
+/* Info items wrapper */
+.customerInfo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Individual info item */
+.infoItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+/* Highlighted value (e.g., GSTIN number) */
+.infoItemHighlightValue {
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+/* Small icons in info items */
+.infoItem img {
+  width: 14px;
+  height: 14px;
+}
+
+/* Placeholder text when no customer selected */
+.placeholder {
+  color: #999;
+}
+
+/* Vertical divider between sections */
+.verticalDivider {
+  border-left: 1px solid var(--border-color);
+  height: -webkit-fill-available;
+  width: 2px;
+  min-width: 2px;
+  align-self: stretch;
+}
+
+/* Error message styling */
+.error {
+  color: var(--danger-color) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-top: 0 !important;
+}

@@ -1,0 +1,127 @@
+
+
+.popup {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  width: 100%;
+  max-width: 448px;
+  /* margin: 16px; */
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formGroup label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin: 16px 0 0 0;
+}
+
+.inputWithUnit {
+  display: flex;
+}
+
+.inputWithUnit input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  font-size: 16px;
+  color: #111827;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.inputWithUnit input:focus {
+  outline: 1px solid var(--primary-color);
+  outline-offset: -2px;
+  border-color: transparent;
+}
+
+.inputWithUnit input::placeholder {
+  color: #9ca3af;
+}
+
+.inputWithUnit span {
+  padding: 12px 16px;
+  background-color: var(--primary-color);
+  border: 1px solid #d1d5db;
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+}
+
+.regularInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #111827;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.regularInput:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: -2px;
+  border-color: transparent;
+}
+
+.regularInput::placeholder {
+  color: #9ca3af;
+}
+
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.saveButton {
+  width: 100%;
+  background-color: #9ca3af;
+  color: white;
+  font-weight: 500;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 8px;
+}
+
+.saveButton:hover {
+  background-color: #6b7280;
+}

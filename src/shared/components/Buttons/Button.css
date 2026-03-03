@@ -1,0 +1,134 @@
+.button {
+  position: relative;
+    border-radius: 4px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    outline: none;
+    border: none;
+    text-wrap: nowrap;
+      display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 48px;
+  box-sizing: border-box;
+  
+  }
+  
+.button.focused {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+
+
+  /* Primary Button */
+  .button-primary {
+    --color-default: var(--primary-color);
+    --color-hover: var(--primary-color);
+    --color-pressed: #593EAF;
+    --color-disabled: var(--primary-light);
+    --color-disabled-text: var(--white);
+    --color-text: var(--white);
+    background-color: var(--color-default);
+    color: var(--color-text);
+  }
+  
+  .button-primary.hover {
+   background-color: var(--color-pressed); 
+    box-shadow: 0px 12px 24px 0px rgba(120, 89, 237, 0.1);
+  }
+  
+  .button-primary.pressed {
+    background-color: var(--color-pressed);
+    transform: scale(0.98);
+  }
+  
+  .button-primary.disabled {
+    background-color: var(--color-disabled);
+    color: var(--color-disabled-text);
+    cursor: not-allowed;
+    transform: scale(1);
+    box-shadow: none;
+  }
+  
+
+
+
+
+
+  /* Secondary Button */
+  .button-secondary {
+    --color-default: var(--white);
+    --color-hover:  var(--white);
+    --color-pressed: var(--white);
+    --color-disabled:  var(--white);
+    --color-disabled-text: #C4B2FB;
+    --color-text: var(--primary-color);
+    --color-text-pressed: #593EAF;
+    --color-border: var(--primary-color);
+    --color-disabled-text: var(--primary-light);
+    --color-disabled-border: var(--primary-light);
+    
+    background-color: var(--color-default);
+    color: var(--color-text);
+    border: 2px solid var(--color-border)!important;
+    box-sizing: border-box;
+  }
+  
+  .button-secondary.hover {
+    box-shadow: 0px 12px 24px 0px rgba(120, 89, 237, 0.1);
+  }
+  
+  .button-secondary.pressed {
+    background-color: var(--color-pressed);
+    color: var(--color-text-pressed);
+    border: 1.5px solid #593EAF;
+    transform: scale(0.98);
+  }
+  
+  .button-secondary.disabled {
+    background-color: var(--color-disabled);
+    color: var(--color-disabled-text);
+    border: 2px solid var(--color-disabled-border);
+    cursor: not-allowed;
+  }
+  
+
+
+
+
+
+  /* Tertiary Button */
+  .button-tertiary {
+    --color-default: transparent;
+    --color-hover: #F6F4FF;
+    --color-disabled: transparent;
+    --color-disabled-text: var(--primary-light);
+    --color-text: #6A5ACD;
+    padding: 4px;
+    
+    background-color: var(--color-default);
+    color: var(--color-text);
+  }
+  
+  .button-tertiary.hover {
+    background-color: var(--color-hover);
+  }
+  
+  .button-tertiary.pressed {
+    background-color: var(--primary-color);
+    color: var(--white);
+    transform: scale(0.98);
+  }
+  
+  .button-tertiary.disabled {
+    background-color: var(--color-default);
+    color: var(--color-disabled-text);
+    cursor: not-allowed;
+    transform: scale(1);
+  }
+

@@ -1,0 +1,20 @@
+
+.tcs-list {
+  position: relative;
+    padding: 0 24px;
+
+}
+
+.add-tcs-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  justify-content: end;
+  margin: 16px 0;
+  padding: 0 24px;
+}
+
+
+
+
+

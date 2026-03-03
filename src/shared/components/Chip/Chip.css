@@ -1,0 +1,64 @@
+.custom-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: default;
+    user-select: none;
+    transition: all 0.2s ease;
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+  
+  /* Variants */
+  .custom-chip.filled {
+    background-color: #e0f2ff;
+    color: #0369a1;
+  }
+  
+  .custom-chip.outlined {
+    border: 1px solid #b0d9ff;
+    color: #0369a1;
+    background-color: transparent;
+  }
+  
+  /* Sizes */
+  .custom-chip.small {
+    font-size: 12px;
+    padding: 2px 8px;
+  }
+  
+  .custom-chip.medium {
+    font-size: 13px;
+    padding: 4px 10px;
+  }
+  
+  /* Delete button */
+  .chip-delete {
+    border: none;
+    background: transparent;
+    color: inherit;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  .chip-delete:hover {
+    opacity: 0.7;
+  }
+  
+  /* Disabled state */
+  .custom-chip.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  .custom-chip.disabled .chip-delete {
+    cursor: not-allowed;
+  }
+  

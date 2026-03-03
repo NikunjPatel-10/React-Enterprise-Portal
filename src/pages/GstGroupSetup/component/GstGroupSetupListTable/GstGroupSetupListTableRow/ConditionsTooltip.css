@@ -1,0 +1,53 @@
+.infoIconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.infoIcon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+  margin-right: 40px;
+  transition: opacity 0.2s ease;
+}
+
+.infoIcon:hover {
+  opacity: 1;
+}
+
+.conditionsTooltip {
+  min-width: 400px;
+  max-width: 600px;
+  /*padding: 8px;*/
+}
+
+.conditionsTooltip h4 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.conditionsTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.conditionsTable th,
+.conditionsTable td {
+  padding: 6px 8px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.conditionsTable th {
+  font-weight: 600;
+  background-color: #f9f9f9;
+}
+
+.conditionsTable tr:last-child td {
+  border-bottom: none;
+}

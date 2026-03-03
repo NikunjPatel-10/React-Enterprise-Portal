@@ -1,0 +1,86 @@
+
+
+.field-wrapper{
+  display: flex;
+  flex-direction: column;
+  gap:4px;
+}
+
+.field-label{
+    
+    font-weight: 500;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    /* padding-top: 7px; */
+
+}
+
+
+.field-label-readonly {
+  font-size: 14px;
+  font-weight: 400;
+  color: #999999;
+}
+
+.field-label-readonly.with-error {
+  padding-top: 10px;
+}
+
+.field-label-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+
+}
+
+.field-label-text {
+  padding-right: 5px;
+  white-space: nowrap;
+}
+
+.required-indicator {
+  color: var(--danger-color);
+  margin-left: 2px;
+}
+
+.info-icon-style {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+/* .field-control {
+  margin-top: 4px;
+} */
+
+.field-help-text {
+  font-size: 11px;
+  color: var(--muted-text-color);
+  margin-top: 4px;
+}
+
+.field-label-book-setting-text {
+    
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 121%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: var(--text-lighter);
+}
+
+.field-value-book-setting-text {
+    
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: var(--text-color);
+}

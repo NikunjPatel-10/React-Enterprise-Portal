@@ -1,0 +1,159 @@
+.container {
+    /* width: 260px; */
+    background: var(--offWhite);
+    border-right: 1px solid var(--white);
+    padding: 20px;
+    padding-bottom: 90px;
+    overflow-y: auto;
+}
+
+
+
+.section {
+    margin-bottom: 24px;
+}
+
+.sectionTitle {
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.flowConfig {
+    background: #fff;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.formField {
+    margin-bottom: 20px;
+}
+
+.label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--label-color);
+    margin-bottom: 4px;
+}
+
+.resourceInput {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+}
+
+.editButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #6b7280;
+}
+
+.searchContainer {
+    margin-bottom: 16px;
+}
+
+.searchWrapper {
+    position: relative;
+}
+
+.searchBar {
+    width: 100%;
+}
+
+/* Actions Container */
+.actionsContainer {
+    margin-top: 16px;
+}
+
+.actionCategory {
+    margin-bottom: 24px;
+}
+
+.categoryTitle {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #374151;
+}
+
+.actionGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.actionButton {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    color: #374151;
+    transition: all 0.2s ease;
+    min-width: fit-content;
+    /* flex: 1 1 calc(50% - 4px); */
+    justify-content: flex-start;
+}
+
+.actionButton:hover {
+    background: #f9fafb;
+    border-color: #d1d5db;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.actionButton:active {
+    transform: translateY(0);
+    background: #f3f4f6;
+}
+
+.actionIcon {
+    font-size: 10px;
+    color: #6b7280;
+    transform: rotate(0deg);
+    transition: transform 0.2s ease;
+}
+
+.actionButton:hover .actionIcon {
+    transform: rotate(90deg);
+}
+
+
+
+/* Legacy styles for backward compatibility */
+.nodeOptions {
+    margin-top: 16px;
+}
+
+.nodeOptionsTitle {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.nodeOption {
+    padding: 8px;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    cursor: move;
+    font-size: 12px;
+    text-align: center;
+}
+
+.nodeOption:hover {
+    background: #e2e8f0;
+}

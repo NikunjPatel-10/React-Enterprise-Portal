@@ -1,0 +1,54 @@
+.document-view-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 684px;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: absolute;
+    top: 35%;
+    left: 30%;
+  }
+  
+
+  .document-view-header {
+    padding: 12px 16px;
+    background-color: rgba(189, 225, 248, 0.3);
+    border-bottom: 1px solid #e9ecef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .document-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #495057;
+  }
+  
+  .document-close-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    position: relative;
+    z-index: 30;
+  }
+  
+  .document-close-button img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .document-content {
+    flex: 1;
+    padding: 16px;
+    overflow: auto;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }

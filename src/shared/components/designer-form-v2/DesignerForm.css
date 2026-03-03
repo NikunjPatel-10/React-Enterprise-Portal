@@ -1,0 +1,126 @@
+/* Styles for the Designer Form */
+
+
+.designer-dynamic-form {
+     padding: 15px;
+    padding-top: 8px;
+    border-radius: 8px;
+    max-width: 1920px;
+    margin: 0 auto;
+    /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); */
+}
+
+/* Section header styles */
+.section-header {
+  display: flex;
+  justify-content:space-between;
+  /* margin-bottom: 16px; */
+}
+
+.section-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.section-buttons h3 {
+  font-weight: 600;
+    font-size: 24px;
+    color: var(--text-color);
+    line-height: 100%;
+}
+
+.section-action-wrapper {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Repeating section styles */
+.repeating-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.repeating-section-header h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.repeating-section-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.add-field-button, .delete-section-button, .edit-section-button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-field-button:hover, .edit-section-button:hover {
+  background-color: #e0e0e0;
+}
+
+.edit-section-button {
+  background-color: #f0f8ff;
+  border-color: #b8d8ff;
+  color: #0066cc;
+}
+
+.edit-section-button:hover {
+  background-color: #e6f2ff;
+}
+
+.delete-section-button {
+  background-color: #fff0f0;
+  border-color: #ffcccc;
+  color: #d32f2f;
+}
+
+.delete-section-button:hover {
+  background-color: #ffe0e0;
+}
+
+.add-field-button img, .delete-section-button img {
+  width: 16px;
+  height: 16px;
+}
+
+.repeating-section-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.repeating-section-field {
+  padding: 8px;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+
+.empty-repeating-section {
+  padding: 16px;
+  text-align: center;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  color: #666;
+}
+
+.empty-repeating-section p {
+  margin: 0;
+  font-size: 14px;
+}

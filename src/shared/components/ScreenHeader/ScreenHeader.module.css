@@ -1,0 +1,137 @@
+.screenHeader {
+  background: white;
+  border: 1px solid var(--white, #ffffff);
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin: 0 0;
+  max-width: 1850px;
+  position: relative;
+}
+.headerWrapper{
+    display: flex;
+    align-items: center;
+    gap:8px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    margin-right: 8px;
+    object-fit: cover;
+    /*background-color: var(--text-lighter);*/
+    /*object-fit: cover;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--white, #FFFFFF);
+}
+.headerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.headerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statusInfo{
+    display: flex;
+    align-self:center;
+}
+.contactInfo{
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+}
+.screenName {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.itemInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.itemName {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.itemCode {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-lighter, #666666);
+}
+
+.editButtonWrapper {
+  display: flex;
+  align-items: end;
+}
+
+/* ─────── Unsaved Changes Badge ─────── */
+.unsavedBadge {
+  position: absolute;
+  top: -10px;
+  right: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffedd5;
+  color: #D97706;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-right: 8px;
+  white-space: nowrap;
+  border: 1px solid #FED7AA;
+}
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+  /* .headerContent {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  } */
+  
+  .editButtonWrapper {
+    align-self: stretch;
+  }
+  
+  .screenName {
+    font-size: 20px;
+  }
+  
+  .itemName {
+    font-size: 16px;
+  }
+  
+  .itemCode {
+    font-size: 14px;
+  }
+}
+
+
+@media  screen and (min-width: 1960px) {
+  .screenHeader {
+    margin: 0 auto;
+  }
+}

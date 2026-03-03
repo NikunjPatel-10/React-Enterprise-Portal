@@ -1,0 +1,118 @@
+.popup-form-container {
+  z-index: 50;
+    width: 683px;
+    height: 302px;
+    box-sizing: border-box;
+    background: var(--popup-form-bg);
+    border-radius: 8px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+  }
+  
+  .popup-form-header {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+z-index: 30;
+  }
+  
+  .popup-form-header > h3{
+       font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+ color: var(--text-color);
+  }
+  
+  .close-button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #888;
+  }
+
+  .close-button > img {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .popup-form-footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .char-count {
+    font-size: 12px;
+    color: #888;
+  }
+  
+  .button-group {
+    display: flex;
+    gap: 12px;
+    z-index: 30;
+  }
+  
+  .cancel-button {
+    background: transparent;
+    border: none;
+    font-weight: 500;
+    padding: 4px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  
+  .submit-button {
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 24px;
+    color: white;
+    cursor: pointer;
+  }
+  
+
+
+  .popup-elipsis{
+    position: absolute;
+    top: -1%;
+    left: -40%;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+    width: 615px;
+    height: 250px;
+    background-color: rgba(200, 232, 253, 1);
+    /* background-color: black; */
+    filter: blur(100px);
+    opacity: 0.4;
+    z-index: 0;
+  }
+
+
+  
+  .popup-elipsis.footer{
+    position: absolute;
+    top: 60%;
+    left: 40%;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+    width: 615px;
+    height: 250px;
+    background-color: rgba(200, 232, 253, 1);
+    /* background-color: black; */
+    filter: blur(100px);
+    opacity: 0.4;
+    z-index: 00;
+  }
+
+
+  

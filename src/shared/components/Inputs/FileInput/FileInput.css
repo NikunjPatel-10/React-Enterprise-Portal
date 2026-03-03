@@ -1,0 +1,67 @@
+.file-input-contain-wrapper {
+    color: var(--danger-color) !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+
+.file-input-wrapper {
+    height: 100px;
+    width: 100px;
+    border-radius: 8px;
+    background-color: #C8E8FD;
+    position: relative;
+    cursor: pointer;
+    margin-bottom: 4px;
+   
+
+}
+
+.image-wrapper {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.documets-image {
+    width: 50px;
+    height: 50px;
+    /*display: flex;*/
+    align-items: center;
+    gap: 10px;
+    color: var(--text-lighter);
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+
+
+.upload-label {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    top: -5%;
+    right: -8%;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+.hidden-input {
+    display: none;
+}
+
+.text-input-error {
+    margin-top: 0 !important;
+}

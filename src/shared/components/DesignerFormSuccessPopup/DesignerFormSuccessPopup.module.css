@@ -1,0 +1,118 @@
+.designation-success-popup-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--offWhite);
+  border: 1px solid var(--white);
+  border-radius: 8px;
+  max-width: 580px;
+  width: 90%;
+  z-index: 2001; /* Ensure it’s above the overlay */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  position: relative;
+  overflow: hidden;
+}
+
+.designation-success-popup-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #6b7280;
+  cursor: pointer;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.designation-success-popup-close:hover {
+  scale: 1.2;
+  transition: all 0.3s ease-in-out;
+}
+
+.designation-success-popup-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+  z-index: 30;
+}
+
+.designation-success-popup-icon {
+  flex-shrink: 0;
+}
+
+.designation-success-popup-img {
+  width: 86px;
+  height: 86px;
+}
+
+.designation-success-popup-text {
+  flex-grow: 1;
+}
+
+.designation-success-popup-title {
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+}
+
+.designation-success-popup-message {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 400px;
+}
+
+.designation-success-popup-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  z-index: 30;
+}
+
+.designation-success-popup-background-blur {
+  position: absolute;
+  top: -8%;
+  left: -25%;
+  border-radius: 50%;
+  transform: rotate(-34deg);
+  width: 615px;
+  height: 280px;
+  background-color: rgba(236, 255, 241, 1);
+  filter: blur(100px);
+  z-index: 20;
+}
+
+@media (max-width: 480px) {
+  .designation-success-popup-container {
+    padding: 24px 20px;
+    gap: 24px;
+  }
+  
+  .designation-success-popup-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .designation-success-popup-title {
+    font-size: 20px;
+  }
+  
+  .designation-success-popup-message {
+    font-size: 14px;
+  }
+}

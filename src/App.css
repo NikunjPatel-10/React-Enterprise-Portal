@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    margin: 0;
+    padding: 0; 
+    }
+
+body{
+  /* overflow: hidden!important; */
+    background-color: #EDF9FF;
+    
+    margin: 0;
+    /* overflow: hidden; */
+    /* overflow-y: scroll; */
+    /* overflow-x: hidden; */
+    /* caret-color:var(--primary-color); */
+    /* padding-bottom: 60px; */
+  overflow-x: hidden!important;
+  font-family: FigTree;
+}
+.formSectionAnchor{
+  position: relative;
+}
+
+
+
+
+
+  
+  
+  button{
+    appearance: none;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  textarea{
+    border:none;
+    font-family:FigTree ; 
+  }
+
+
+
+
+
+
+  /* React Flow */
+/* 
+.react-flow__handle-right,
+.react-flow__handle-left{
+  display: none!important;
+
+} */
+

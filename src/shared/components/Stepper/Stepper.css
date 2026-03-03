@@ -1,0 +1,99 @@
+.stepper {
+  width: 100%;
+    display: flex;
+    flex-direction: row;
+    /* gap: 16px; */
+  }
+  
+  .step-container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: flex-start;
+    cursor: pointer;
+    gap: 8px;
+    flex:1;
+  }
+
+  .step-container > div {
+    display: flex;
+    flex-direction: row ;
+    align-items: center;
+    justify-content: start;
+    /* gap: 8px; */
+    justify-content: center;
+  }
+  
+  .step-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .step-icon.default {
+    background-color: var(--default-stepper);
+    color: var(--default-stepper-text);
+  }
+  
+  .step-icon.active {
+    background-color: var(--active-stepper);
+    color: var(--active-stepper-text);
+  }
+  
+  .step-icon.StepperCompleted {
+    background-color: var(--completed-stepper);
+    color: var(--StepperCompleted-stepper);
+  }
+  
+  .step-icon.StepperCompleted img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .step-line {
+    height: 2px;
+    /* width: 270px; */
+    width: 100%;
+    /* width: 271px; */
+    margin: 6px 0;
+  }
+  
+  .step-line.default {
+    background-color: var(--default-stepper-line);
+  }
+  
+  .step-line.active {
+    background-color: var(--active-stepper);
+    border-top: 2px dashed var(--active-stepper);
+    height: 0;
+    background: none;
+  }
+  
+  .step-line.StepperCompleted {
+    background-color: var(--completed-stepper);
+  }
+  
+  .step-label {
+    font-size: 14px;
+  }
+  
+  .step-label.default {
+    color: var(--text-lighter);
+    font-weight: 400;
+  }
+  
+  .step-label.active {
+    color: var(--text-color);
+    font-weight: 600;
+  }
+  
+  .step-label.StepperCompleted {
+    color: var(--completed-stepper-text);
+    font-weight: 600;
+  }
+  

@@ -1,0 +1,115 @@
+.productSetupNode {
+  width: 250px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  position: relative;
+ 
+}
+
+.nodeDetailButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+.nodeMain {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nodeTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.nodeSubtitle {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.nodeStockEffect {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Product card styles */
+.productCard {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: center;
+}
+
+.productDetailsCenter{
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    text-align: start;
+    gap: 12px;
+}
+
+.imageBox {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background-color: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.imagePlaceholder {
+  font-size: 20px;
+  color: #9ca3af;
+}
+
+
+
+.productTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+  margin-top: 4px;
+}
+
+.stockBadge {
+  background-color: #d1fae5;
+  color: #059669;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  margin: 8px 0;
+  max-width: max-content;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  width: 100%;
+  margin: 12px 0 8px 0;
+}
+
+.productFooter {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.productCodeLabel {
+  font-weight: 400;
+}
+
+.productCodeValue {
+  font-weight: 700;
+  color: #111827;
+}

@@ -1,0 +1,186 @@
+.tableSection {
+  min-height: 0;
+  max-height: calc(100vh - 450px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+.tableContainer {
+  position: relative;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dataTable tr:not(:last-child) {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dataTable th,
+.dataTable td {
+
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.dataTable th {
+  height: 54px;
+  box-sizing: border-box;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-lighter);
+  background-color: var(--table-header-color);
+  border: none;
+  min-width: 80px;
+}
+
+.dataTable th:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.dataTable th:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.dataTable tbody tr {
+  background-color: transparent;
+  z-index: 100;
+}
+
+.dataTable tbody tr.hovered {
+  background-color: white !important;
+  scale: 0.99;
+  position: relative;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+  z-index: 99;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.dataTable > thead {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.dashboardTableCell {
+  font-size: 14px;
+  font-weight: 400;
+  height: 54px;
+  position: relative;
+  box-sizing: border-box;
+  color: var(--text-light);
+  transition: font-weight 0.3s ease;
+}
+
+.dataTable tbody tr {
+  transition: none;
+}
+
+.hovered .dashboardTableCell {
+  font-weight: 600;
+  transition: font-weight 0.3s ease;
+}
+.updatedAtCenter {
+  display: flex;
+  align-items: center;
+}
+
+.menuOption {
+  position: absolute;
+  right: 0px;
+  display: none;
+  gap: 12px;
+  background-color: white;
+  padding: 0px 16px;
+  border-radius: 4px;
+  box-shadow: -5px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.dataTable tbody tr.hovered .menuOption {
+  display: flex;
+  position: absolute;
+  gap: 12px;
+  border-radius: 0px 4px 4px 0px;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+
+.menuButton {
+  appearance: none;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.tableMenuIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 30px;
+  box-sizing: border-box;
+}
+
+.tab {
+  padding: 0 12px 6px 12px;
+  margin-right: 20px;
+  color: var(--primary-light);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  position: relative;
+  height: 30px;
+  box-sizing: border-box;
+  text-wrap: nowrap;
+}
+
+.tab.active {
+  color: var(--primary-color);
+}
+
+.tabUnderline {
+  position: absolute;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 12px;
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.tabActions {
+  margin-left: auto;
+}
+
+.addButton {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.addButton:hover {
+  background-color: #6a48b0;
+}

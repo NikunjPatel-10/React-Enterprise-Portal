@@ -1,0 +1,23 @@
+.select-dropdown {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+  }
+  
+  .select-dropdown-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .dropdown-up {
+    top: -200px; 
+  }
+  
+  .dropdown-down {
+    top: 100%;
+  }
+  .select-input-container:focus-within{
+    border-bottom: 2px solid var(--primary-color)!important;
+  }

@@ -1,0 +1,56 @@
+.access-denied-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f9fafb;
+  padding: 20px;
+}
+
+.access-denied-content {
+  max-width: 500px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.access-denied-icon {
+  margin-bottom: 24px;
+}
+
+.access-denied-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.access-denied-message {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.access-denied-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .access-denied-content {
+    padding: 24px;
+  }
+  
+  .access-denied-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .access-denied-buttons button {
+    width: 100%;
+  }
+}

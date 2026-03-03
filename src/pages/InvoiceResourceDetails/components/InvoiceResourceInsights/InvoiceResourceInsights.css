@@ -1,0 +1,41 @@
+.invoice-details-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+    background: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.invoice-details-row {
+  width: 80%;
+  display: flex;
+  align-items: center;
+justify-content: space-between;
+  padding: 20px 28px;
+  gap: 32px;
+}
+
+.invoice-detail-block {
+  display: flex;
+  flex-direction: column;
+  /* flex: 1; */
+}
+
+.invoice-detail-label {
+  font-size: 14px;
+  color: var(--text-lighter);
+  margin-bottom: 4px;
+}
+
+.invoice-detail-value {
+  font-size: 16px;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.vertical-divider {
+  width: 1px;
+  height: 40px;
+  background-color: #e4eaf1;
+}

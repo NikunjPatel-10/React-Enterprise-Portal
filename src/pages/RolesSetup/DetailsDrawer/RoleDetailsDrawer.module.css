@@ -1,0 +1,340 @@
+.drawerOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.drawer {
+  width: 600px;
+  height: 100%;
+  background: #f8fafc;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+  transform: translateX(0);
+  animation: slideIn 0.3s ease-in-out;
+  position: relative;
+  overflow-y: auto;
+}
+
+.drawer::-webkit-scrollbar {
+  width: 4px;
+}
+
+.drawerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  background: white;
+}
+
+.drawerTitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #64748b;
+  padding: 4px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  color: #334155;
+}
+
+.drawerContent {
+  padding: 0;
+
+}
+
+.departmentInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: self-start;
+  /* width: 100%;s */
+  padding: 20px;
+  background-color: var(--primary-color);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.departmentInfo > div {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+  font-size: 14px;
+}
+.departmentInfo > div > div > span {
+  color: #e8eaec;
+  font-size: 16px;
+}
+
+.departmentName {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--white);
+  margin: 0 0 4px 0;
+}
+
+.designationCount {
+  font-size: 14px;
+  color: var(--white);
+  margin: 0;
+}
+
+.editButton{
+  display: flex;
+  align-items: self-end;
+  justify-content: center;
+  gap: 6px;
+  color: var(--white);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.section {
+  margin-bottom: 8px;
+  padding: 20px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 0 0 16px 0;
+  text-transform: none;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #374151;
+}
+.contacts{
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+.contactIcon {
+  font-size: 16px;
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.workingTimeSection {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 16px 24px;
+  margin: 16px 16px;
+}
+
+.workingTimeContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.timeRange {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.timeItem {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  gap: 8px;
+}
+
+.timeLabel {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.timeValue {
+  font-size: 14px;
+  color: #1e293b;
+  font-weight: 500;
+  padding: 8px 12px;
+  background: #f1f5f9;
+  border-radius: 6px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.timeSeparator {
+  flex: 1;
+  text-align: center;
+  color: #cbd5e1;
+  font-size: 12px;
+  margin: 0 8px;
+  margin-top: 18px;
+  height: 2px;
+
+  background: #e2e8f0;
+}
+
+.hoursInfo {
+  position: relative;
+  bottom: 45px;
+  text-align: center;
+  color: white;
+
+}
+
+.hoursValue {
+  font-size: 14px;
+  color: white;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 8px;
+    background-color: var(--primary-color);
+}
+
+.departmentDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  justify-content: start;
+  align-items: self-start;
+}
+
+.detailLabel {
+  font-size: 14px;
+  color: var(--text-lighter);
+  font-weight: 500;
+}
+
+.detailValue {
+  font-size: 14px;
+  color: var(--text-color);
+  font-weight: 400;
+}
+
+.responsibilities {
+  display: flex;
+  flex-direction: column;
+}
+
+.responsibilityText {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.subDepartments {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.subDepartmentItem {
+  font-size: 14px;
+  color: #374151;
+  padding-left: 0;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.detailLabel {
+  font-size: 14px;
+  color: var(--text-lighter);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.detailValue {
+  font-size: 14px;
+  color: var(--text-color);
+  font-weight: 400;
+  margin: 0;
+}
+
+.accessControlBlock {
+  display: flex;
+  flex-direction: column;
+}

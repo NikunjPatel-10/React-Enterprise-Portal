@@ -1,0 +1,148 @@
+.newTooltip-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  padding-left: 5px;
+  z-index: 9999;
+}
+
+.newTooltip-box {
+  visibility: hidden;
+  background-color: var(--white);
+  color: var(--text-light);
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  text-align: left;
+  position: absolute;
+  z-index: 9999;
+  width: max-content;
+  max-width: 300px;
+  /*max-width: 240px;*/
+  box-shadow: 0 25px 50px -1px rgba(0, 0, 0, 0.10);
+  filter: drop-shadow(0 -1px 1px rgba(0, 0, 0, 0.1));
+  white-space: normal;
+  text-wrap: wrap;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.newTooltip-wrapper:hover .newTooltip-box {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Positions */
+.newTooltip-box.top {
+  bottom: 120%;
+  left: 10%;
+  transform: translateX(-50%);
+}
+
+.newTooltip-box.bottom {
+  top: 120%;
+  left: 10%;
+  transform: translateX(-50%);
+}
+
+.newTooltip-box.bottom-left {
+  top: 120%;
+  right: 5%;
+  transform: translateX(-50%);
+}
+
+.newTooltip-box.bottom-center {
+  top: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.newTooltip-box.left {
+  right: 100%;
+  top: 2%;
+  transform: translateY(-50%);
+}
+
+.newTooltip-box.right {
+  left: 125%;
+  top: 0%;
+  transform: translateY(-50%);
+}
+
+
+
+/* Arrows */
+.newTooltip-arrow {
+  visibility: hidden;
+}
+
+.newTooltip-wrapper:hover .newTooltip-arrow {
+  visibility: visible;
+}
+
+.newTooltip-arrow {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  filter: drop-shadow(0 -1px 1px rgba(0, 0, 0, 0.1));
+}
+
+.newTooltip-arrow.top {
+  top: 100%;
+  left: 5%;
+  transform: translateX(-50%);
+  border-width: 5px 5px 0 5px;
+  border-color: white transparent transparent transparent;
+  filter: none;
+  position: relative;
+  z-index: 2000;
+}
+
+.newTooltip-arrow.bottom {
+  bottom: 100%;
+  left: 5%;
+  transform: translateX(-50%);
+  border-width: 0 5px 5px 5px;
+  border-color: transparent transparent white transparent;
+}
+
+.newTooltip-arrow.left {
+  left: 80%;
+  top: 20%;
+  transform: rotate(180deg) translateX(-10%);
+  border-width: 5px 5px 5px 0;
+  border-color: transparent white transparent transparent;
+}
+
+.newTooltip-arrow.right {
+  right: -25%;
+  top: 20%;
+  transform: rotate(180deg) translateX(-10%);
+  border-width: 5px 0 5px 5px;
+  border-color: transparent transparent transparent white;
+}
+
+.newTooltip-arrow.bottom-left {
+  bottom: 100%;
+  right: 0%;
+  transform: translateX(-50%);
+  border-width: 0 5px 5px 5px;
+  border-color: transparent transparent white transparent;
+
+}
+
+.newTooltip-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.newTooltip-list li {
+  margin-bottom: 4px;
+}

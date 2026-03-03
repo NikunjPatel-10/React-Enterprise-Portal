@@ -1,0 +1,236 @@
+/* Styles for the FormRenderer component */
+
+/* Repeating Section Styles */
+
+.vertical-form-content-new > form , .step-content > form {
+  /* margin-bottom:120px!important; */
+}
+.vertical-form-content-new-edit > form{
+margin-bottom:120px!important;
+}
+
+.repeating-section {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background-color: #f9f9f9;
+}
+
+.repeating-section-header {
+    margin-bottom: 16px;
+}
+
+.repeating-section-header h4 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.repeating-section-header p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.repeating-section-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.repeating-section-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.repeating-section-item-header h5 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.repeating-section-item-fields {
+    margin-bottom: 8px;
+}
+
+.repeating-section-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+
+/* Button Styles */
+.add-item-btn, .remove-item-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.add-item-btn {
+    color: white;
+    background-color: var(--primary-color);
+    font-weight: 500;
+    padding: 8px 12px;
+}
+
+
+.add-item-btn span {
+    margin-left: 8px;
+}
+
+
+.remove-item-btn:disabled {
+    color: #bdbdbd;
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+}
+.page-container-form{
+      max-width: 1920px;
+  margin: 0 auto;
+  padding: 0px 24px;
+  overflow: hidden; /* Prevent page scrolling */
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+.hideScrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.main-vertical-form-container {
+      display: flex;
+  gap: 10px;
+  height: 100%; /* Take full height of parent */
+  flex: 1; /* Take remaining space */
+  overflow: hidden; /* Prevent container scrolling */
+  z-index: 10;
+}
+
+.sidebar-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+.vertical-sidebar-new{
+    width: 344px;
+  min-width: 344px;
+  flex-shrink: 0; /* Prevent sidebar from shrinking */
+  box-sizing: border-box;
+  border-radius: 8px;
+  height: fit-content; /* Take full height of parent */
+  overflow: hidden;
+}
+
+.vertical-form-content-new{
+      flex: 1;
+  overflow-y: auto; /* Enable scrolling for content */
+  padding-right: 0; /* Add some right padding for scrollbar */
+  height: calc(100vh - 209px);
+}
+
+.vertical-form-content-new  > form {
+  margin-bottom: 98px;
+}
+.vertical-form-content-new-review{
+    height: calc(100vh - 245px)!important;
+}
+
+.vertical-form-content-new-edit{
+ height: calc(100vh - 310px);
+}
+
+.vertical-form-sidebar-text{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.vertical-form-divider{
+    width: 100% !important;
+}
+
+
+.vertical-sidebar-item{
+   background-color: rgba(255, 255, 255, 0.6);
+}
+
+.vertical-sidebar-item:not(.active) .sidebar-icon {
+    filter: grayscale(100%);
+}
+
+
+
+
+
+
+@media screen and (max-width: 1024px) {
+  .body-hidden{
+  overflow: scroll;
+}
+  .page-container-form{
+    height: auto;
+  }
+  .main-vertical-form-container {
+    flex-direction: column;
+  }
+
+  .vertical-form-content-new {
+    padding-bottom: 20px;
+    height: auto;
+  }
+
+  .vertical-sidebar-new {
+    width: 100%;
+    min-width: 100%;
+    margin-bottom: 16px;
+  }
+  .vertical-form-content-new  > form {
+    width: 100%;
+  }
+
+
+  .pageContainer {
+    padding: 16px;
+    height: auto;
+    overflow: auto;
+  }
+}
+
+
+@media screen and (min-width:1024px) {
+  .body-hidden{
+  overflow: hidden;
+}
+  .vertical-sidebar-new{
+  height: calc(100vh - 33vh);
+  overflow-y: auto;
+}
+
+.vertical-sidebar-new.edit {
+height: calc(100vh - 44vh);
+overflow-y: auto;
+}
+
+}
+
+
+@media screen and (min-width: 2000px) {
+  .vertical-form-content-new{
+height: calc(100vh - 209px);
+  }
+  
+}

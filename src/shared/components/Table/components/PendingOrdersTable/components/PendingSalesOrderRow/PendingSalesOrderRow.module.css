@@ -1,0 +1,45 @@
+.dataTable tbody tr {
+  background-color: transparent;
+  z-index: 100;
+  transition: none;
+   cursor:pointer
+}
+
+.hovered {
+  background-color: white !important;
+  scale: 0.99;
+  position: relative;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+  z-index: 99;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.dashboardTableCell {
+  font-size: 14px;
+  font-weight: 400;
+  height: 53px;
+  position: relative;
+  box-sizing: border-box;
+  color: var(--text-light);
+  transition: font-weight 0.3s ease;
+  padding: 16px 10px;
+  text-align: left;
+}
+.checkboxContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:3px;
+    height: 100%;
+}
+
+.hovered .dashboardTableCell {
+  font-weight: 600;
+  transition: font-weight 0.3s ease;
+}
+
+.expanded {
+  background-color: var(--white);
+}

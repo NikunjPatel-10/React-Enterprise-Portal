@@ -1,0 +1,39 @@
+.add-document-form {
+    width: 448px;
+    min-height: 430px;
+    padding: 16px;
+    box-sizing: border-box;
+    background: var(--offWhite);
+    border: 1px solid var(--white);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+.add-document-form.edit-mode {
+    border: 1px solid var(--primary-color);
+}
+
+
+  .form-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-color);
+  }
+  
+
+
+  .footer {
+    display: flex;
+    justify-content:end;
+    align-items: center;
+    margin-top: 8px;
+  }
+  
+  
+.save-button {
+    align-self: flex-end;
+}
+  
+ 

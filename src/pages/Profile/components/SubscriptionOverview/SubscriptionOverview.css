@@ -1,0 +1,156 @@
+.subscription-container {
+  margin: 0 auto;
+  padding: 20px;
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+}
+
+.subscription-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.subscription-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+
+.change-plan-btn {
+  padding: 8px 16px;
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.change-plan-btn:hover {
+  background-color: #2563eb;
+}
+
+.subscription-content {
+  display: flex;
+  gap: 20px;
+}
+
+.details-section {
+  background-color: var(--white);
+  padding: 24px 12px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.details-section,
+.summary-section {
+  flex: 1;
+}
+.summary-section{
+    background-color: var(--table-header-color);
+    position: relative;
+    border-radius: 12px;
+}
+
+.detail-row,
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+
+}
+
+.detail-row.highlighted,
+.summary-row {
+  padding: 16px 0;
+  margin: 0 16px;
+}
+
+.detail-row.detail-row.highlighted{
+    background-color: var(--table-header-color);
+    padding:16px;
+    margin:0
+}
+
+.detail-label,
+.summary-label {
+  font-weight: 500;
+}
+
+.detail-value,
+.summary-value {
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.view-modules {
+  color: var(--primary-color);
+  text-decoration: none;
+  margin-left: 8px;
+}
+
+.view-modules:hover {
+  text-decoration: underline;
+}
+
+/* Accordion styles */
+.accordion-card {
+background-color: var(--table-header-color);
+  border-radius: 8px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  font-weight: 500;
+  color:var(--text-color);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.accordion-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.accordion-body {
+  display: flex;
+  flex-direction: column;
+  gap:12px
+}
+
+.branch-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0px;
+  margin: 0 16px;
+  font-size: 14px;
+  color: var(--text-color);
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.branch-row.last {
+  border-bottom: none;
+}
+
+.summary-row.total {
+    position: absolute;
+    width: 95%;
+    bottom: 0;
+  font-size: 16px;
+  font-weight: 700;
+  padding-top: 10px;
+}

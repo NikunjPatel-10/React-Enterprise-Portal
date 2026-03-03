@@ -1,0 +1,130 @@
+.verify-signup-otp-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.verify-signup-otp-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.signup-otp-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  gap:16px
+}
+
+.verify-signup-otp-form-wrapper {
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 0;
+  overflow-y: auto;
+  max-height: 100vh;
+}
+
+.verify-signup-otp-form-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+  max-width: 330px;
+  padding: 0 24px;
+  min-height: 100%;
+}
+
+.graphic-section-verify-signup-otp {
+  flex: 1 1 50%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: sticky;
+  top: 0;
+}
+
+.verify-signup-otp-dashboard-img {
+  width: 96%;
+  height: 97%;
+  border-radius: 12px 0px 0px 12px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.clapcle-logo {
+  height: clamp(24px, 3vw, 32px);
+  width: clamp(60px, 8vw, 80px);
+}
+
+.hideScrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.verify-signup-otp-form-wrapper::-webkit-scrollbar {
+  display: none;
+  width: 0 !important;
+}
+
+@media (max-width: 768px) {
+  .verify-signup-otp-container {
+    flex-direction: row;
+  }
+
+  .verify-signup-otp-form-wrapper {
+    flex: 1 1 50%;
+    padding: 1rem;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+
+  .graphic-section-verify-signup-otp {
+    flex: 1 1 50%;
+    height: 100vh;
+    display: flex;
+    position: sticky;
+    top: 0;
+  }
+
+  .verify-signup-otp-form-section {
+    max-width: 100%;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .verify-signup-otp-form-wrapper {
+    flex: 1 1 65%;
+  }
+
+  .graphic-section-verify-signup-otp {
+    flex: 1 1 35%;
+  }
+
+  .verify-signup-otp-form-section h2 {
+    font-size: clamp(24px, 3vw, 28px);
+  }
+
+  .verify-signup-otp-form-section p {
+    font-size: clamp(12px, 1.5vw, 14px);
+  }
+
+  .clapcle-logo {
+    height: clamp(20px, 3vw, 28px);
+    width: clamp(50px, 8vw, 70px);
+  }
+}

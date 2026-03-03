@@ -1,0 +1,111 @@
+.profile-card-wrapper {
+  display: flex;
+  height: 186px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  gap: 16px;
+}
+
+.profile-card {
+    position: relative;
+  width: 30%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--offWhite);
+  border:2px solid var(--white);
+  padding: 24px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.profile-avatar {
+  position: relative;
+  width: 138px;
+  height: 138px;
+  border-radius: 50%;
+  background: var(--secondary-color);
+  object-fit: cover;
+  z-index: 10;
+}
+.profile-edit-icon{
+  z-index: 20;
+  position: absolute;
+  top: 75%;
+  left: 24%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.profile-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.profile-verified {
+    position: absolute;
+  top: 10px;
+    right: 16px;
+  background: var(--success-light);
+  color: var(--success-color);
+  padding: 0.25rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+
+
+
+
+
+
+.profile-save-btn, .profile-cancel-btn {
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.profile-save-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.profile-save-btn:hover {
+  background-color: #3d8b40;
+}
+
+.profile-cancel-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.profile-cancel-btn:hover {
+  background-color: #d32f2f;
+}
+
+.company-profile-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #a78bfa;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 10px;
+}
+.company-profile-avatar-text{
+  font-size: 50px;
+}

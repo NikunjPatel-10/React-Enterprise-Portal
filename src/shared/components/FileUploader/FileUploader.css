@@ -1,0 +1,94 @@
+.file-uploader {
+    width: 100%;
+    max-width: 420px;
+    box-sizing: border-box;
+   
+  }
+  
+  .upload-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed var(--primary-color);
+    border-radius: 12px;
+    padding: 24px;
+    background-color: var(--uploader-bg);
+    cursor: pointer;
+    height: 48px;
+    box-sizing: border-box;
+  }
+  
+  .upload-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-lighter);
+    font-size: 14px;
+  }
+  
+  .upload-icon {
+    width: 24px;
+    height: 24px;
+  }
+  .suggestional-text{
+    padding-right: 10px;
+  }
+
+  .file-url-link{
+    padding-right: 10px;
+  }
+  
+  .selected-file-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+    box-sizing: border-box;
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.01);
+    gap: 16px;
+  }
+  
+  .selected-file-icon {
+    width: 20px;
+    height: 28px;
+    margin-right: 12px;
+  }
+  
+  .selected-file-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  
+  .selected-file-name {
+    font-weight: 600;
+    font-size: 14px;
+    padding-bottom: 3px;
+    color: var(--text-color);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .selected-file-size {
+    font-size: 12px;
+    color: var(--text-lighter);
+  }
+  
+  .delete-icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    margin-left: 12px;
+  }
+  
+  .selected-file-error {
+    margin-top: 8px;
+    color: red;
+    font-size: 12px;
+  }
+  

@@ -1,0 +1,51 @@
+.pageContainer {
+    max-width: 70%;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  
+  .card {
+    background: #f9fbff;
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    gap: 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  
+  
+  .infoGrid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(150px, 1fr));
+    gap: 32px;
+    align-items: start;
+  }
+  
+  .label {
+    display: block;
+    font-size: 16px;
+    color: var(--text-color);
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+  
+  .value {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-light);
+    white-space: pre-wrap
+  }
+  
+  .editButtonWrapper{
+    display: flex;
+    justify-content: flex-end;
+    margin: 16px 0;
+  }

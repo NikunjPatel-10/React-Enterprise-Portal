@@ -1,0 +1,359 @@
+/* Container for the entire page */
+.pageContainer {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 24px;
+  padding-top: 0px;
+  height: 100vh; /* Full viewport height */
+  overflow: hidden; /* Prevent page scrolling */
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+
+/* Fixed header wrapper */
+.screenHeaderWrapper {
+  width: 100%;
+  z-index: 11; /* Ensure header is above sidebar and content */
+  flex-shrink: 0; /* Prevent header from shrinking */
+}
+
+/* Container for the entire form */
+.designationFormContainer {
+  display: flex;
+  gap: 10px;
+  height: 100%; /* Take full height of parent */
+  flex: 1; /* Take remaining space */
+  overflow: hidden; /* Prevent container scrolling */
+  z-index: 10;
+    /* height: calc(100vh - 45vh);
+    max-height: calc(100vh - 50vh);; */
+}
+/* Form content area */
+.designationFormContent {
+  flex: 1;
+  /* padding-bottom: 40px; Bottom spacing */
+  overflow-y: auto; /* Enable scrolling for content */
+  padding-right: 0; /* Add some right padding for scrollbar */
+  height: calc(100vh - 188px);
+}
+
+.designationFormContent  > form{
+  margin-bottom: 120px;
+}
+
+.designationFormContentEdit{
+  height: calc(100vh - 315px);
+}
+
+.formContainerEdit {
+  padding: 0; /* Required for edit mode */
+  margin-top: 16px; /* Add some space below the header in edit mode */
+}
+
+/* Sidebar navigation */
+.designationFormSidebar {
+  width: 344px;
+  min-width: 344px;
+  flex-shrink: 0; /* Prevent sidebar from shrinking */
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  height: fit-content; /* Take full height of parent */
+  overflow-y: auto; /* Allow sidebar to scroll if needed */
+}
+
+
+.hideScrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.hideScrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge, Opera */
+}
+
+.formSidebarEdit {
+  /* Adjusted styles for edit mode */
+  max-height: calc(100vh - 200px); /* Ensure sidebar doesn't overflow in edit mode */
+}
+
+
+/* Responsive styles for tablets and smaller screens */
+@media screen and (max-width: 1024px) {
+  .designationFormContainer {
+    flex-direction: column;
+  }
+  .designationFormContent {
+    padding-bottom: 20px;
+    height: auto;
+    max-height: calc(100vh - 250px);
+  }
+.designationFormContentEdit{
+   max-height: calc(100vh - 400px);
+}
+
+  .designationFormSidebar {
+    width: 100%;
+    min-width: 100%;
+    margin-bottom: 16px;
+  }
+
+  .pageContainer {
+    padding: 16px;
+    height: auto;
+    overflow: auto;
+  }
+}
+
+/* Responsive styles for mobile devices */
+@media screen and (max-width: 768px) {
+  .pageContainer {
+    padding: 12px;
+  }
+}
+
+
+/* Sidebar item */
+.designationFormSidebarItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  height: 64px;
+  min-height: 64px;
+  box-sizing: border-box;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.designationFormSidebarItem:last-child {
+  border-bottom: none;
+}
+
+.designationFormSidebarItem:hover {
+  background-color: #e9ecef;
+}
+
+.designationFormSidebarItem.active {
+  position: relative;
+  background-color: white;
+  border-bottom: 3px solid var(--primary-color);
+  color: var(--text-color);
+}
+
+/* Sidebar divider */
+.designationFormSidebarDivider {
+  position: relative;
+  z-index: 1;
+  display: block;
+  height: 1px;
+  width: 100%;
+  margin: -1px 16px;
+  /* background-color: var(--divider); */
+}
+
+
+
+.designationFormContent::-webkit-scrollbar{
+  width: 0;
+}
+
+/* .designationFormContent > form {
+  padding-bottom: 70px;
+} */
+.designationFormContentEdit{
+  margin-top: 0px;
+}
+
+
+/* Responsive content area for mobile */
+@media screen and (max-width: 768px) {
+
+
+  .designationFormContent > form {
+    padding-bottom: 40px;
+  }
+}
+
+
+/* Section wrapper */
+.designationFormSectionWrapper {
+  background-color: var(--offWhite);
+  border: 2px solid var(--white);
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 16px  24px;
+}
+
+.designationFormSectionWrapper h3 {
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+
+/* Responsive section wrapper for mobile */
+@media screen and (max-width: 768px) {
+  .designationFormSectionWrapper {
+    padding: 10px 16px 16px 16px;
+    margin-bottom: 20px;
+  }
+
+  .designationFormSectionWrapper h3 {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+}
+
+
+/* Form section styling */
+.designationFormSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: auto;
+  gap: 32px;
+}
+
+
+/* Responsive form section for mobile */
+@media screen and (max-width: 768px) {
+  .designationFormSection {
+    gap: 24px;
+  }
+}
+
+.gridFormSection {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+
+
+/* Make grid single column on smaller screens */
+@media screen and (max-width: 768px) {
+  .gridFormSection {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Form navigation buttons */
+.designationFormNavigation {
+  display: flex;
+    justify-content: end;
+    gap: 16px;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    background-color: var(--offWhite);
+    border: 2px solid var(--white);
+    padding: 12px 16px 12px 16px;
+    z-index: 1900;
+    height: 72px;
+    box-sizing: border-box;
+}
+
+
+/* Field label styling */
+.designationFormFieldLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: var(--text-color);
+}
+
+/* Input, select, and textarea styling */
+.designationFormInput,
+.designationFormSelect,
+.designationFormTextArea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.designationFormInput:focus,
+.designationFormSelect:focus,
+.designationFormTextArea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Textarea specific styling */
+.designationFormTextArea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Form error message */
+.designationFormError {
+  background-color: #ffebee;
+  color: #e53935;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+
+/* Fields container */
+.fieldsContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Field row for grid layout */
+.fieldRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.fieldRowSingle {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+/* Field column */
+.fieldColumn {
+  grid-column: span 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+
+@media  screen and  (min-width: 1920px) {
+  .designationFormContentEdit{
+  height: calc(100vh - 24vh);
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

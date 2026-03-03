@@ -1,0 +1,135 @@
+.dataTable tbody tr {
+  background-color: transparent;
+  z-index: 100;
+  transition: none;
+}
+
+.data-table tbody tr,
+.hovered {
+  position: static !important;
+}
+
+.hovered {
+  background-color: white !important;
+  /* position: relative; */
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+  z-index: 99;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.tooltip-wrapper {
+  position: relative !important;
+  display: inline-block !important;
+  z-index: 9999;
+}
+
+.dashboardTableCell {
+  font-size: 14px;
+  font-weight: 400;
+  height: 53px;
+  position: relative;
+  box-sizing: border-box;
+  color: var(--text-light);
+  transition: font-weight 0.3s ease;
+  padding: 16px 10px;
+  text-align: left;
+}
+
+.hovered .dashboardTableCell {
+  font-weight: 600;
+  transition: font-weight 0.3s ease;
+}
+
+.starColumn {
+  min-width: 40px;
+  padding: 16px 10 silhouettes;
+  text-align: left;
+}
+
+.starIcon {
+  min-width: 40px;
+  cursor: pointer;
+}
+
+.menuOption {
+  position: absolute;
+  right: 0px;
+  display: none;
+  gap: 12px;
+  background-color: white;
+  padding: 0px 16px;
+  border-radius: 4px;
+  box-shadow: -5px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.hovered .menuOption {
+  display: flex;
+  position: absolute;
+  gap: 12px;
+  border-radius: 0px 4px 4px 0px;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+
+.menuButton {
+  appearance: none;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.tableMenuIcon {
+  width: 20px;
+  height: 20px;
+}
+
+
+.hovered .dashboardTableCell {
+  font-weight: 600;
+  transition: font-weight 0.3s ease;
+}
+
+.menuOption {
+  position: absolute;
+  right: 0px;
+  display: none;
+  gap: 12px;
+  background-color: white;
+  padding: 0px 16px;
+  border-radius: 4px;
+  box-shadow: -5px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.hovered .menuOption {
+  display: flex;
+  position: absolute;
+  gap: 12px;
+  border-radius: 0px 4px 4px 0px;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+
+.menuButton {
+  appearance: none;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.tableMenuIcon {
+  width: 20px;
+  height: 20px;
+}

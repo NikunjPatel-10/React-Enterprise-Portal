@@ -1,0 +1,154 @@
+/* ========================
+   Tooltip Base Styles
+======================== */
+.tooltip-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: fit-content;
+}
+
+.tooltip-box {
+  position: absolute;
+  z-index: 2000;
+  visibility: hidden;
+  opacity: 0;
+
+  background-color: var(--white);
+  color: var(--text-light);
+  border-radius: 4px;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: 300px;
+  white-space: normal;
+  text-wrap: wrap;
+  list-style-type: square;
+
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+
+  box-shadow: 0 25px 50px -1px rgba(0, 0, 0, 0.1);
+  filter: drop-shadow(0 -1px 1px rgba(0, 0, 0, 0.1));
+  max-width: min(50vw,758px);
+  overflow-wrap: break-word;
+}
+
+.tooltip-content {
+  position: relative;
+  padding: 8px 16px;
+}
+
+/* Show on hover */
+.tooltip-wrapper:hover .tooltip-box {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========================
+   Tooltip Positions
+======================== */
+.tooltip-box.top {
+  bottom: 120%;
+  left: -40%;
+  /* transform: translateX(-50%); */
+}
+
+.tooltip-box.top-left {
+  bottom: 120%;
+  right: -110%;
+  /* transform: translateX(-50%); */
+}
+
+.tooltip-box.bottom {
+  top: 120%;
+  left: -45%;
+  /* transform: translateX(-50%); */
+}
+
+.tooltip-box.bottom-left {
+  top: 140%;
+  right: -120%;
+  /* transform: translateX(-50%); */
+}
+
+.tooltip-box.left {
+  right: 125%;
+}
+
+.tooltip-box.right {
+  left: 125%;
+}
+
+/* ========================
+   Tooltip Arrows
+======================== */
+.tooltip-arrow {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  filter: drop-shadow(0 -1px 1px rgba(0, 0, 0, 0.1));
+}
+
+.tooltip-arrow.top {
+  bottom: -4px;
+  left: 14px;
+  transform: translateX(-50%);
+  border-width: 5px 5px 0 5px;
+  border-color: white transparent transparent transparent;
+  filter: none;
+}
+
+.tooltip-arrow.top-left {
+  bottom: -5px;
+  right: 14px;
+  transform: translateX(-50%);
+  border-width: 5px 5px 0 5px;
+  border-color: white transparent transparent transparent;
+  filter: none;
+}
+
+.tooltip-arrow.bottom {
+  top: -4px;
+  left: 15px;
+  transform: translateX(-50%);
+  border-width: 0 5px 5px 5px;
+  border-color: transparent transparent white transparent;
+}
+
+.tooltip-arrow.bottom-left {
+  top: -5px;
+  right: 15px;
+  transform: translateX(-50%);
+  border-width: 0 5px 5px 5px;
+  border-color: transparent transparent white transparent;
+}
+
+.tooltip-arrow.left {
+  top: 35%;
+  right: -5px;
+  transform: rotate(180deg) translateX(-10%);
+  border-width: 5px 5px 5px 0;
+  border-color: transparent white transparent transparent;
+}
+
+.tooltip-arrow.right {
+  top: 35%;
+  left: -5px;
+  transform: rotate(180deg) translateX(-10%);
+  border-width: 5px 0 5px 5px;
+  border-color: transparent transparent transparent white;
+}
+
+/* ========================
+   Utility Styles
+======================== */
+.newTooltip-list {
+  margin: 0;
+  padding-left: 18px;
+  list-style-type: disc;
+}

@@ -1,0 +1,17 @@
+.product-table-section {
+  min-height:  calc(100vh - 325px);
+  max-height: calc(100vh - 325px);
+  overflow-y: auto;
+  border-radius: 8px;
+  background-color: transparent;
+  position: relative; /* Ensure overlay is positioned relative to table-section */
+}
+
+.data-table > thead { 
+  z-index: 100;
+}
+.data-table tbody tr {
+    background-color: transparent;
+    position: relative;
+    z-index: 90;
+  }

@@ -1,0 +1,45 @@
+.dashboard-header{
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: space-between;
+ 
+    padding: 0 24px;
+    padding-bottom: 8px;
+}
+
+
+.customer-list{
+  position: relative;
+    padding: 0 24px;
+    overflow: hidden;
+}
+
+
+
+
+
+
+.dashboard-wrapper{
+  position: relative;
+    max-width: 1920px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 16px 0px;
+    padding-bottom: 0;
+    min-height: auto;
+    overflow: hidden;
+}
+  .dashboard-main-wrapper{
+    position: relative;
+    overflow: hidden;
+    overflow-x: hidden;
+
+  }
+
+
+
+
+
+  
+  

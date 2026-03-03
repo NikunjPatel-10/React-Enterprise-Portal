@@ -1,0 +1,114 @@
+
+
+.metric-card {
+  display: flex;
+  align-items: center;
+  gap:3px;
+  max-width: max-content;
+}
+
+
+.metric-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  display: flex;
+  align-items: self-start;
+  justify-content: center;
+  position: relative;
+bottom: 14px;
+}
+
+.metric-icon img {
+
+  filter: drop-shadow(0px 10px 4px var(--icon-shadow-color));
+ 
+}
+
+
+
+
+
+.metric-content {
+  display: flex;
+    flex-direction: column;
+    gap: 8px;
+  width: 244px;
+  max-width: 244px;
+}
+
+
+.metric-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* margin-bottom: 10px; */
+gap: 16px;
+}
+
+.metric-label {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 100%;
+  color: #999999;
+  width: 155px;
+
+}
+
+
+.metric-value {
+  font-size: 40px;
+  font-weight: 700;
+  /* margin-bottom: 5px; */
+  height: 48px;
+  color: #484848;
+}
+
+
+.metric-comparison {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-lighter);
+}
+
+.percentage {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 4px;
+  border-radius: 6px;
+}
+
+.percentage.positive {
+  color: var(--success-color);
+  background-color: #e2f8e8;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.percentage.negative {
+  color: var(--danger-color);
+  background-color: var(--danger-color-light);
+}
+
+
+.arrow-up,
+.arrow-down {
+  width: 16px;
+  height: 16px;
+  margin-left: 4px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.percentage-arrow {
+  background-color: #80e19c;
+  border-radius: 6px;
+  width: 16px;
+  height: 16px;
+  padding: 2px;
+}

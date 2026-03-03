@@ -1,0 +1,161 @@
+.document-note-card {
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 16px;
+    transition: all 0.2s ease;
+    max-width: 432px;
+    max-height: 229px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .document-note-card:hover,.document-note-card.hovered {
+    background-color: var(--white);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  
+  .doc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .doc-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0;
+  }
+  
+  .menu-icon {
+    background: transparent;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    cursor: pointer;
+    padding: 4px;
+  }
+  
+  .file-card {
+    display: flex;
+    align-items: center;
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 8px 12px;
+    gap: 12px;
+  }
+  
+ 
+  .file-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .file-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1f2937;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  
+  .external-icon::before {
+    content: '↗';
+    font-size: 12px;
+    color: #8b5cf6;
+  }
+  
+  .file-size {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 2px;
+  }
+  
+  .download-icon {
+    width: 24px;
+    height: 24px;
+    background-color: #ede9fe;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+  }
+  
+  .download-icon::before {
+    content: '⬇';
+    font-size: 14px;
+    color: #8b5cf6;
+    position: absolute;
+    top: 4px;
+    left: 5px;
+  }
+  
+  .doc-description {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.4;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .doc-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 59px;
+    box-sizing: border-box;
+  }
+  
+  .user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  .user-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1f2937;
+  }
+  .document-description{
+    
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+  }
+.timestamp-documents {
+  text-align: right;
+}
+
+.timestamp-documents .date-documents {
+  font-weight: 600;
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.timestamp-documents .time-documents {
+  font-size: 12px;
+  color: #6b7280;
+  text-align: start;
+}
+  

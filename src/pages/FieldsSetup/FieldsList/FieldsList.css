@@ -1,0 +1,32 @@
+
+.category-list-wrapper{
+    max-width: 1920px;
+    margin:0 auto;
+      height: calc(100vh - 115px);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0 8px;
+    margin: 24px;
+    margin-bottom: 0;
+    background-color: var(--offWhite);
+    border-radius: 8px;
+    box-sizing: border-box;
+    border: 1px solid var(--white);
+
+} 
+     
+
+
+.field-list-wrapper{
+    position: relative;
+    padding: 24px 8px;
+    margin: 24px;
+    background-color: var(--offWhite);
+    border-radius: 8px;
+    box-sizing: border-box;
+    border: 1px solid var(--white);
+    margin-top: 32px;
+}
+

@@ -1,0 +1,151 @@
+.BillsTableSelectInputWrapper {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+ 
+  position: relative;
+  outline: none;
+}
+
+.BillsTableSelectInputLabel {
+  height: 20px;
+  font-size: 12px;
+  color: var(--label-color);
+  font-weight: 400;
+
+}
+
+.BillsTableSelectInputRequired {
+  color: var(--danger-color);
+}
+
+.BillsTableSelectInputLabelIcon {
+  display: inline-block;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+.BillsTableSelectInputContainer {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  cursor: pointer;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  /* height: 54px; */
+  /* padding: 8px 0; */
+  box-sizing: border-box;
+  outline: none;
+}
+
+.BillsTableSelectInputValue {
+  flex: 1;
+  color: var(--input-color);
+  font-size: 16px;
+  text-wrap: nowrap;
+  font-weight: 400;
+}
+
+.BillsTableSelectInputValue.placeholder{
+color: var(--placeholder-color);
+font-size: 16px;
+}
+
+
+.BillsTableSelectInputDropdownIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.selectDropdown {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: var(--white);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+  z-index: 1000;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.selectOption {
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.selectOption:hover {
+  background-color: #f3f3f3;
+}
+
+.selectOption.selected {
+  font-weight: 600;
+  background-color: #f0edff;
+  color: var(--primary-color);
+}
+
+.BillsTableSelectInputCheckmark {
+  font-size: 14px;
+}
+
+.BillsTableSelectInputErrorMessage {
+  color: var(--danger-color);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.disabledOption {
+  opacity: 0.6;
+  cursor: not-allowed !important;
+}
+
+.disabledOption:hover {
+  background-color: #f5f5f5 !important;
+}
+
+/* Dropdown direction variants */
+.dropdownDown {
+  top: 100%;
+  margin-top: 4px;
+}
+
+.dropdownUp {
+  bottom: 100%;
+  margin-bottom: 4px;
+  top: auto;
+}
+
+.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.BillsTableSelectInputWrapper {
+  position: relative;
+  z-index: auto; /* don't create strong stacking context */
+}
+
+.BillsTableSelectInputWrapper:has(ul[role="listbox"]) {
+  z-index: 9999 !important; /* boost entire open row */
+}
+
+.BillsTableSelectInputWrapper .selectDropdown {
+  z-index: 9999 !important;
+  background: white;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Optional: boost open row slightly for safety */
+.BillsTableSelectInputWrapper:has(.selectDropdown) {
+  position: relative;
+  z-index: 1;
+}
